@@ -1,0 +1,965 @@
+[
+  {
+    "id": "ch-001",
+    "name": "NetworkChuck",
+    "url": "https://www.youtube.com/@NetworkChuck",
+    "subDomain": "network-security",
+    "description": "Entertaining networking and cybersecurity tutorials for beginners and professionals alike",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-002",
+    "name": "David Bombal",
+    "url": "https://www.youtube.com/@davidbombal",
+    "subDomain": "network-security",
+    "description": "Network automation, ethical hacking, and certification prep from a CCIE expert",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-003",
+    "name": "Professor Messer",
+    "url": "https://www.youtube.com/@professormesser",
+    "subDomain": "network-security",
+    "description": "Free CompTIA certification training covering Network+, Security+, and A+ exams",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-004",
+    "name": "The Cyber Mentor",
+    "url": "https://www.youtube.com/@TCMSecurityAcademy",
+    "subDomain": "penetration-testing",
+    "description": "Practical ethical hacking courses and penetration testing walkthroughs for all skill levels",
+    "subscriberRange": "500K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-005",
+    "name": "IppSec",
+    "url": "https://www.youtube.com/@ippsec",
+    "subDomain": "penetration-testing",
+    "description": "Detailed HackTheBox walkthroughs explaining enumeration, exploitation, and privilege escalation",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-006",
+    "name": "HackerSploit",
+    "url": "https://www.youtube.com/@HackerSploit",
+    "subDomain": "penetration-testing",
+    "description": "Penetration testing tutorials covering Metasploit, Burp Suite, and offensive security tools",
+    "subscriberRange": "500K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-007",
+    "name": "LiveOverflow",
+    "url": "https://www.youtube.com/@LiveOverflow",
+    "subDomain": "web-application-security",
+    "description": "Deep dives into browser exploitation, CTF challenges, and web vulnerability research",
+    "subscriberRange": "500K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-008",
+    "name": "STOK",
+    "url": "https://www.youtube.com/@STOKfredrik",
+    "subDomain": "web-application-security",
+    "description": "Bug bounty hunting tips, recon methodology, and web application hacking techniques",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-009",
+    "name": "NahamSec",
+    "url": "https://www.youtube.com/@NahamSec",
+    "subDomain": "web-application-security",
+    "description": "Bug bounty hunting, recon streams, and interviews with top security researchers",
+    "subscriberRange": "200K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-010",
+    "name": "InsiderPhD",
+    "url": "https://www.youtube.com/@InsiderPhD",
+    "subDomain": "web-application-security",
+    "description": "Bug bounty for beginners, web security research, and academic approaches to hacking",
+    "subscriberRange": "100K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-011",
+    "name": "Grant Collins",
+    "url": "https://www.youtube.com/@collinsinfosec",
+    "subDomain": "cloud-security",
+    "description": "Cloud security career guidance, AWS security projects, and hands-on cloud labs",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-012",
+    "name": "Cloud Security Podcast",
+    "url": "https://www.youtube.com/@CloudSecurityPodcast",
+    "subDomain": "cloud-security",
+    "description": "Interviews with cloud security experts covering AWS, Azure, and GCP security topics",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-014",
+    "name": "Simply Cyber - Gerald Auger",
+    "url": "https://www.youtube.com/@SimplyCyber",
+    "subDomain": "soc",
+    "description": "SOC analyst career advice, cybersecurity job hunting, and GRC guidance for professionals",
+    "subscriberRange": "200K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-015",
+    "name": "MyDFIR",
+    "url": "https://www.youtube.com/@MyDFIR",
+    "subDomain": "soc",
+    "description": "SOC analyst home labs, SIEM configuration, and blue team detection engineering projects",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-016",
+    "name": "13Cubed",
+    "url": "https://www.youtube.com/@13Cubed",
+    "subDomain": "digital-forensics",
+    "description": "Windows forensics, memory analysis, and DFIR investigation techniques for practitioners",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-017",
+    "name": "DFIRScience",
+    "url": "https://www.youtube.com/@DFIRScience",
+    "subDomain": "digital-forensics",
+    "description": "Digital forensics research, tool tutorials, and incident investigation methodologies",
+    "subscriberRange": "50K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-018",
+    "name": "MalwareTech",
+    "url": "https://www.youtube.com/@MalwareTechBlog",
+    "subDomain": "malware-analysis",
+    "description": "Malware reverse engineering, threat analysis, and cybersecurity industry commentary",
+    "subscriberRange": "100K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-019",
+    "name": "OALabs",
+    "url": "https://www.youtube.com/@OALABS",
+    "subDomain": "malware-analysis",
+    "description": "Professional malware unpacking, reverse engineering streams, and threat research tutorials",
+    "subscriberRange": "50K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-020",
+    "name": "John Hammond",
+    "url": "https://www.youtube.com/@_JohnHammond",
+    "subDomain": "red-teaming",
+    "description": "CTF walkthroughs, malware analysis, and red team operations with engaging explanations",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-021",
+    "name": "Conda",
+    "url": "https://www.youtube.com/@c0nd4",
+    "subDomain": "penetration-testing",
+    "description": "Offensive security content, hacking tutorials, and cybersecurity career insights",
+    "subscriberRange": "20K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-022",
+    "name": "The PC Security Channel",
+    "url": "https://www.youtube.com/@pcsecuritychannel",
+    "subDomain": "malware-analysis",
+    "description": "Antivirus testing, malware demonstrations, and endpoint security product reviews",
+    "subscriberRange": "500K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-023",
+    "name": "Hak5",
+    "url": "https://www.youtube.com/@hak5",
+    "subDomain": "red-teaming",
+    "description": "Physical penetration testing gadgets, red team hardware, and offensive security tools",
+    "subscriberRange": "1M+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-024",
+    "name": "DC CyberSec",
+    "url": "https://www.youtube.com/@DCcybersec",
+    "subDomain": "red-teaming",
+    "description": "Red team operations, Active Directory attacks, and offensive security lab environments",
+    "subscriberRange": "50K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-025",
+    "name": "Black Hills Information Security",
+    "url": "https://www.youtube.com/@BlackHillsInformationSecurity",
+    "subDomain": "blue-teaming",
+    "description": "Blue team webcasts, threat hunting techniques, and defensive security operations training",
+    "subscriberRange": "100K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-027",
+    "name": "SANS Cyber Defense",
+    "url": "https://www.youtube.com/@SANSCyberDefense",
+    "subDomain": "blue-teaming",
+    "description": "SANS blue team talks and summit sessions on detection engineering, defensible architecture, and security operations",
+    "subscriberRange": "20K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-028",
+    "name": "PwnFunction",
+    "url": "https://www.youtube.com/@PwnFunction",
+    "subDomain": "application-security",
+    "description": "Animated explainers on web vulnerabilities including XSS, CSRF, and injection attacks",
+    "subscriberRange": "100K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-029",
+    "name": "Tib3rius",
+    "url": "https://www.youtube.com/@Tib3rius",
+    "subDomain": "application-security",
+    "description": "OSCP preparation, privilege escalation techniques, and application security testing methods",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-030",
+    "name": "PortSwigger",
+    "url": "https://www.youtube.com/@PortSwiggerTV",
+    "subDomain": "application-security",
+    "description": "Burp Suite tutorials, web security academy labs, and application vulnerability research",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-031",
+    "name": "SANS Digital Forensics",
+    "url": "https://www.youtube.com/@SANSForensics",
+    "subDomain": "incident-response",
+    "description": "DFIR summit talks, incident response techniques, and forensic analysis presentations",
+    "subscriberRange": "50K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-032",
+    "name": "The DFIR Report",
+    "url": "https://www.youtube.com/@TheDFIRReport",
+    "subDomain": "incident-response",
+    "description": "Real-world intrusion analysis reports and incident response case study breakdowns",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-033",
+    "name": "Huntress",
+    "url": "https://www.youtube.com/@Huntress",
+    "subDomain": "incident-response",
+    "description": "Real-world intrusion breakdowns, incident investigations, and attacker tradecraft from a managed detection and response team",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-034",
+    "name": "Christof Paar",
+    "url": "https://www.youtube.com/@introductiontocryptography4223",
+    "subDomain": "cryptography",
+    "description": "University-level cryptography lectures covering symmetric, asymmetric, and hash functions",
+    "subscriberRange": "50K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-035",
+    "name": "Computerphile",
+    "url": "https://www.youtube.com/@Computerphile",
+    "subDomain": "cryptography",
+    "description": "Computer science explanations including encryption, hashing, and security fundamentals",
+    "subscriberRange": "2M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-036",
+    "name": "Bill Buchanan OBE",
+    "url": "https://www.youtube.com/@BillBuchanan",
+    "subDomain": "cryptography",
+    "description": "Applied cryptography tutorials, zero-knowledge proofs, and modern cipher explanations",
+    "subscriberRange": "10K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-037",
+    "name": "Destination Certification",
+    "url": "https://www.youtube.com/@destcert",
+    "subDomain": "grc",
+    "description": "CISSP and CCSP domain walkthroughs covering risk management, security governance, and compliance concepts",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-038",
+    "name": "Cyber Insecurity",
+    "url": "https://www.youtube.com/@CyberInsecurity",
+    "subDomain": "grc",
+    "description": "Risk management frameworks, compliance auditing, and governance program development",
+    "subscriberRange": "10K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-039",
+    "name": "ISACA HQ",
+    "url": "https://www.youtube.com/@ISACAHQ",
+    "subDomain": "grc",
+    "description": "IT governance, audit, risk, and emerging-technology guidance from the organization behind CISA, CISM, and CRISC",
+    "subscriberRange": "20K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-040",
+    "name": "SANS Institute",
+    "url": "https://www.youtube.com/@SANSInstitute",
+    "subDomain": "threat-intelligence",
+    "description": "Threat intelligence webcasts, CTI summit presentations, and adversary tracking methods",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-041",
+    "name": "N2K CyberWire",
+    "url": "https://www.youtube.com/channel/UCIC1L2vbbyotqEF0ZLhaOdw",
+    "subDomain": "threat-intelligence",
+    "description": "Daily cybersecurity news, threat briefings, and intelligence community interviews",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-042",
+    "name": "Mandiant & Google Cloud Security",
+    "url": "https://www.youtube.com/@Mandiant",
+    "subDomain": "threat-intelligence",
+    "description": "Threat intelligence briefings, APT research, and front-line incident findings from Mandiant analysts",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-043",
+    "name": "Guided Hacking",
+    "url": "https://www.youtube.com/@GuidedHacking",
+    "subDomain": "reverse-engineering",
+    "description": "Game hacking, reverse engineering tutorials, and binary exploitation fundamentals",
+    "subscriberRange": "200K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-044",
+    "name": "stacksmashing",
+    "url": "https://www.youtube.com/@stacksmashing",
+    "subDomain": "reverse-engineering",
+    "description": "Hardware hacking, firmware reverse engineering, and embedded device security research",
+    "subscriberRange": "200K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-045",
+    "name": "Ben Eater",
+    "url": "https://www.youtube.com/@BenEater",
+    "subDomain": "reverse-engineering",
+    "description": "Low-level computing, CPU architecture, and hardware fundamentals for reverse engineers",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-046",
+    "name": "TechWorld with Nana",
+    "url": "https://www.youtube.com/@TechWorldwithNana",
+    "subDomain": "devsecops",
+    "description": "DevOps tooling tutorials covering Docker, Kubernetes, CI/CD, and infrastructure as code",
+    "subscriberRange": "1M+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-047",
+    "name": "Snyk",
+    "url": "https://www.youtube.com/@SnykSec",
+    "subDomain": "devsecops",
+    "description": "Developer security practices, supply chain security, and secure coding in CI/CD pipelines",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-048",
+    "name": "OWASP Foundation",
+    "url": "https://www.youtube.com/@OWASPGLOBAL",
+    "subDomain": "devsecops",
+    "description": "OWASP Global AppSec conference talks on secure SDLC, DevSecOps tooling, and OWASP flagship projects",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-049",
+    "name": "Day Cyberwox",
+    "url": "https://www.youtube.com/@DayCyberwox",
+    "subDomain": "soc",
+    "description": "SOC analyst training, Azure Sentinel labs, and security monitoring home lab setups",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-050",
+    "name": "Forensic Focus",
+    "url": "https://www.youtube.com/@ForensicFocus",
+    "subDomain": "digital-forensics",
+    "description": "Digital forensics webinars, expert interviews, and investigation tool demonstrations",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-051",
+    "name": "Andy Malone MVP",
+    "url": "https://www.youtube.com/@AndyMaloneMVP",
+    "subDomain": "iam",
+    "description": "Identity and access management tutorials covering Azure AD, MFA, and zero trust architecture",
+    "subscriberRange": "200K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-052",
+    "name": "John Savill",
+    "url": "https://www.youtube.com/@NTFAQGuy",
+    "subDomain": "iam",
+    "description": "Deep dives into Azure identity, conditional access policies, and enterprise IAM design",
+    "subscriberRange": "200K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-053",
+    "name": "OktaDev",
+    "url": "https://www.youtube.com/@OktaDev",
+    "subDomain": "iam",
+    "description": "OAuth, OpenID Connect, and modern authentication patterns for developers and security teams",
+    "subscriberRange": "20K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-054",
+    "name": "Antisyphon Training",
+    "url": "https://www.youtube.com/@AntisyphonTraining",
+    "subDomain": "purple-teaming",
+    "description": "Purple team exercises, adversary emulation, and collaborative red/blue team training",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-056",
+    "name": "Red Canary",
+    "url": "https://www.youtube.com/@RedCanary",
+    "subDomain": "purple-teaming",
+    "description": "Detection engineering, Atomic Red Team demos, and purple team methodology content",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-057",
+    "name": "Loi Liang Yang",
+    "url": "https://www.youtube.com/@LoiLiangYang",
+    "subDomain": "iot-security",
+    "description": "IoT hacking, hardware exploitation, and embedded device security research tutorials",
+    "subscriberRange": "1M+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-058",
+    "name": "Make Me Hack",
+    "url": "https://www.youtube.com/@MakeMeHack",
+    "subDomain": "iot-security",
+    "description": "Practical IoT security testing, firmware reverse engineering, and smart home hacking",
+    "subscriberRange": "10K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-059",
+    "name": "Cyber Gibbons",
+    "url": "https://www.youtube.com/@CyberGibbons",
+    "subDomain": "iot-security",
+    "description": "Hardware teardowns, embedded security analysis, and physical device exploitation",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-061",
+    "name": "NowSecure",
+    "url": "https://www.youtube.com/@NowSecure",
+    "subDomain": "mobile-security",
+    "description": "Free NowSecure Academy videos on mobile app pen testing, reverse engineering, and OWASP MASVS/MASTG",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-063",
+    "name": "AI Village",
+    "url": "https://www.youtube.com/@aivillage",
+    "subDomain": "ai-security",
+    "description": "DEF CON AI Village talks on adversarial machine learning, LLM red teaming, and AI security research",
+    "subscriberRange": "500+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-064",
+    "name": "Embrace The Red",
+    "url": "https://www.youtube.com/@embracethered",
+    "subDomain": "ai-security",
+    "description": "AI red teaming, prompt injection research, and LLM security testing techniques",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-065",
+    "name": "NVIDIA AI Security",
+    "url": "https://www.youtube.com/@NVIDIADeveloper",
+    "subDomain": "ai-security",
+    "description": "AI model security, adversarial machine learning defenses, and secure AI deployment",
+    "subscriberRange": "500K+",
+    "lastVerified": "2025-06-01"
+  },
+  {
+    "id": "ch-066",
+    "name": "0xdf",
+    "url": "https://www.youtube.com/@0xdf",
+    "subDomain": "penetration-testing",
+    "description": "Hack The Box machine walkthrough videos that accompany 0xdf's detailed write-up blog",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-067",
+    "name": "Hack The Box",
+    "url": "https://www.youtube.com/@HackTheBox",
+    "subDomain": "penetration-testing",
+    "description": "Official HTB channel: walkthroughs, webinars and offensive security career content",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-068",
+    "name": "OffSec",
+    "url": "https://www.youtube.com/@OffSecTraining",
+    "subDomain": "penetration-testing",
+    "description": "Official OffSec channel with OSCP-path tips, live streams and technique walkthroughs",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-069",
+    "name": "CryptoCat",
+    "url": "https://www.youtube.com/@_CryptoCat",
+    "subDomain": "penetration-testing",
+    "description": "CTF walkthroughs covering pwn, web and reverse-engineering challenges",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-070",
+    "name": "Critical Thinking - Bug Bounty Podcast",
+    "url": "https://www.youtube.com/@criticalthinkingpodcast",
+    "subDomain": "web-application-security",
+    "description": "Deeply technical bug bounty podcast: web vuln research, techniques and case studies",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-071",
+    "name": "Bug Bounty Reports Explained",
+    "url": "https://www.youtube.com/@BugBountyReportsExplained",
+    "subDomain": "web-application-security",
+    "description": "Breakdowns of real disclosed bug bounty reports and the techniques behind them",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-072",
+    "name": "Intigriti",
+    "url": "https://www.youtube.com/@Intigriti",
+    "subDomain": "web-application-security",
+    "description": "Bug bounty platform channel with hacking tips, XSS challenges and researcher interviews",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-073",
+    "name": "Farah Hawa",
+    "url": "https://www.youtube.com/@farahhawa",
+    "subDomain": "application-security",
+    "description": "Beginner-friendly explanations of web and application vulnerabilities",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-074",
+    "name": "AppSecEngineer",
+    "url": "https://www.youtube.com/@AppSecEngineer",
+    "subDomain": "application-security",
+    "description": "Hands-on application, cloud and DevSecOps security tutorials and webinars",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-075",
+    "name": "Semgrep",
+    "url": "https://www.youtube.com/@semgrep",
+    "subDomain": "application-security",
+    "description": "SAST, secure code review and writing custom Semgrep rules",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-076",
+    "name": "SpecterOps",
+    "url": "https://www.youtube.com/@SpecterOps",
+    "subDomain": "red-teaming",
+    "description": "Active Directory and Entra ID attack paths, BloodHound and tradecraft talks",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-077",
+    "name": "Red Team Village",
+    "url": "https://www.youtube.com/@RedTeamVillage",
+    "subDomain": "red-teaming",
+    "description": "DEF CON Red Team Village talks and workshops on offensive tradecraft",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-078",
+    "name": "SANS Offensive Operations",
+    "url": "https://www.youtube.com/@SANSOffensiveOperations",
+    "subDomain": "red-teaming",
+    "description": "Free SANS webcasts and summit talks on pentesting, red teaming and exploit dev",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-079",
+    "name": "DEF CON",
+    "url": "https://www.youtube.com/@DEFCONConference",
+    "subDomain": "red-teaming",
+    "description": "Thousands of free talks from the world's largest hacker conference",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-080",
+    "name": "Wild West Hackin' Fest",
+    "url": "https://www.youtube.com/@WildWestHackinFest",
+    "subDomain": "purple-teaming",
+    "description": "Conference talks and workshops spanning offense, defense and purple teaming",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-081",
+    "name": "x33fcon",
+    "url": "https://www.youtube.com/@x33fcon",
+    "subDomain": "purple-teaming",
+    "description": "Talks from the red/blue/purple team collaboration conference",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-082",
+    "name": "Chris Greer",
+    "url": "https://www.youtube.com/@ChrisGreer",
+    "subDomain": "network-security",
+    "description": "Wireshark and packet analysis tutorials for troubleshooting and security",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-083",
+    "name": "Active Countermeasures",
+    "url": "https://www.youtube.com/@activecountermeasures",
+    "subDomain": "blue-teaming",
+    "description": "Network threat hunting webcasts: beacons, Zeek, RITA and AC-Hunter",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-084",
+    "name": "Josh Madakor",
+    "url": "https://www.youtube.com/@JoshMadakor",
+    "subDomain": "soc",
+    "description": "SOC analyst home labs (Azure Sentinel, honeypots) and cybersecurity career guidance",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-085",
+    "name": "fwd:cloudsec",
+    "url": "https://www.youtube.com/@fwdcloudsec",
+    "subDomain": "cloud-security",
+    "description": "Community cloud security conference talks on AWS, Azure and GCP research",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-086",
+    "name": "SANS Cloud Security",
+    "url": "https://www.youtube.com/@SANSCloudSecurity",
+    "subDomain": "cloud-security",
+    "description": "Free SANS cloud security webcasts, summits and ACE talks",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-087",
+    "name": "Cloud Security Alliance",
+    "url": "https://www.youtube.com/@CloudSecurityAllianceDotOrg",
+    "subDomain": "grc",
+    "description": "CSA webinars on cloud governance, CCM/STAR assurance and CCSK topics",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-088",
+    "name": "GRC Academy",
+    "url": "https://www.youtube.com/@GRCAcademy",
+    "subDomain": "grc",
+    "description": "Practical governance, risk and compliance lessons and career content",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-089",
+    "name": "Magnet Forensics",
+    "url": "https://www.youtube.com/@MagnetForensics1",
+    "subDomain": "digital-forensics",
+    "description": "Digital forensics webinars and artifact deep dives for computer and mobile investigations",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-090",
+    "name": "CISA",
+    "url": "https://www.youtube.com/@CISAgov",
+    "subDomain": "incident-response",
+    "description": "US CISA advisories, incident response guidance and secure-by-design talks",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-091",
+    "name": "Black Hat",
+    "url": "https://www.youtube.com/@BlackHatOfficialYT",
+    "subDomain": "threat-intelligence",
+    "description": "Black Hat Briefings: cutting-edge security research and threat talks",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-092",
+    "name": "Recorded Future",
+    "url": "https://www.youtube.com/@RecordedFuture",
+    "subDomain": "threat-intelligence",
+    "description": "Threat intelligence research, adversary trends and CTI webinars",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-093",
+    "name": "LaurieWired",
+    "url": "https://www.youtube.com/@LaurieWired",
+    "subDomain": "mobile-security",
+    "description": "Reverse engineering, Android malware and low-level computing explained",
+    "subscriberRange": "500K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-094",
+    "name": "Low Level",
+    "url": "https://www.youtube.com/@LowLevelTV",
+    "subDomain": "reverse-engineering",
+    "description": "Low-level programming, memory corruption and vulnerability breakdowns",
+    "subscriberRange": "1M+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-095",
+    "name": "pwn.college",
+    "url": "https://www.youtube.com/@pwncollege",
+    "subDomain": "reverse-engineering",
+    "description": "Arizona State University lectures accompanying the free pwn.college dojos",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-096",
+    "name": "Gynvael Coldwind",
+    "url": "https://www.youtube.com/@GynvaelEN",
+    "subDomain": "reverse-engineering",
+    "description": "Reverse engineering, CTF and low-level security streams",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-097",
+    "name": "Off By One Security",
+    "url": "https://www.youtube.com/@OffByOneSecurity",
+    "subDomain": "reverse-engineering",
+    "description": "Stephen Sims' exploit development and vulnerability research streams",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-098",
+    "name": "Malware Analysis For Hedgehogs",
+    "url": "https://www.youtube.com/@MalwareAnalysisForHedgehogs",
+    "subDomain": "malware-analysis",
+    "description": "Practical malware reverse engineering and unpacking tutorials",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-099",
+    "name": "Josh Stroschein - The Cyber Yeti",
+    "url": "https://www.youtube.com/@jstrosch",
+    "subDomain": "malware-analysis",
+    "description": "Malware analysis, reverse engineering and shellcode analysis lessons",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-100",
+    "name": "Matt Brown",
+    "url": "https://www.youtube.com/@mattbrwn",
+    "subDomain": "iot-security",
+    "description": "Real-world IoT and embedded device hacking and bug hunting",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-101",
+    "name": "Joe Grand",
+    "url": "https://www.youtube.com/@JoeGrand",
+    "subDomain": "iot-security",
+    "description": "Hardware hacking projects, glitching and device teardowns",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-102",
+    "name": "Mike Holcomb",
+    "url": "https://www.youtube.com/@utilsec",
+    "subDomain": "iot-security",
+    "description": "OT/ICS cybersecurity lessons, including a free ICS/OT security course",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-103",
+    "name": "SANS ICS Security",
+    "url": "https://www.youtube.com/@SANSICSSecurity",
+    "subDomain": "iot-security",
+    "description": "Free SANS ICS/OT security webcasts and summit talks",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-104",
+    "name": "Mobile Hacking Lab",
+    "url": "https://www.youtube.com/@MobileHackingLab",
+    "subDomain": "mobile-security",
+    "description": "Android and iOS app security testing tutorials and labs",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-105",
+    "name": "IACR",
+    "url": "https://www.youtube.com/@TheIACR",
+    "subDomain": "cryptography",
+    "description": "International Association for Cryptologic Research: Real World Crypto and conference talks",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-106",
+    "name": "Microsoft Security",
+    "url": "https://www.youtube.com/@MicrosoftSecurity",
+    "subDomain": "iam",
+    "description": "Microsoft Entra, Defender and Sentinel how-tos and security talks",
+    "subscriberRange": "50K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-107",
+    "name": "Matt Soseman",
+    "url": "https://www.youtube.com/@MattSoseman",
+    "subDomain": "iam",
+    "description": "Microsoft Entra ID, Conditional Access and identity security walkthroughs",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-108",
+    "name": "Identiverse",
+    "url": "https://www.youtube.com/@Identiverse",
+    "subDomain": "iam",
+    "description": "Identity security conference talks on IAM, zero trust and authentication",
+    "subscriberRange": "1K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-109",
+    "name": "CNCF",
+    "url": "https://www.youtube.com/@cncf",
+    "subDomain": "devsecops",
+    "description": "KubeCon and CloudNativeSecurityCon talks on Kubernetes and supply-chain security",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-110",
+    "name": "S4 Events",
+    "url": "https://www.youtube.com/@S4Events",
+    "subDomain": "iot-security",
+    "description": "Talks from S4, the leading OT/ICS security conference",
+    "subscriberRange": "5K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-111",
+    "name": "ConvoCourses",
+    "url": "https://www.youtube.com/@convocourses",
+    "subDomain": "grc",
+    "description": "NIST RMF, compliance and GRC analyst career lessons and live Q&A",
+    "subscriberRange": "10K+",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "ch-112",
+    "name": "Inside Cloud and Security",
+    "url": "https://www.youtube.com/@InsideCloudandSecurity",
+    "subDomain": "grc",
+    "description": "CISSP and CCSP exam prep plus Microsoft cloud security lessons (Pete Zerger)",
+    "subscriberRange": "100K+",
+    "lastVerified": "2026-12-05"
+  }
+]

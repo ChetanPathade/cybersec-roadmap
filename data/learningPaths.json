@@ -1,0 +1,1859 @@
+{
+  "network-security": {
+    "beginner": {
+      "intro": "By the end you can explain how packets move across a network and spot the basics in a Wireshark capture.",
+      "steps": [
+        {
+          "resourceId": "res-netsec-024",
+          "why": "Watch TCP handshakes and flags explained on real packets before any theory."
+        },
+        {
+          "resourceId": "res-netsec-001",
+          "why": "Work through the OSI model, IP addressing and core protocols at your own pace."
+        },
+        {
+          "resourceId": "res-netsec-005",
+          "why": "Learn what a firewall actually filters and where it sits in a network."
+        },
+        {
+          "resourceId": "res-netsec-023",
+          "why": "See how DDoS attacks abuse those same protocols at scale."
+        },
+        {
+          "resourceId": "res-netsec-004",
+          "why": "Practise addressing, ports and protocols in a guided browser lab."
+        },
+        {
+          "resourceId": "res-netsec-020",
+          "why": "Keep the Wireshark guide open as your filter and dissector reference."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can hunt suspicious traffic in captures and run IDS and network sensors like Suricata and Zeek.",
+      "steps": [
+        {
+          "resourceId": "res-netsec-022",
+          "why": "Ground yourself in firewall policy design per NIST before tuning defenses."
+        },
+        {
+          "resourceId": "res-netsec-008",
+          "why": "Scan a network with Nmap to see it the way an attacker does."
+        },
+        {
+          "resourceId": "res-netsec-006",
+          "why": "Follow along as an expert hunts attacker traffic in Wireshark."
+        },
+        {
+          "resourceId": "res-netsec-007",
+          "why": "Practise network attacks and defenses in TryHackMe's guided module."
+        },
+        {
+          "resourceId": "res-netsec-021",
+          "why": "Analyse real sample captures on your own to sharpen your eye."
+        },
+        {
+          "resourceId": "res-netsec-009",
+          "why": "Learn how Suricata turns signatures into IDS/IPS alerts."
+        },
+        {
+          "resourceId": "res-netsec-016",
+          "why": "Use Zeek's docs as the reference for turning traffic into logs."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can write IDS rules, detect beaconing, harden firewalls and plan a zero trust architecture.",
+      "steps": [
+        {
+          "resourceId": "res-netsec-013",
+          "why": "Read NIST's zero trust definition to frame modern network design."
+        },
+        {
+          "resourceId": "res-netsec-018",
+          "why": "Map zero trust into maturity stages you can apply to a real organisation."
+        },
+        {
+          "resourceId": "res-netsec-011",
+          "why": "Write and tune your own Snort 3 detection rules."
+        },
+        {
+          "resourceId": "res-netsec-014",
+          "why": "Deploy RITA to find C2 beaconing hidden in Zeek logs."
+        },
+        {
+          "resourceId": "res-netsec-015",
+          "why": "Build and harden a pfSense firewall as a hands-on reference lab."
+        }
+      ]
+    }
+  },
+  "penetration-testing": {
+    "beginner": {
+      "intro": "By the end you are comfortable in Linux, follow a pentest methodology and have solved your first CTF challenges.",
+      "steps": [
+        {
+          "resourceId": "res-pentest-003",
+          "why": "Get a quick, friendly tour of the Linux shell hackers live in."
+        },
+        {
+          "resourceId": "res-pentest-016",
+          "why": "Drill Linux commands level by level in the Bandit wargame."
+        },
+        {
+          "resourceId": "res-pentest-005",
+          "why": "Learn the phases of a pentest so later tools fit a clear process."
+        },
+        {
+          "resourceId": "res-pentest-001",
+          "why": "Watch a full ethical hacking course covering recon through exploitation."
+        },
+        {
+          "resourceId": "res-pentest-004",
+          "why": "Test yourself on beginner CTF puzzles across many categories."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can own easy-to-medium boxes end to end: enumerate, exploit with Metasploit and escalate privileges.",
+      "steps": [
+        {
+          "resourceId": "res-pentest-006",
+          "why": "Learn Metasploit properly from the team that builds it."
+        },
+        {
+          "resourceId": "res-pentest-007",
+          "why": "Root your first HackTheBox machines with guided Starting Point hints."
+        },
+        {
+          "resourceId": "res-pentest-009",
+          "why": "Practise Linux privilege escalation techniques in a guided room."
+        },
+        {
+          "resourceId": "res-pentest-020",
+          "why": "Use HackTricks as your Linux privesc checklist on every box."
+        },
+        {
+          "resourceId": "res-pentest-012",
+          "why": "Look up abusable binaries the moment you find sudo or SUID rights."
+        },
+        {
+          "resourceId": "res-pentest-019",
+          "why": "Work independent boxes in Proving Grounds to build exam-style stamina."
+        },
+        {
+          "resourceId": "res-pentest-024",
+          "why": "Compare your approach with 0xdf's detailed writeups after each box."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can attack Active Directory, sidestep basic EDR and have a structured OSCP-level practice plan.",
+      "steps": [
+        {
+          "resourceId": "res-pentest-015",
+          "why": "Learn how Active Directory works before you try to break it."
+        },
+        {
+          "resourceId": "res-pentest-014",
+          "why": "Use The Hacker Recipes as your AD attack playbook."
+        },
+        {
+          "resourceId": "res-pentest-025",
+          "why": "Follow TJnull's curated machine list to practise at OSCP level."
+        },
+        {
+          "resourceId": "res-pentest-011",
+          "why": "Watch IppSec solve the same boxes to pick up methodology tricks."
+        },
+        {
+          "resourceId": "res-pentest-013",
+          "why": "Understand how AV/EDR detects you and the basics of evading it."
+        }
+      ]
+    }
+  },
+  "web-application-security": {
+    "beginner": {
+      "intro": "By the end you understand the OWASP Top 10 and have exploited XSS and SQL injection in deliberately vulnerable apps.",
+      "steps": [
+        {
+          "resourceId": "res-websec-001",
+          "why": "Learn the OWASP Top 10 categories that frame all web security work."
+        },
+        {
+          "resourceId": "res-websec-005",
+          "why": "Understand how SQL injection works in a short, clear read."
+        },
+        {
+          "resourceId": "res-websec-004",
+          "why": "See XSS explained visually in a quick animated video."
+        },
+        {
+          "resourceId": "res-websec-016",
+          "why": "Take Hacker101's free class to connect bugs to real bug bounty work."
+        },
+        {
+          "resourceId": "res-websec-003",
+          "why": "Try your first web attacks in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-websec-018",
+          "why": "Exploit DVWA at rising difficulty levels on your own machine."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can find and exploit common web vulnerabilities and follow a professional testing methodology.",
+      "steps": [
+        {
+          "resourceId": "res-websec-006",
+          "why": "Work through PortSwigger's free academy, the gold standard for web bugs."
+        },
+        {
+          "resourceId": "res-websec-008",
+          "why": "Go deeper on SSRF, a high-impact bug in modern apps."
+        },
+        {
+          "resourceId": "res-websec-009",
+          "why": "Hunt Juice Shop's scoreboard challenges without step-by-step guides."
+        },
+        {
+          "resourceId": "res-websec-021",
+          "why": "Attack a realistic microservice API to practise API-specific bugs."
+        },
+        {
+          "resourceId": "res-websec-010",
+          "why": "Learn how bug bounty hunters choose targets and report findings."
+        },
+        {
+          "resourceId": "res-websec-022",
+          "why": "Study disclosed reports to see what real, paid bugs look like."
+        },
+        {
+          "resourceId": "res-websec-007",
+          "why": "Keep the OWASP testing guide as your methodology checklist."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can exploit deserialization, prototype pollution and race conditions and track new research.",
+      "steps": [
+        {
+          "resourceId": "res-websec-013",
+          "why": "Understand why insecure deserialization leads to remote code execution."
+        },
+        {
+          "resourceId": "res-websec-015",
+          "why": "Learn prototype pollution, a JavaScript-specific attack class."
+        },
+        {
+          "resourceId": "res-websec-014",
+          "why": "Study single-packet race condition attacks from the original research."
+        },
+        {
+          "resourceId": "res-webapp-018",
+          "why": "Test yourself on PortSwigger labs where the bug class is hidden."
+        },
+        {
+          "resourceId": "res-websec-012",
+          "why": "Read the year's top web hacking techniques to stay current."
+        },
+        {
+          "resourceId": "res-websec-011",
+          "why": "Keep PayloadsAllTheThings handy as your payload reference."
+        }
+      ]
+    }
+  },
+  "cloud-security": {
+    "beginner": {
+      "intro": "By the end you understand the shared responsibility model and have exploited classic AWS misconfigurations.",
+      "steps": [
+        {
+          "resourceId": "res-cloud-003",
+          "why": "Get a quick overview of what cloud security actually covers."
+        },
+        {
+          "resourceId": "res-cloud-002",
+          "why": "Read the core concepts: shared responsibility, identity and data protection."
+        },
+        {
+          "resourceId": "res-cloud-001",
+          "why": "Learn AWS services and terminology from AWS's own free course."
+        },
+        {
+          "resourceId": "res-cloud-005",
+          "why": "Practise cloud security fundamentals in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-cloud-016",
+          "why": "Exploit real S3 and IAM misconfigurations in the flAWS challenge."
+        },
+        {
+          "resourceId": "res-cloud-023",
+          "why": "Use the Kubernetes Top 10 as your intro to container risks."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can attack and defend AWS and Kubernetes environments and audit them against best practice.",
+      "steps": [
+        {
+          "resourceId": "res-cloud-006",
+          "why": "Learn AWS's own security best practices as your defensive baseline."
+        },
+        {
+          "resourceId": "res-cloud-018",
+          "why": "See how cloud attacks actually work with Hacking The Cloud's techniques."
+        },
+        {
+          "resourceId": "res-cloud-017",
+          "why": "Play both attacker and defender in flAWS2 to see each side."
+        },
+        {
+          "resourceId": "res-cloud-027",
+          "why": "Watch how flAWS2 attacks show up in CloudTrail logs."
+        },
+        {
+          "resourceId": "res-cloud-019",
+          "why": "Solve Wiz's IAM and Kubernetes CTFs on your own."
+        },
+        {
+          "resourceId": "res-cloud-020",
+          "why": "Use CloudFoxable to practise finding attack paths in AWS."
+        },
+        {
+          "resourceId": "res-cloud-007",
+          "why": "Refer to Kubernetes security best practices when hardening clusters."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can chain AWS IAM privilege escalation, attack Kubernetes and harden clusters to CIS and NSA guidance.",
+      "steps": [
+        {
+          "resourceId": "res-cloud-013",
+          "why": "Learn the IAM privilege escalation paths attackers rely on in AWS."
+        },
+        {
+          "resourceId": "res-cloud-011",
+          "why": "Exploit CloudGoat scenarios to chain escalations end to end."
+        },
+        {
+          "resourceId": "res-cloud-014",
+          "why": "Break into Kubernetes Goat to learn container escape and cluster attacks."
+        },
+        {
+          "resourceId": "res-cloud-022",
+          "why": "Emulate cloud attacks with Stratus Red Team to test your detections."
+        },
+        {
+          "resourceId": "res-cloud-024",
+          "why": "Harden clusters using the NSA/CISA Kubernetes guidance."
+        },
+        {
+          "resourceId": "res-cloud-015",
+          "why": "Keep CIS cloud benchmarks as your configuration audit reference."
+        }
+      ]
+    }
+  },
+  "soc": {
+    "beginner": {
+      "intro": "By the end you can triage alerts, read Windows event logs and run basic SIEM searches like a Level 1 analyst.",
+      "steps": [
+        {
+          "resourceId": "res-soc-004",
+          "why": "Get a short overview of what blue teams and SOC analysts do."
+        },
+        {
+          "resourceId": "res-soc-005",
+          "why": "Learn to read Windows event logs, the core of SOC triage."
+        },
+        {
+          "resourceId": "res-soc-006",
+          "why": "Learn SIEM searching with Splunk's free courses."
+        },
+        {
+          "resourceId": "res-soc-001",
+          "why": "Triage simulated alerts in LetsDefend as if on shift."
+        },
+        {
+          "resourceId": "res-soc-021",
+          "why": "Build your own home SOC lab across 30 guided days."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can investigate full incidents in a SIEM, hunt with a framework and use shared detection content.",
+      "steps": [
+        {
+          "resourceId": "res-soc-003",
+          "why": "Read MITRE's playbook on how effective SOCs are organised."
+        },
+        {
+          "resourceId": "res-soc-008",
+          "why": "See why Splunk skills matter and how analysts use them daily."
+        },
+        {
+          "resourceId": "res-soc-010",
+          "why": "Deepen investigation skills in TryHackMe's SOC Level 2 path."
+        },
+        {
+          "resourceId": "res-soc-016",
+          "why": "Investigate a full breach dataset in Boss of the SOC v3."
+        },
+        {
+          "resourceId": "res-soc-007",
+          "why": "Solve CyberDefenders challenges on your own to build confidence."
+        },
+        {
+          "resourceId": "res-soc-024",
+          "why": "Learn the PEAK framework to structure your threat hunts."
+        },
+        {
+          "resourceId": "res-soc-022",
+          "why": "Browse Splunk's detection library for analytics you can reuse."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can write and document detections as code, hunt with notebooks and assess your SOC's maturity.",
+      "steps": [
+        {
+          "resourceId": "res-soc-012",
+          "why": "Learn Palantir's ADS format for documenting every detection."
+        },
+        {
+          "resourceId": "res-soc-011",
+          "why": "Write portable detections with Sigma rules."
+        },
+        {
+          "resourceId": "res-soc-013",
+          "why": "Study Elastic's production rules to see detection-as-code done well."
+        },
+        {
+          "resourceId": "res-soc-015",
+          "why": "Practise hypothesis-driven hunts with OTRF's playbook notebooks."
+        },
+        {
+          "resourceId": "res-soc-019",
+          "why": "Go deep on Microsoft Sentinel if your SOC runs on it."
+        },
+        {
+          "resourceId": "res-soc-014",
+          "why": "Use SOC-CMM to measure and plan your SOC's maturity."
+        }
+      ]
+    }
+  },
+  "application-security": {
+    "beginner": {
+      "intro": "By the end you know how to build security into the development lifecycle and can spot insecure code patterns.",
+      "steps": [
+        {
+          "resourceId": "res-appsec-014",
+          "why": "Read the threat modeling manifesto's core values in twenty minutes."
+        },
+        {
+          "resourceId": "res-appsec-010",
+          "why": "Learn the proactive controls every developer should build in."
+        },
+        {
+          "resourceId": "res-appsec-003",
+          "why": "Work through Snyk's short lessons on common vulnerabilities."
+        },
+        {
+          "resourceId": "res-appsec-002",
+          "why": "Practise secure SDLC concepts in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-appsec-013",
+          "why": "Find and fix vulnerable code in GitHub's Secure Code Game."
+        },
+        {
+          "resourceId": "res-appsec-011",
+          "why": "Keep the OWASP Developer Guide as your go-to reference."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can threat model a design, review code for flaws and write your own static analysis rules.",
+      "steps": [
+        {
+          "resourceId": "res-appsec-015",
+          "why": "Learn Shostack's four-question approach to threat modeling."
+        },
+        {
+          "resourceId": "res-appsec-016",
+          "why": "Draw your first threat model with OWASP Threat Dragon."
+        },
+        {
+          "resourceId": "res-appsec-006",
+          "why": "Learn API-specific risks in this free API security course."
+        },
+        {
+          "resourceId": "res-appsec-005",
+          "why": "Use the code review guide to review code systematically for flaws."
+        },
+        {
+          "resourceId": "res-appsec-017",
+          "why": "Write your own Semgrep rules to catch bugs automatically."
+        },
+        {
+          "resourceId": "res-appsec-019",
+          "why": "Hunt for leaked secrets in WrongSecrets' hands-on challenges."
+        },
+        {
+          "resourceId": "res-appsec-004",
+          "why": "Keep the OWASP Cheat Sheets close for fixes to specific issues."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can run an AppSec program against ASVS and SSDF, model threats at scale and query code with CodeQL.",
+      "steps": [
+        {
+          "resourceId": "res-appsec-008",
+          "why": "Refine threat modeling into a repeatable team practice."
+        },
+        {
+          "resourceId": "res-appsec-009",
+          "why": "Map your secure development practices to NIST's SSDF."
+        },
+        {
+          "resourceId": "res-appsec-007",
+          "why": "Use ASVS 5.0 to set verifiable security requirements per app."
+        },
+        {
+          "resourceId": "res-appsec-018",
+          "why": "Write CodeQL queries to find variants of real bugs."
+        },
+        {
+          "resourceId": "res-appsec-020",
+          "why": "Read Google's book on designing secure, reliable systems."
+        }
+      ]
+    }
+  },
+  "digital-forensics": {
+    "beginner": {
+      "intro": "By the end you understand the forensic process and know which Windows artifacts reveal user and attacker activity.",
+      "steps": [
+        {
+          "resourceId": "res-forensics-001",
+          "why": "Learn the forensic process hands-on in a guided intro room."
+        },
+        {
+          "resourceId": "res-forensics-002",
+          "why": "See key Windows artifacts explained by 13Cubed."
+        },
+        {
+          "resourceId": "res-forensics-003",
+          "why": "Keep the SANS poster as your map of where each artifact lives."
+        },
+        {
+          "resourceId": "res-forensics-021",
+          "why": "Watch DFIR Science's practical lessons on tools and methods."
+        },
+        {
+          "resourceId": "res-forensics-019",
+          "why": "Use AboutDFIR to find tools, datasets and challenges."
+        },
+        {
+          "resourceId": "res-forensics-020",
+          "why": "Follow This Week in 4n6 to keep up with the field."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can analyse disk images and memory dumps with Autopsy, Zimmerman tools and Volatility 3.",
+      "steps": [
+        {
+          "resourceId": "res-forensics-004",
+          "why": "Learn Autopsy to examine disk images in a GUI."
+        },
+        {
+          "resourceId": "res-forensics-005",
+          "why": "Watch Eric Zimmerman walk through registry analysis."
+        },
+        {
+          "resourceId": "res-forensics-010",
+          "why": "Set up Zimmerman's tools for parsing Windows artifacts."
+        },
+        {
+          "resourceId": "res-forensics-012",
+          "why": "Learn why memory forensics catches what disk analysis misses."
+        },
+        {
+          "resourceId": "res-forensics-011",
+          "why": "Use Volatility 3 docs to analyse your first memory dump."
+        },
+        {
+          "resourceId": "res-forensics-006",
+          "why": "Solve forensics challenges on CyberDefenders to test yourself."
+        },
+        {
+          "resourceId": "res-forensics-015",
+          "why": "Use Timesketch to build collaborative investigation timelines."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can build super-timelines, analyse memory at speed and investigate network and mobile evidence.",
+      "steps": [
+        {
+          "resourceId": "res-forensics-007",
+          "why": "Watch a fast, practical Volatility 3 memory triage workflow."
+        },
+        {
+          "resourceId": "res-forensics-013",
+          "why": "Mount memory as a file system with MemProcFS for faster analysis."
+        },
+        {
+          "resourceId": "res-forensics-014",
+          "why": "Build super-timelines across evidence sources with Plaso."
+        },
+        {
+          "resourceId": "res-forensics-018",
+          "why": "Work Ali Hadi's realistic case datasets from start to finish."
+        },
+        {
+          "resourceId": "res-forensics-009",
+          "why": "Use the network forensics poster as your traffic analysis guide."
+        },
+        {
+          "resourceId": "res-forensics-008",
+          "why": "Reference the smartphone poster when evidence moves to mobile."
+        }
+      ]
+    }
+  },
+  "incident-response": {
+    "beginner": {
+      "intro": "By the end you know the incident response lifecycle and can talk through how to handle a ransomware incident.",
+      "steps": [
+        {
+          "resourceId": "res-ir-003",
+          "why": "Learn the six classic IR phases from SANS's handbook."
+        },
+        {
+          "resourceId": "res-ir-001",
+          "why": "Map those phases to NIST's current CSF 2.0-aligned guidance."
+        },
+        {
+          "resourceId": "res-ir-002",
+          "why": "Practise IR fundamentals in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-ir-014",
+          "why": "Run a tabletop incident with friends using Backdoors & Breaches."
+        },
+        {
+          "resourceId": "res-ir-011",
+          "why": "Keep CISA's ransomware guide as your response checklist."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can triage Windows hosts at scale, follow playbooks and run a realistic tabletop exercise.",
+      "steps": [
+        {
+          "resourceId": "res-ir-005",
+          "why": "Use the SANS poster to frame a dynamic response approach."
+        },
+        {
+          "resourceId": "res-ir-012",
+          "why": "Study Microsoft's playbooks for phishing and compromise scenarios."
+        },
+        {
+          "resourceId": "res-ir-006",
+          "why": "Learn fast live response with built-in PowerShell."
+        },
+        {
+          "resourceId": "res-ir-017",
+          "why": "Triage event logs quickly with Hayabusa's Sigma-based hunting."
+        },
+        {
+          "resourceId": "res-ir-004",
+          "why": "Investigate realistic incidents on Blue Team Labs Online."
+        },
+        {
+          "resourceId": "res-ir-013",
+          "why": "Run a CISA tabletop exercise package with your team."
+        },
+        {
+          "resourceId": "res-ir-015",
+          "why": "Read DFIR Report cases to learn real intrusion timelines."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can respond across endpoints and clouds with Velociraptor, track cases and collect M365 evidence.",
+      "steps": [
+        {
+          "resourceId": "res-ir-009",
+          "why": "Watch live response at scale with Velociraptor in action."
+        },
+        {
+          "resourceId": "res-ir-008",
+          "why": "Set up TheHive to manage cases and collaborate during incidents."
+        },
+        {
+          "resourceId": "res-ir-019",
+          "why": "Collect Microsoft 365 and Entra evidence with Invictus's toolkit."
+        },
+        {
+          "resourceId": "res-ir-007",
+          "why": "Plan cloud incident response using AWS's official guide."
+        }
+      ]
+    }
+  },
+  "malware-analysis": {
+    "beginner": {
+      "intro": "By the end you can safely detonate samples in sandboxes and set up a Windows analysis lab.",
+      "steps": [
+        {
+          "resourceId": "res-malware-001",
+          "why": "Learn static vs dynamic analysis and lab safety basics."
+        },
+        {
+          "resourceId": "res-malware-002",
+          "why": "Watch real malware run interactively in ANY.RUN's sandbox."
+        },
+        {
+          "resourceId": "res-malware-013",
+          "why": "Compare sandbox reports from Hybrid Analysis on the same sample."
+        },
+        {
+          "resourceId": "res-malware-003",
+          "why": "Find real samples to study, safely, from MalwareBazaar."
+        },
+        {
+          "resourceId": "res-malware-010",
+          "why": "Build a Windows analysis VM with FLARE-VM."
+        },
+        {
+          "resourceId": "res-malware-011",
+          "why": "Learn Sysinternals tools to watch processes, files and registry."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can triage and unpack real malware, analyse its traffic and describe behaviours in standard terms.",
+      "steps": [
+        {
+          "resourceId": "res-malware-004",
+          "why": "Take HuskyHacks' full course on practical malware analysis."
+        },
+        {
+          "resourceId": "res-malware-005",
+          "why": "Add REMnux to your lab for Linux-based analysis tools."
+        },
+        {
+          "resourceId": "res-malware-006",
+          "why": "Analyse infection traffic from real pcaps on your own."
+        },
+        {
+          "resourceId": "res-malware-014",
+          "why": "Unpack packed samples automatically with UnpacMe."
+        },
+        {
+          "resourceId": "res-malware-015",
+          "why": "Learn the evasion tricks malware uses against analysts."
+        },
+        {
+          "resourceId": "res-malware-017",
+          "why": "Describe behaviours consistently using the MBC catalog."
+        },
+        {
+          "resourceId": "res-malware-016",
+          "why": "Look up malware families and references in Malpedia."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can reverse complex malware, write YARA rules for it and tackle Flare-On-level challenges.",
+      "steps": [
+        {
+          "resourceId": "res-malware-007",
+          "why": "Watch OALabs reverse real malware at a professional level."
+        },
+        {
+          "resourceId": "res-malware-019",
+          "why": "Work through hasherezade's in-depth malware training."
+        },
+        {
+          "resourceId": "res-malware-009",
+          "why": "Write YARA rules to detect the families you analyse."
+        },
+        {
+          "resourceId": "res-malware-008",
+          "why": "Test yourself on past Flare-On reversing challenges."
+        },
+        {
+          "resourceId": "res-malware-020",
+          "why": "Follow OALabs research for current techniques and tooling."
+        }
+      ]
+    }
+  },
+  "cryptography": {
+    "beginner": {
+      "intro": "By the end you understand symmetric and public-key crypto, how TLS uses them and can solve CryptoHack basics.",
+      "steps": [
+        {
+          "resourceId": "res-crypto-001",
+          "why": "Build intuition from ciphers to modular math with Khan Academy."
+        },
+        {
+          "resourceId": "res-crypto-002",
+          "why": "See how public-key cryptography works in a short video."
+        },
+        {
+          "resourceId": "res-crypto-008",
+          "why": "Learn how TLS puts encryption to work on the web."
+        },
+        {
+          "resourceId": "res-crypto-003",
+          "why": "Solve CryptoHack's intro challenges to learn by doing."
+        },
+        {
+          "resourceId": "res-crypto-013",
+          "why": "Use Nakov's free book as a practical reference for crypto in code."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can reason about crypto security, pick safe primitives and walk through a TLS 1.3 handshake.",
+      "steps": [
+        {
+          "resourceId": "res-crypto-005",
+          "why": "Get a quick visual walkthrough of how AES works."
+        },
+        {
+          "resourceId": "res-crypto-004",
+          "why": "Learn the maths properly from Christof Paar's lecture series."
+        },
+        {
+          "resourceId": "res-crypto-010",
+          "why": "Take Dan Boneh's classic course on how crypto is proven secure."
+        },
+        {
+          "resourceId": "res-crypto-017",
+          "why": "Trace every byte of a real TLS 1.3 connection."
+        },
+        {
+          "resourceId": "res-crypto-006",
+          "why": "Learn which algorithms to pick in practice from Latacora."
+        },
+        {
+          "resourceId": "res-crypto-018",
+          "why": "Generate safe TLS server configs with Mozilla's tool."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can break flawed crypto implementations, test libraries and understand post-quantum standards.",
+      "steps": [
+        {
+          "resourceId": "res-crypto-007",
+          "why": "Break real crypto by building attacks in the Cryptopals challenges."
+        },
+        {
+          "resourceId": "res-crypto-019",
+          "why": "Test crypto libraries for known edge-case bugs with Wycheproof."
+        },
+        {
+          "resourceId": "res-crypto-009",
+          "why": "Learn NIST's post-quantum standards and the migration ahead."
+        },
+        {
+          "resourceId": "res-crypto-015",
+          "why": "Study Boneh and Shoup's graduate text for formal depth."
+        },
+        {
+          "resourceId": "res-crypto-021",
+          "why": "Follow Filippo Valsorda for real-world crypto engineering insight."
+        },
+        {
+          "resourceId": "res-crypto-016",
+          "why": "Keep the Handbook of Applied Cryptography as a reference."
+        }
+      ]
+    }
+  },
+  "grc": {
+    "beginner": {
+      "intro": "By the end you can explain NIST CSF 2.0, ISO 27001 and SOC 2 and what a risk assessment involves.",
+      "steps": [
+        {
+          "resourceId": "res-grc-002",
+          "why": "Learn what GRC work looks like day to day."
+        },
+        {
+          "resourceId": "res-grc-011",
+          "why": "Get NIST's four-minute overview of CSF 2.0."
+        },
+        {
+          "resourceId": "res-grc-001",
+          "why": "Read the CSF 2.0 core functions and how they fit together."
+        },
+        {
+          "resourceId": "res-grc-012",
+          "why": "Understand how a cyber risk assessment is actually run."
+        },
+        {
+          "resourceId": "res-grc-003",
+          "why": "Learn what ISO 27001 certification means and why it matters."
+        },
+        {
+          "resourceId": "res-grc-008",
+          "why": "Get a full plain-English walkthrough of SOC 2."
+        },
+        {
+          "resourceId": "res-grc-010",
+          "why": "Use the quick-start guides to apply CSF to a real organisation."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can run a risk assessment, map controls across frameworks and quantify risk in business terms.",
+      "steps": [
+        {
+          "resourceId": "res-grc-004",
+          "why": "Learn the NIST RMF steps for managing system risk."
+        },
+        {
+          "resourceId": "res-grc-007",
+          "why": "Run risk assessments using NIST's SP 800-30 method."
+        },
+        {
+          "resourceId": "res-grc-005",
+          "why": "Prioritise defenses using the CIS Critical Security Controls."
+        },
+        {
+          "resourceId": "res-grc-013",
+          "why": "Learn to quantify risk in financial terms with FAIR."
+        },
+        {
+          "resourceId": "res-grc-021",
+          "why": "Assess an organisation hands-on with CISA's free CSET tool."
+        },
+        {
+          "resourceId": "res-grc-006",
+          "why": "Use SP 800-53 as your detailed control catalogue."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can fold privacy risk into your program and automate compliance documentation as code.",
+      "steps": [
+        {
+          "resourceId": "res-grc-009",
+          "why": "Extend risk management to privacy with NIST's Privacy Framework."
+        },
+        {
+          "resourceId": "res-grc-020",
+          "why": "Automate control documentation as machine-readable OSCAL."
+        }
+      ]
+    }
+  },
+  "iam": {
+    "beginner": {
+      "intro": "By the end you understand authentication vs authorization, how OAuth, OIDC and JWTs work and why passkeys matter.",
+      "steps": [
+        {
+          "resourceId": "res-iam-003",
+          "why": "Learn core IAM concepts: identity, authentication and authorization."
+        },
+        {
+          "resourceId": "res-iam-014",
+          "why": "Understand OAuth 2.0 and OIDC flows in plain English."
+        },
+        {
+          "resourceId": "res-iam-013",
+          "why": "See how OpenID Connect adds identity on top of OAuth."
+        },
+        {
+          "resourceId": "res-iam-015",
+          "why": "Decode a JWT and learn what each part means."
+        },
+        {
+          "resourceId": "res-iam-020",
+          "why": "Learn why passkeys replace passwords and resist phishing."
+        },
+        {
+          "resourceId": "res-iam-001",
+          "why": "Create users, roles and policies hands-on in AWS IAM."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can implement identity standards, apply NIST assurance levels and exploit flawed OAuth flows.",
+      "steps": [
+        {
+          "resourceId": "res-iam-011",
+          "why": "Read Aaron Parecki's clear guide to every OAuth 2.0 flow."
+        },
+        {
+          "resourceId": "res-iam-005",
+          "why": "Implement OAuth and OIDC correctly using Okta's developer docs."
+        },
+        {
+          "resourceId": "res-iam-004",
+          "why": "Learn NIST's identity assurance levels and authenticator rules."
+        },
+        {
+          "resourceId": "res-iam-016",
+          "why": "Exploit broken OAuth implementations in PortSwigger labs."
+        },
+        {
+          "resourceId": "res-iam-006",
+          "why": "Learn to find Active Directory identity risks in a real network."
+        },
+        {
+          "resourceId": "res-iam-002",
+          "why": "Practise enterprise identity in Entra ID through SC-300 paths."
+        },
+        {
+          "resourceId": "res-iam-010",
+          "why": "Keep the IDPro Body of Knowledge as your IAM reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can design zero trust identity, lock down privileged access and attack and defend tokens and AD.",
+      "steps": [
+        {
+          "resourceId": "res-iam-007",
+          "why": "Learn how identity anchors a zero trust architecture."
+        },
+        {
+          "resourceId": "res-iam-009",
+          "why": "Design a privileged access strategy using Microsoft's model."
+        },
+        {
+          "resourceId": "res-iam-008",
+          "why": "Master advanced AWS policies and test them with the simulator."
+        },
+        {
+          "resourceId": "res-iam-017",
+          "why": "Exploit JWT signature and key-handling flaws in PortSwigger labs."
+        },
+        {
+          "resourceId": "res-iam-018",
+          "why": "Study Sean Metcalf's research on Active Directory attacks and defenses."
+        },
+        {
+          "resourceId": "res-iam-019",
+          "why": "Use Microsoft's guide to monitor Entra ID for identity attacks."
+        }
+      ]
+    }
+  },
+  "threat-intelligence": {
+    "beginner": {
+      "intro": "By the end you understand the intelligence cycle, ATT&CK and the Pyramid of Pain and can look up IOCs.",
+      "steps": [
+        {
+          "resourceId": "res-ti-011",
+          "why": "Learn the intelligence cycle that drives all CTI work."
+        },
+        {
+          "resourceId": "res-ti-012",
+          "why": "Understand why some indicators hurt attackers more than others."
+        },
+        {
+          "resourceId": "res-ti-001",
+          "why": "Learn to describe attacker behaviour with MITRE ATT&CK."
+        },
+        {
+          "resourceId": "res-ti-002",
+          "why": "Take arcX's short free CTI course to connect the concepts."
+        },
+        {
+          "resourceId": "res-ti-003",
+          "why": "Practise using threat intel feeds in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-ti-019",
+          "why": "Search ThreatFox for live IOCs to see real-world data."
+        },
+        {
+          "resourceId": "res-ti-010",
+          "why": "Follow Katie Nickels's self-study plan to keep growing."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can map adversaries to ATT&CK, run a threat intel platform and produce structured CTI.",
+      "steps": [
+        {
+          "resourceId": "res-ti-013",
+          "why": "Read the original Cyber Kill Chain paper behind intrusion analysis."
+        },
+        {
+          "resourceId": "res-ti-021",
+          "why": "Study real threat groups and the techniques they use."
+        },
+        {
+          "resourceId": "res-ti-004",
+          "why": "Map a group's techniques into ATT&CK Navigator layers."
+        },
+        {
+          "resourceId": "res-ti-016",
+          "why": "Work through FIRST's structured CTI curriculum."
+        },
+        {
+          "resourceId": "res-ti-017",
+          "why": "Learn to share and manage indicators with MISP."
+        },
+        {
+          "resourceId": "res-ti-005",
+          "why": "Explore OpenCTI for storing and linking threat knowledge."
+        },
+        {
+          "resourceId": "res-ti-015",
+          "why": "Keep the SANS CTI cheat sheet as your quick reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can analyse intrusions with the Diamond Model, model attack flows and avoid analytic bias.",
+      "steps": [
+        {
+          "resourceId": "res-ti-007",
+          "why": "Learn the Diamond Model for structuring intrusion analysis."
+        },
+        {
+          "resourceId": "res-ti-008",
+          "why": "Apply ATT&CK to intelligence analysis with MITRE's training."
+        },
+        {
+          "resourceId": "res-ti-018",
+          "why": "Model multi-step attacks as Attack Flow diagrams."
+        },
+        {
+          "resourceId": "res-ti-009",
+          "why": "Learn how the kill chain adapts to industrial control systems."
+        },
+        {
+          "resourceId": "res-ti-014",
+          "why": "Read Heuer's classic on cognitive bias in intelligence analysis."
+        }
+      ]
+    }
+  },
+  "reverse-engineering": {
+    "beginner": {
+      "intro": "By the end you can read basic x86 assembly and navigate a binary in Ghidra.",
+      "steps": [
+        {
+          "resourceId": "res-re-001",
+          "why": "Learn x86 basics and RE tooling in Malware Unicorn's workshop."
+        },
+        {
+          "resourceId": "res-re-003",
+          "why": "Set up Ghidra and learn its core disassembly views."
+        },
+        {
+          "resourceId": "res-re-002",
+          "why": "Watch LiveOverflow explain binaries and memory from first principles."
+        },
+        {
+          "resourceId": "res-re-011",
+          "why": "Use Yurichev's free book to see how C compiles to assembly."
+        },
+        {
+          "resourceId": "res-re-010",
+          "why": "Take OST2's structured architecture classes when ready to go deeper."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can crack challenge binaries, write stack and ROP exploits and fuzz programs for bugs.",
+      "steps": [
+        {
+          "resourceId": "res-re-004",
+          "why": "Watch a practical Ghidra session on a real target."
+        },
+        {
+          "resourceId": "res-re-006",
+          "why": "Solve crackmes on your own to build RE speed."
+        },
+        {
+          "resourceId": "res-re-013",
+          "why": "Learn binary exploitation through Nightmare's CTF-based lessons."
+        },
+        {
+          "resourceId": "res-re-018",
+          "why": "Practise return-oriented programming in focused ROP challenges."
+        },
+        {
+          "resourceId": "res-re-019",
+          "why": "Work through Exploit Education's Phoenix levels independently."
+        },
+        {
+          "resourceId": "res-re-021",
+          "why": "Find real CVEs yourself with the Fuzzing101 exercises."
+        },
+        {
+          "resourceId": "res-re-014",
+          "why": "Keep ir0nstone's notes as your exploitation reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can defeat anti-analysis tricks and exploit heap and kernel-level bugs in hard challenges.",
+      "steps": [
+        {
+          "resourceId": "res-re-008",
+          "why": "Take Malware Unicorn's follow-up on packers and anti-analysis."
+        },
+        {
+          "resourceId": "res-re-007",
+          "why": "See common anti-debugging tricks and how to bypass them."
+        },
+        {
+          "resourceId": "res-re-009",
+          "why": "Work through pwn.college's structured exploitation modules."
+        },
+        {
+          "resourceId": "res-re-017",
+          "why": "Learn heap exploitation techniques one by one with how2heap."
+        },
+        {
+          "resourceId": "res-re-020",
+          "why": "Test yourself on pwnable.kr's harder challenges."
+        },
+        {
+          "resourceId": "res-re-016",
+          "why": "Read Corelan's tutorials on Windows exploit development."
+        }
+      ]
+    }
+  },
+  "red-teaming": {
+    "beginner": {
+      "intro": "By the end you understand how red teaming differs from pentesting and can map operations to ATT&CK.",
+      "steps": [
+        {
+          "resourceId": "res-redteam-002",
+          "why": "Learn what red teaming is and how it differs from pentesting."
+        },
+        {
+          "resourceId": "res-redteam-001",
+          "why": "Learn to plan operations using MITRE ATT&CK techniques."
+        },
+        {
+          "resourceId": "res-redteam-003",
+          "why": "Explore ired.team's hands-on experiments with offensive techniques."
+        },
+        {
+          "resourceId": "res-redteam-011",
+          "why": "Keep WADComs handy as a quick Windows/AD command reference."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can map AD attack paths with BloodHound, run a C2 framework and compromise a full AD lab.",
+      "steps": [
+        {
+          "resourceId": "res-redteam-005",
+          "why": "Get an overview of command-and-control frameworks and choosing one."
+        },
+        {
+          "resourceId": "res-redteam-010",
+          "why": "Use the AD mindmaps to see every attack path at a glance."
+        },
+        {
+          "resourceId": "res-redteam-012",
+          "why": "Learn BloodHound to find attack paths through Active Directory."
+        },
+        {
+          "resourceId": "res-redteam-016",
+          "why": "Set up and operate Sliver as your first C2 framework."
+        },
+        {
+          "resourceId": "res-redteam-013",
+          "why": "Attack a full multi-domain AD lab in Game of Active Directory."
+        },
+        {
+          "resourceId": "res-redteam-006",
+          "why": "Keep InternalAllTheThings as your internal network reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can emulate real adversaries end to end, run advanced C2 and follow cutting-edge AD research.",
+      "steps": [
+        {
+          "resourceId": "res-redteam-008",
+          "why": "Watch SpecterOps compromise a network in minutes via AD abuse."
+        },
+        {
+          "resourceId": "res-redteam-014",
+          "why": "Follow the GOAD walkthroughs to chain advanced AD attacks."
+        },
+        {
+          "resourceId": "res-redteam-017",
+          "why": "Run Mythic C2 for flexible, multi-agent operations."
+        },
+        {
+          "resourceId": "res-redteam-009",
+          "why": "Automate adversary emulation campaigns with Caldera."
+        },
+        {
+          "resourceId": "res-redteam-007",
+          "why": "Study ATT&CK Evaluations to see how EDRs see real emulations."
+        },
+        {
+          "resourceId": "res-redteam-019",
+          "why": "Follow SpecterOps research for new tradecraft."
+        }
+      ]
+    }
+  },
+  "blue-teaming": {
+    "beginner": {
+      "intro": "By the end you understand what SIEMs and Sysmon do and have defended against attacks in a guided lab.",
+      "steps": [
+        {
+          "resourceId": "res-blueteam-003",
+          "why": "Learn what a SIEM does in a five-minute primer."
+        },
+        {
+          "resourceId": "res-blueteam-001",
+          "why": "Practise core defensive concepts in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-blueteam-013",
+          "why": "Learn what Sysmon records and why defenders rely on it."
+        },
+        {
+          "resourceId": "res-blueteam-010",
+          "why": "Install Sysmon and read its official event reference."
+        },
+        {
+          "resourceId": "res-blueteam-016",
+          "why": "Use CISA's KEV catalog to prioritise what to patch first."
+        },
+        {
+          "resourceId": "res-blueteam-021",
+          "why": "Test your skills in the SANS Holiday Hack Challenge."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can tune Sysmon, hunt in Windows logs, write Sigma rules and assess AD security.",
+      "steps": [
+        {
+          "resourceId": "res-blueteam-018",
+          "why": "Learn which data sources reveal which ATT&CK techniques."
+        },
+        {
+          "resourceId": "res-blueteam-011",
+          "why": "Deploy SwiftOnSecurity's Sysmon config as a solid baseline."
+        },
+        {
+          "resourceId": "res-blueteam-006",
+          "why": "See how Impacket attacks show up in Windows event logs."
+        },
+        {
+          "resourceId": "res-blueteam-014",
+          "why": "Learn hunting techniques with Sysmon data from SANS."
+        },
+        {
+          "resourceId": "res-blueteam-004",
+          "why": "Write your own portable detections in Sigma."
+        },
+        {
+          "resourceId": "res-blueteam-005",
+          "why": "Solve CyberDefenders CTFs to practise independently."
+        },
+        {
+          "resourceId": "res-blueteam-017",
+          "why": "Look up any Windows event ID in the log encyclopedia."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can engineer detections in KQL, run modular Sysmon configs and hunt using current research.",
+      "steps": [
+        {
+          "resourceId": "res-blueteam-008",
+          "why": "Use the Hunt Evil poster to know normal vs malicious processes."
+        },
+        {
+          "resourceId": "res-blueteam-012",
+          "why": "Build and maintain modular Sysmon configs mapped to ATT&CK."
+        },
+        {
+          "resourceId": "res-blueteam-009",
+          "why": "Engineer detections in KQL for Microsoft security tools."
+        },
+        {
+          "resourceId": "res-blueteam-007",
+          "why": "Follow Elastic Security Labs research for new threats to detect."
+        }
+      ]
+    }
+  },
+  "purple-teaming": {
+    "beginner": {
+      "intro": "By the end you can explain purple teaming, run an Atomic Red Team test and check whether it was detected.",
+      "steps": [
+        {
+          "resourceId": "res-purple-002",
+          "why": "Get a short overview of what purple teaming is."
+        },
+        {
+          "resourceId": "res-purple-001",
+          "why": "Learn how purple exercises are planned with SCYTHE's framework."
+        },
+        {
+          "resourceId": "res-purple-003",
+          "why": "Practise detection and response basics in a guided room."
+        },
+        {
+          "resourceId": "res-purple-013",
+          "why": "Watch Atomic Red Team tests run step by step."
+        },
+        {
+          "resourceId": "res-purple-011",
+          "why": "Run your own atomic tests in a lab and look for alerts."
+        },
+        {
+          "resourceId": "res-purple-010",
+          "why": "Take AttackIQ Academy courses on threat-informed defense."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can run and track purple exercises, pair attack tests with detections and prioritise techniques.",
+      "steps": [
+        {
+          "resourceId": "res-purple-014",
+          "why": "Learn how to run purple teaming that changes defenses."
+        },
+        {
+          "resourceId": "res-purple-018",
+          "why": "Focus your tests on the most common ATT&CK techniques."
+        },
+        {
+          "resourceId": "res-purple-017",
+          "why": "Use Red Canary's report to see which threats appear most often."
+        },
+        {
+          "resourceId": "res-purple-012",
+          "why": "Automate atomic test runs with Invoke-AtomicRedTeam."
+        },
+        {
+          "resourceId": "res-purple-004",
+          "why": "Pair each atomic test with the detection that should fire."
+        },
+        {
+          "resourceId": "res-purple-005",
+          "why": "Write Sigma rules to close gaps found in exercises."
+        },
+        {
+          "resourceId": "res-purple-006",
+          "why": "Track exercises and results over time in Vectr."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can emulate full adversary plans in a lab range and measure detection coverage over time.",
+      "steps": [
+        {
+          "resourceId": "res-purple-020",
+          "why": "Learn to build detections that are hard for attackers to evade."
+        },
+        {
+          "resourceId": "res-purple-008",
+          "why": "Use CTID's emulation plans to replay real adversary campaigns."
+        },
+        {
+          "resourceId": "res-purple-019",
+          "why": "Stand up Splunk Attack Range to test detections end to end."
+        },
+        {
+          "resourceId": "res-purple-015",
+          "why": "Simulate attacks across AD hosts with PurpleSharp."
+        },
+        {
+          "resourceId": "res-purple-009",
+          "why": "Score your data and detection coverage with DeTT&CT."
+        },
+        {
+          "resourceId": "res-purple-007",
+          "why": "Use ATT&CK Evaluations to benchmark how tools detect emulations."
+        }
+      ]
+    }
+  },
+  "iot-security": {
+    "beginner": {
+      "intro": "By the end you know the top IoT and ICS risks and have found flaws in vulnerable firmware.",
+      "steps": [
+        {
+          "resourceId": "res-iot-002",
+          "why": "Get a quick overview of why IoT devices are hard to secure."
+        },
+        {
+          "resourceId": "res-iot-001",
+          "why": "Learn the OWASP IoT Top 10 risk categories."
+        },
+        {
+          "resourceId": "res-iot-019",
+          "why": "Learn the five controls SANS recommends for industrial systems."
+        },
+        {
+          "resourceId": "res-iot-003",
+          "why": "Find vulnerabilities in IoTGoat's deliberately insecure firmware."
+        },
+        {
+          "resourceId": "res-iot-018",
+          "why": "Take CISA's free ICS/OT courses if industrial systems interest you."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can extract and analyse firmware, identify hardware components and follow a device testing guide.",
+      "steps": [
+        {
+          "resourceId": "res-iot-004",
+          "why": "Learn how firmware reversing starts in a short intro."
+        },
+        {
+          "resourceId": "res-iot-006",
+          "why": "Identify chips and debug ports on a real circuit board."
+        },
+        {
+          "resourceId": "res-iot-010",
+          "why": "Follow the ISTG as your structured device testing method."
+        },
+        {
+          "resourceId": "res-iot-012",
+          "why": "Run EMBA to analyse firmware images automatically."
+        },
+        {
+          "resourceId": "res-iot-015",
+          "why": "Exploit embedded code in the Microcorruption CTF."
+        },
+        {
+          "resourceId": "res-iot-020",
+          "why": "Learn how attackers target industrial systems via ATT&CK for ICS."
+        },
+        {
+          "resourceId": "res-iot-013",
+          "why": "Keep HardwareAllTheThings as your hardware hacking reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can emulate firmware, attack Bluetooth and hardware, and test against a virtual ICS range.",
+      "steps": [
+        {
+          "resourceId": "res-iot-008",
+          "why": "Use OWASP's firmware methodology as your advanced testing plan."
+        },
+        {
+          "resourceId": "res-iot-007",
+          "why": "Emulate firmware with EMUX to debug and exploit without hardware."
+        },
+        {
+          "resourceId": "res-iot-009",
+          "why": "See how smart home Bluetooth traffic is reversed and attacked."
+        },
+        {
+          "resourceId": "res-iot-014",
+          "why": "Learn side-channel and glitching attacks with ChipWhisperer."
+        },
+        {
+          "resourceId": "res-iot-016",
+          "why": "Take on Riscure's hardware challenges independently."
+        },
+        {
+          "resourceId": "res-iot-022",
+          "why": "Attack and defend a simulated industrial plant in GRFICSv2."
+        }
+      ]
+    }
+  },
+  "mobile-security": {
+    "beginner": {
+      "intro": "By the end you understand the Android security model and can decompile and test a simple mobile app.",
+      "steps": [
+        {
+          "resourceId": "res-mobile-002",
+          "why": "Learn how the Android security model sandboxes apps."
+        },
+        {
+          "resourceId": "res-mobile-003",
+          "why": "Get oriented in the OWASP MASTG from a guided walkthrough."
+        },
+        {
+          "resourceId": "res-mobile-017",
+          "why": "Learn to decompile and reverse Android apps with Maddie Stone."
+        },
+        {
+          "resourceId": "res-mobile-011",
+          "why": "Follow a free course on finding real Android app vulnerabilities."
+        },
+        {
+          "resourceId": "res-mobile-021",
+          "why": "Practise iOS app testing in OWASP's vulnerable iGoat-Swift."
+        },
+        {
+          "resourceId": "res-mobile-001",
+          "why": "Keep the MASTG as your mobile testing reference."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can scan apps, hook them with Frida, bypass pinning and exploit vulnerable Android apps.",
+      "steps": [
+        {
+          "resourceId": "res-mobile-006",
+          "why": "Watch LiveOverflow approach Android hacking from scratch."
+        },
+        {
+          "resourceId": "res-mobile-004",
+          "why": "Scan apps automatically with MobSF for quick wins."
+        },
+        {
+          "resourceId": "res-mobile-005",
+          "why": "Learn Frida to hook and modify running apps."
+        },
+        {
+          "resourceId": "res-mobile-018",
+          "why": "Bypass certificate pinning to intercept app traffic."
+        },
+        {
+          "resourceId": "res-mobile-022",
+          "why": "Exploit OVAA's intentionally vulnerable Android app."
+        },
+        {
+          "resourceId": "res-mobile-019",
+          "why": "Crack OWASP's mobile crackmes to sharpen reversing skills."
+        },
+        {
+          "resourceId": "res-mobile-013",
+          "why": "Keep HackTricks' Android pentest checklist as a reference."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can write advanced Frida scripts, test iOS apps and verify apps against MASVS.",
+      "steps": [
+        {
+          "resourceId": "res-mobile-008",
+          "why": "Use MASVS to define what a secure mobile app must meet."
+        },
+        {
+          "resourceId": "res-mobile-009",
+          "why": "Write advanced Frida scripts for deep Android exploitation."
+        },
+        {
+          "resourceId": "res-mobile-007",
+          "why": "Learn iOS app testing techniques from HackTricks."
+        },
+        {
+          "resourceId": "res-mobile-020",
+          "why": "Test your skills on 8kSec's mobile exploitation challenges."
+        }
+      ]
+    }
+  },
+  "devsecops": {
+    "beginner": {
+      "intro": "By the end you understand DevSecOps and can add secret scanning and SAST to a simple pipeline.",
+      "steps": [
+        {
+          "resourceId": "res-devsecops-010",
+          "why": "Learn what DevSecOps means and where security fits in a pipeline."
+        },
+        {
+          "resourceId": "res-devsecops-012",
+          "why": "Read OpenSSF's one-page guide to secure development habits."
+        },
+        {
+          "resourceId": "res-devsecops-001",
+          "why": "Use OWASP's guideline to see which checks go in each stage."
+        },
+        {
+          "resourceId": "res-devsecops-002",
+          "why": "Practise DevSecOps concepts in a guided TryHackMe room."
+        },
+        {
+          "resourceId": "res-devsecops-020",
+          "why": "Add Gitleaks to catch secrets before they hit your repo."
+        },
+        {
+          "resourceId": "res-devsecops-011",
+          "why": "Learn to run and tune Semgrep SAST in your CI."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can scan containers, IaC and dependencies in CI, sign artifacts and attack insecure pipelines.",
+      "steps": [
+        {
+          "resourceId": "res-devsecops-016",
+          "why": "Learn the top CI/CD security risks before building defenses."
+        },
+        {
+          "resourceId": "res-devsecops-005",
+          "why": "Scan container images and filesystems with Trivy."
+        },
+        {
+          "resourceId": "res-devsecops-006",
+          "why": "Catch Terraform and Kubernetes misconfigs with Checkov."
+        },
+        {
+          "resourceId": "res-devsecops-014",
+          "why": "Sign and verify build artifacts with Sigstore."
+        },
+        {
+          "resourceId": "res-devsecops-018",
+          "why": "Exploit misconfigured pipelines hands-on in CI/CD Goat."
+        },
+        {
+          "resourceId": "res-devsecops-022",
+          "why": "Centralise findings from all scanners in DefectDojo."
+        },
+        {
+          "resourceId": "res-devsecops-021",
+          "why": "Use DSOMM to plan your next DevSecOps improvements."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can harden CI/CD and GitOps and secure your software supply chain to SLSA levels.",
+      "steps": [
+        {
+          "resourceId": "res-devsecops-007",
+          "why": "Design where SAST and DAST run in a mature pipeline."
+        },
+        {
+          "resourceId": "res-devsecops-017",
+          "why": "Harden GitHub Actions against token theft and injection."
+        },
+        {
+          "resourceId": "res-devsecops-008",
+          "why": "Raise build integrity using the SLSA framework levels."
+        },
+        {
+          "resourceId": "res-devsecops-009",
+          "why": "Lock down Argo CD for secure GitOps deployments."
+        }
+      ]
+    }
+  },
+  "ai-security": {
+    "beginner": {
+      "intro": "By the end you can explain the top LLM risks, perform prompt injection yourself and know basic defenses.",
+      "steps": [
+        {
+          "resourceId": "res-aisec-042",
+          "why": "Learn what prompt injection is from the person who named it."
+        },
+        {
+          "resourceId": "res-aisec-001",
+          "why": "Learn the OWASP Top 10 risks for LLM applications."
+        },
+        {
+          "resourceId": "res-aisec-057",
+          "why": "See why tools, private data and untrusted input combine dangerously."
+        },
+        {
+          "resourceId": "res-aisec-002",
+          "why": "Trick Gandalf into revealing passwords to learn injection hands-on."
+        },
+        {
+          "resourceId": "res-aisec-031",
+          "why": "Learn structured LLM red teaming in this short course."
+        },
+        {
+          "resourceId": "res-aisec-077",
+          "why": "Exploit an AI customer-service bot in Wiz's Prompt Airlines CTF."
+        },
+        {
+          "resourceId": "res-aisec-024",
+          "why": "Read NCSC and CISA guidance on building AI systems securely."
+        }
+      ]
+    },
+    "intermediate": {
+      "intro": "By the end you can red team LLM apps and agents, map threats to ATLAS and apply proven agent defenses.",
+      "steps": [
+        {
+          "resourceId": "res-aisec-004",
+          "why": "Map AI attacks to tactics and techniques with MITRE ATLAS."
+        },
+        {
+          "resourceId": "res-aisec-010",
+          "why": "Learn the top risks unique to agentic AI applications."
+        },
+        {
+          "resourceId": "res-aisec-046",
+          "why": "Read the paper that defined indirect prompt injection."
+        },
+        {
+          "resourceId": "res-aisec-009",
+          "why": "Exploit LLM-integrated web apps in PortSwigger's labs."
+        },
+        {
+          "resourceId": "res-aisec-081",
+          "why": "Practise AI red teaming in Microsoft's playground labs."
+        },
+        {
+          "resourceId": "res-aisec-082",
+          "why": "Attack a deliberately vulnerable MCP server to learn tool risks."
+        },
+        {
+          "resourceId": "res-aisec-058",
+          "why": "Apply design patterns that make agents resist prompt injection."
+        }
+      ]
+    },
+    "advanced": {
+      "intro": "By the end you can reason about adversarial ML attacks, read core research and test defenses in benchmarks.",
+      "steps": [
+        {
+          "resourceId": "res-aisec-017",
+          "why": "Use NIST's adversarial ML taxonomy to organise the attack landscape."
+        },
+        {
+          "resourceId": "res-aisec-008",
+          "why": "Learn the theory behind adversarial examples and robustness."
+        },
+        {
+          "resourceId": "res-aisec-048",
+          "why": "Study the GCG paper on automated universal jailbreaks."
+        },
+        {
+          "resourceId": "res-aisec-073",
+          "why": "Learn how training data is extracted from language models."
+        },
+        {
+          "resourceId": "res-aisec-059",
+          "why": "See how CaMeL defeats prompt injection by design."
+        },
+        {
+          "resourceId": "res-aisec-087",
+          "why": "Benchmark agent attacks and defenses in AgentDojo."
+        },
+        {
+          "resourceId": "res-aisec-086",
+          "why": "Solve the DEF CON AI Village CTF challenges on Kaggle."
+        }
+      ]
+    }
+  }
+}

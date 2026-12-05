@@ -1,0 +1,38 @@
+{
+  "name": "cybersec-roadmap",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "check-links": "node scripts/check-links.mjs",
+    "check-links:youtube": "node scripts/check-links.mjs --only=youtube"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.5.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^13.1.0",
+    "fuse.js": "^7.5.0",
+    "html2canvas": "^1.4.1",
+    "lucide-react": "^1.25.0",
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "serve": "^14.2.6",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

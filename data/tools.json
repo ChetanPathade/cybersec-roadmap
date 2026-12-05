@@ -1,0 +1,3725 @@
+[
+  {
+    "id": "tool-001",
+    "name": "Nmap",
+    "description": "Powerful open-source network scanner for host discovery and service enumeration",
+    "url": "https://nmap.org/",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://nmap.org/book/man.html"
+    ]
+  },
+  {
+    "id": "tool-002",
+    "name": "Nikto",
+    "description": "Web server scanner that tests for dangerous files, outdated software, and misconfigurations",
+    "url": "https://github.com/sullo/nikto",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/sullo/nikto/wiki"
+    ]
+  },
+  {
+    "id": "tool-003",
+    "name": "Nuclei",
+    "description": "Fast and customizable vulnerability scanner based on YAML templates",
+    "url": "https://github.com/projectdiscovery/nuclei",
+    "subDomains": [
+      "penetration-testing",
+      "web-application-security",
+      "network-security"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.projectdiscovery.io/opensource/nuclei/overview"
+    ]
+  },
+  {
+    "id": "tool-004",
+    "name": "Amass",
+    "description": "In-depth attack surface mapping and subdomain enumeration tool by OWASP",
+    "url": "https://github.com/owasp-amass/amass",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/owasp-amass/amass/blob/master/doc/user_guide.md"
+    ]
+  },
+  {
+    "id": "tool-005",
+    "name": "ffuf",
+    "description": "Fast web fuzzer for directory discovery, parameter brute-forcing, and content finding",
+    "url": "https://github.com/ffuf/ffuf",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/ffuf/ffuf/wiki"
+    ]
+  },
+  {
+    "id": "tool-006",
+    "name": "Gobuster",
+    "description": "Directory, DNS, and virtual host brute-forcing tool written in Go",
+    "url": "https://github.com/OJ/gobuster",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/OJ/gobuster/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-007",
+    "name": "httpx",
+    "description": "Fast multi-purpose HTTP toolkit for probing and analysis of web servers",
+    "url": "https://github.com/projectdiscovery/httpx",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.projectdiscovery.io/tools/httpx/overview"
+    ]
+  },
+  {
+    "id": "tool-008",
+    "name": "Subfinder",
+    "description": "Passive subdomain discovery tool using multiple public sources",
+    "url": "https://github.com/projectdiscovery/subfinder",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.projectdiscovery.io/tools/subfinder/overview"
+    ]
+  },
+  {
+    "id": "tool-009",
+    "name": "Masscan",
+    "description": "Internet-scale port scanner capable of scanning the entire internet in minutes",
+    "url": "https://github.com/robertdavidgraham/masscan",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/robertdavidgraham/masscan/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-010",
+    "name": "RustScan",
+    "description": "Modern fast port scanner written in Rust that pipes results into Nmap",
+    "url": "https://github.com/bee-san/RustScan",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/RustScan/RustScan/wiki"
+    ]
+  },
+  {
+    "id": "tool-011",
+    "name": "Metasploit Framework",
+    "description": "World-leading penetration testing and exploitation framework with thousands of modules",
+    "url": "https://www.metasploit.com/",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "red-teaming"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.metasploit.com/"
+    ]
+  },
+  {
+    "id": "tool-012",
+    "name": "Burp Suite Community",
+    "description": "Industry-standard web application security testing proxy with interception capabilities",
+    "url": "https://portswigger.net/burp/communitydownload",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://portswigger.net/burp/documentation"
+    ]
+  },
+  {
+    "id": "tool-013",
+    "name": "OWASP ZAP",
+    "description": "Free web application security scanner for finding vulnerabilities automatically",
+    "url": "https://www.zaproxy.org/",
+    "subDomains": [
+      "web-application-security",
+      "application-security",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.zaproxy.org/docs/"
+    ]
+  },
+  {
+    "id": "tool-014",
+    "name": "SQLMap",
+    "description": "Automatic SQL injection detection and exploitation tool with database takeover features",
+    "url": "https://sqlmap.org/",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/sqlmapproject/sqlmap/wiki"
+    ]
+  },
+  {
+    "id": "tool-015",
+    "name": "Hashcat",
+    "description": "Advanced GPU-accelerated password recovery tool supporting hundreds of hash types",
+    "url": "https://hashcat.net/hashcat/",
+    "subDomains": [
+      "penetration-testing",
+      "cryptography"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://hashcat.net/wiki/"
+    ]
+  },
+  {
+    "id": "tool-016",
+    "name": "John the Ripper",
+    "description": "Fast password cracker supporting many cipher and hash types across platforms",
+    "url": "https://www.openwall.com/john/",
+    "subDomains": [
+      "penetration-testing",
+      "cryptography"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.openwall.com/john/doc/"
+    ]
+  },
+  {
+    "id": "tool-017",
+    "name": "Hydra",
+    "description": "Parallelized network login cracker supporting numerous protocols including SSH and HTTP",
+    "url": "https://github.com/vanhauser-thc/thc-hydra",
+    "subDomains": [
+      "penetration-testing",
+      "network-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/vanhauser-thc/thc-hydra#readme"
+    ],
+    "status": "archived"
+  },
+  {
+    "id": "tool-018",
+    "name": "NetExec",
+    "description": "Network exploitation suite for pentesting Windows/Active Directory environments",
+    "url": "https://github.com/Pennyw0rth/NetExec",
+    "subDomains": [
+      "penetration-testing",
+      "network-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.netexec.wiki/"
+    ]
+  },
+  {
+    "id": "tool-019",
+    "name": "Impacket",
+    "description": "Collection of Python classes for working with network protocols and Windows exploitation",
+    "url": "https://github.com/fortra/impacket",
+    "subDomains": [
+      "penetration-testing",
+      "network-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/fortra/impacket/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-020",
+    "name": "Responder",
+    "description": "LLMNR, NBT-NS, and MDNS poisoner for capturing network credentials on local networks",
+    "url": "https://github.com/lgandx/Responder",
+    "subDomains": [
+      "penetration-testing",
+      "network-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/lgandx/Responder/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-021",
+    "name": "Sliver",
+    "description": "Open-source cross-platform adversary emulation and C2 framework by BishopFox",
+    "url": "https://github.com/BishopFox/sliver",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://sliver.sh/docs"
+    ]
+  },
+  {
+    "id": "tool-022",
+    "name": "Havoc",
+    "description": "Post-exploitation C2 framework; repo archived (read-only) in 2025, consider Sliver or Mythic",
+    "url": "https://github.com/HavocFramework/Havoc",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/HavocFramework/Havoc/blob/main/README.md"
+    ],
+    "status": "archived"
+  },
+  {
+    "id": "tool-023",
+    "name": "BloodHound",
+    "description": "Active Directory and Entra ID attack path mapping tool (BloodHound Community Edition)",
+    "url": "https://github.com/SpecterOps/BloodHound",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam",
+      "blue-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://bloodhound.specterops.io/"
+    ]
+  },
+  {
+    "id": "tool-024",
+    "name": "Mimikatz",
+    "description": "Windows credential extraction tool for dumping passwords, hashes, and Kerberos tickets",
+    "url": "https://github.com/gentilkiwi/mimikatz",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/gentilkiwi/mimikatz/wiki"
+    ]
+  },
+  {
+    "id": "tool-025",
+    "name": "Rubeus",
+    "description": "Toolset for Kerberos interaction and abuse in Active Directory environments",
+    "url": "https://github.com/GhostPack/Rubeus",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/GhostPack/Rubeus/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-026",
+    "name": "Ligolo-ng",
+    "description": "Advanced tunneling and pivoting tool using TUN interfaces for network access",
+    "url": "https://github.com/nicocha30/ligolo-ng",
+    "subDomains": [
+      "penetration-testing",
+      "red-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/nicocha30/ligolo-ng/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-027",
+    "name": "Covenant",
+    "description": "Collaborative .NET C2 framework; unmaintained since 2024, consider Mythic or Sliver instead",
+    "url": "https://github.com/cobbr/Covenant",
+    "subDomains": [
+      "red-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cobbr/Covenant/wiki"
+    ],
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-028",
+    "name": "Atomic Red Team",
+    "description": "Library of MITRE ATT&CK-mapped tests for validating security detection controls",
+    "url": "https://github.com/redcanaryco/atomic-red-team",
+    "subDomains": [
+      "purple-teaming",
+      "red-teaming",
+      "blue-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/redcanaryco/atomic-red-team/wiki"
+    ]
+  },
+  {
+    "id": "tool-029",
+    "name": "Snort",
+    "description": "Open-source intrusion detection and prevention system with real-time traffic analysis",
+    "url": "https://www.snort.org/",
+    "subDomains": [
+      "network-security",
+      "soc"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.snort.org/documents"
+    ]
+  },
+  {
+    "id": "tool-030",
+    "name": "Suricata",
+    "description": "High-performance IDS, IPS, and network security monitoring engine",
+    "url": "https://suricata.io/",
+    "subDomains": [
+      "network-security",
+      "soc",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.suricata.io/"
+    ]
+  },
+  {
+    "id": "tool-031",
+    "name": "Wazuh",
+    "description": "Unified SIEM and XDR platform for threat detection, compliance, and incident response",
+    "url": "https://wazuh.com/",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://documentation.wazuh.com/"
+    ]
+  },
+  {
+    "id": "tool-032",
+    "name": "Zeek",
+    "description": "Powerful network analysis framework focused on security monitoring at scale",
+    "url": "https://zeek.org/",
+    "subDomains": [
+      "network-security",
+      "soc",
+      "threat-intelligence"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.zeek.org/"
+    ]
+  },
+  {
+    "id": "tool-033",
+    "name": "ClamAV",
+    "description": "Open-source antivirus engine for detecting trojans, viruses, and malware",
+    "url": "https://www.clamav.net/",
+    "subDomains": [
+      "blue-teaming",
+      "malware-analysis"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.clamav.net/"
+    ]
+  },
+  {
+    "id": "tool-034",
+    "name": "YARA",
+    "description": "Pattern matching tool for identifying and classifying malware samples",
+    "url": "https://github.com/VirusTotal/yara",
+    "subDomains": [
+      "malware-analysis",
+      "threat-intelligence",
+      "soc"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://yara.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-035",
+    "name": "Velociraptor",
+    "description": "Endpoint visibility and digital forensics tool for incident response at scale",
+    "url": "https://docs.velociraptor.app/",
+    "subDomains": [
+      "incident-response",
+      "digital-forensics",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.velociraptor.app/docs/"
+    ]
+  },
+  {
+    "id": "tool-036",
+    "name": "TheHive",
+    "description": "Security incident response and case management platform by StrangeBee (free Community license)",
+    "url": "https://strangebee.com/thehive/",
+    "subDomains": [
+      "incident-response",
+      "soc"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.strangebee.com/thehive/"
+    ]
+  },
+  {
+    "id": "tool-037",
+    "name": "MISP",
+    "description": "Open-source threat intelligence platform for sharing and correlating indicators of compromise",
+    "url": "https://www.misp-project.org/",
+    "subDomains": [
+      "threat-intelligence",
+      "soc"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.misp-project.org/documentation/"
+    ]
+  },
+  {
+    "id": "tool-038",
+    "name": "Splunk Free",
+    "description": "Splunk Free license (500 MB/day ingest, no alerting/auth) for learning SIEM searches",
+    "url": "https://www.splunk.com/",
+    "subDomains": [
+      "soc",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.splunk.com/Documentation"
+    ]
+  },
+  {
+    "id": "tool-039",
+    "name": "Elastic Security",
+    "description": "Free and open SIEM and endpoint security solution built on the Elastic Stack",
+    "url": "https://www.elastic.co/security",
+    "subDomains": [
+      "soc",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.elastic.co/guide/en/security/current/index.html"
+    ]
+  },
+  {
+    "id": "tool-040",
+    "name": "pfSense",
+    "description": "Open-source firewall and router platform with enterprise-grade features",
+    "url": "https://www.pfsense.org/",
+    "subDomains": [
+      "network-security",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.netgate.com/pfsense/en/latest/"
+    ]
+  },
+  {
+    "id": "tool-041",
+    "name": "Wireshark",
+    "description": "Industry-standard network protocol analyzer for deep packet inspection and analysis",
+    "url": "https://www.wireshark.org/",
+    "subDomains": [
+      "network-security",
+      "digital-forensics"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.wireshark.org/docs/"
+    ]
+  },
+  {
+    "id": "tool-042",
+    "name": "Ghidra",
+    "description": "NSA-developed software reverse engineering framework with disassembly and decompilation",
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://ghidra-sre.org/CheatSheet.html"
+    ]
+  },
+  {
+    "id": "tool-043",
+    "name": "Volatility 3",
+    "description": "Advanced memory forensics framework for analyzing RAM dumps and detecting malware",
+    "url": "https://github.com/volatilityfoundation/volatility3",
+    "subDomains": [
+      "digital-forensics",
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://volatility3.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-044",
+    "name": "Autopsy",
+    "description": "Digital forensics platform for disk image analysis, file recovery, and timeline creation",
+    "url": "https://www.autopsy.com/",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.autopsy.com/support/"
+    ]
+  },
+  {
+    "id": "tool-045",
+    "name": "Rizin",
+    "description": "Free and open-source reverse engineering framework forked from Radare2",
+    "url": "https://rizin.re/",
+    "subDomains": [
+      "reverse-engineering",
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://book.rizin.re/"
+    ]
+  },
+  {
+    "id": "tool-046",
+    "name": "tcpdump",
+    "description": "Command-line packet capture and analysis tool for network traffic inspection",
+    "url": "https://www.tcpdump.org/",
+    "subDomains": [
+      "network-security",
+      "digital-forensics"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.tcpdump.org/manpages/tcpdump.1.html"
+    ]
+  },
+  {
+    "id": "tool-047",
+    "name": "Binwalk",
+    "description": "Firmware analysis tool for scanning, extracting, and reverse engineering binary images",
+    "url": "https://github.com/ReFirmLabs/binwalk",
+    "subDomains": [
+      "reverse-engineering",
+      "iot-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/ReFirmLabs/binwalk/wiki"
+    ]
+  },
+  {
+    "id": "tool-048",
+    "name": "CyberChef",
+    "description": "Web-based data analysis tool for encoding, decoding, encryption, and format conversion",
+    "url": "https://gchq.github.io/CyberChef/",
+    "subDomains": [
+      "digital-forensics",
+      "cryptography"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/gchq/CyberChef/wiki"
+    ]
+  },
+  {
+    "id": "tool-049",
+    "name": "FTK Imager",
+    "description": "Free forensic disk imaging tool for creating perfect copies of digital evidence",
+    "url": "https://www.exterro.com/digital-forensics-software/ftk-imager",
+    "subDomains": [
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.exterro.com/digital-forensics-software/ftk-imager"
+    ]
+  },
+  {
+    "id": "tool-050",
+    "name": "Eric Zimmerman Tools",
+    "description": "Collection of free Windows forensic tools for registry, filesystem, and artifact analysis",
+    "url": "https://ericzimmerman.github.io/",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://ericzimmerman.github.io/"
+    ]
+  },
+  {
+    "id": "tool-051",
+    "name": "Plaso",
+    "description": "Super timeline creation engine for digital forensics and incident response",
+    "url": "https://github.com/log2timeline/plaso",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://plaso.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-052",
+    "name": "KAPE",
+    "description": "Fast forensic triage tool for targeted artifact collection and processing",
+    "url": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://ericzimmerman.github.io/KapeDocs/"
+    ]
+  },
+  {
+    "id": "tool-053",
+    "name": "REMnux",
+    "description": "Linux distribution for reverse engineering and analyzing malicious software",
+    "url": "https://remnux.org/",
+    "subDomains": [
+      "malware-analysis",
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.remnux.org/"
+    ]
+  },
+  {
+    "id": "tool-054",
+    "name": "ScoutSuite",
+    "description": "Multi-cloud security auditing tool for AWS, Azure, GCP, and Oracle Cloud",
+    "url": "https://github.com/nccgroup/ScoutSuite",
+    "subDomains": [
+      "cloud-security"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/nccgroup/ScoutSuite/wiki"
+    ]
+  },
+  {
+    "id": "tool-055",
+    "name": "Prowler",
+    "description": "Cloud security assessment tool for AWS, Azure, and GCP best practices and compliance",
+    "url": "https://github.com/prowler-cloud/prowler",
+    "subDomains": [
+      "cloud-security",
+      "grc"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.prowler.com/"
+    ]
+  },
+  {
+    "id": "tool-056",
+    "name": "CloudMapper",
+    "description": "AWS environment visualization and security analysis tool by Duo Security",
+    "url": "https://github.com/duo-labs/cloudmapper",
+    "subDomains": [
+      "cloud-security",
+      "network-security"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/duo-labs/cloudmapper/blob/main/README.md"
+    ],
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-057",
+    "name": "Steampipe",
+    "description": "Universal interface for querying cloud infrastructure using SQL across providers",
+    "url": "https://steampipe.io/",
+    "subDomains": [
+      "cloud-security",
+      "grc"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://steampipe.io/docs"
+    ]
+  },
+  {
+    "id": "tool-058",
+    "name": "Trivy",
+    "description": "Comprehensive vulnerability scanner for containers, filesystems, and IaC configurations",
+    "url": "https://github.com/aquasecurity/trivy",
+    "subDomains": [
+      "devsecops",
+      "cloud-security",
+      "application-security"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://trivy.dev/"
+    ]
+  },
+  {
+    "id": "tool-059",
+    "name": "Checkov",
+    "description": "Static analysis tool for scanning infrastructure-as-code for security misconfigurations",
+    "url": "https://www.checkov.io/",
+    "subDomains": [
+      "devsecops",
+      "cloud-security"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.checkov.io/1.Welcome/Quick%20Start.html"
+    ]
+  },
+  {
+    "id": "tool-060",
+    "name": "PACU",
+    "description": "Open-source AWS exploitation framework for offensive security testing of cloud environments",
+    "url": "https://github.com/RhinoSecurityLabs/pacu",
+    "subDomains": [
+      "cloud-security",
+      "penetration-testing",
+      "red-teaming"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/RhinoSecurityLabs/pacu/wiki"
+    ]
+  },
+  {
+    "id": "tool-061",
+    "name": "theHarvester",
+    "description": "OSINT tool for gathering emails, subdomains, and names from public sources",
+    "url": "https://github.com/laramies/theHarvester",
+    "subDomains": [
+      "penetration-testing",
+      "threat-intelligence"
+    ],
+    "category": "osint",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/laramies/theHarvester/wiki"
+    ]
+  },
+  {
+    "id": "tool-062",
+    "name": "SpiderFoot",
+    "description": "Automated OSINT collection tool with over 200 data source modules",
+    "url": "https://github.com/smicallef/spiderfoot",
+    "subDomains": [
+      "threat-intelligence",
+      "penetration-testing"
+    ],
+    "category": "osint",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/smicallef/spiderfoot/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-063",
+    "name": "Recon-ng",
+    "description": "Full-featured OSINT reconnaissance framework with modular design",
+    "url": "https://github.com/lanmaster53/recon-ng",
+    "subDomains": [
+      "penetration-testing",
+      "threat-intelligence"
+    ],
+    "category": "osint",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/lanmaster53/recon-ng/wiki"
+    ]
+  },
+  {
+    "id": "tool-064",
+    "name": "Maltego (Community Edition)",
+    "description": "Visual link analysis tool for mapping relationships between entities in investigations",
+    "url": "https://www.maltego.com/pricing/",
+    "subDomains": [
+      "threat-intelligence",
+      "digital-forensics"
+    ],
+    "category": "osint",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.maltego.com/"
+    ]
+  },
+  {
+    "id": "tool-065",
+    "name": "Shodan CLI",
+    "description": "Command-line interface for searching internet-connected devices and exposed services",
+    "url": "https://help.shodan.io/command-line-interface/0-installation",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "osint",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://help.shodan.io/"
+    ]
+  },
+  {
+    "id": "tool-066",
+    "name": "Frida",
+    "description": "Dynamic instrumentation toolkit for developers and security researchers on any platform",
+    "url": "https://frida.re/",
+    "subDomains": [
+      "mobile-security",
+      "reverse-engineering"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://frida.re/docs/home/"
+    ]
+  },
+  {
+    "id": "tool-067",
+    "name": "Objection",
+    "description": "Runtime mobile exploration toolkit powered by Frida for iOS and Android",
+    "url": "https://github.com/sensepost/objection",
+    "subDomains": [
+      "mobile-security",
+      "penetration-testing"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/sensepost/objection/wiki"
+    ]
+  },
+  {
+    "id": "tool-068",
+    "name": "MobSF",
+    "description": "Automated mobile application security testing framework for Android and iOS",
+    "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+    "subDomains": [
+      "mobile-security",
+      "application-security"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://mobsf.github.io/docs/"
+    ]
+  },
+  {
+    "id": "tool-069",
+    "name": "apktool",
+    "description": "Tool for reverse engineering Android APK files including resource decoding",
+    "url": "https://apktool.org/",
+    "subDomains": [
+      "mobile-security",
+      "reverse-engineering"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://apktool.org/docs/install"
+    ]
+  },
+  {
+    "id": "tool-070",
+    "name": "jadx",
+    "description": "DEX to Java decompiler for producing readable Java source from Android applications",
+    "url": "https://github.com/skylot/jadx",
+    "subDomains": [
+      "mobile-security",
+      "reverse-engineering"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/skylot/jadx/blob/master/README.md"
+    ]
+  },
+  {
+    "id": "tool-071",
+    "name": "Ansible",
+    "description": "Agentless IT automation platform for configuration management and orchestration",
+    "url": "https://www.ansible.com/",
+    "subDomains": [
+      "devsecops",
+      "blue-teaming"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.ansible.com/"
+    ]
+  },
+  {
+    "id": "tool-072",
+    "name": "Terraform",
+    "description": "Infrastructure as code tool for safely provisioning and managing cloud resources",
+    "url": "https://developer.hashicorp.com/terraform",
+    "subDomains": [
+      "devsecops",
+      "cloud-security"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://developer.hashicorp.com/terraform/docs"
+    ]
+  },
+  {
+    "id": "tool-073",
+    "name": "Caldera",
+    "description": "MITRE-developed adversary emulation platform for automated security assessments",
+    "url": "https://caldera.mitre.org/",
+    "subDomains": [
+      "purple-teaming",
+      "red-teaming"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://caldera.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-074",
+    "name": "Infection Monkey",
+    "description": "Open-source breach and attack simulation tool for testing network security posture",
+    "url": "https://github.com/guardicore/monkey",
+    "subDomains": [
+      "red-teaming",
+      "network-security",
+      "purple-teaming"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://techdocs.akamai.com/infection-monkey/docs/"
+    ]
+  },
+  {
+    "id": "tool-075",
+    "name": "Garak",
+    "description": "NVIDIA's LLM vulnerability scanner probing for prompt injection, jailbreaks, data leakage, and toxicity",
+    "url": "https://github.com/NVIDIA/garak",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://reference.garak.ai/"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-076",
+    "name": "Adversarial Robustness Toolbox",
+    "description": "IBM library for crafting adversarial attacks and defenses against ML models",
+    "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://adversarial-robustness-toolbox.readthedocs.io/"
+    ],
+    "group": "Adversarial ML & privacy"
+  },
+  {
+    "id": "tool-077",
+    "name": "PyRIT (Microsoft)",
+    "description": "Microsoft Python Risk Identification Toolkit for generative AI red teaming",
+    "url": "https://github.com/microsoft/PyRIT",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://azure.github.io/PyRIT/"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-078",
+    "name": "Rebuff",
+    "description": "Multi-layer prompt injection detector; archived in 2024, so use NeMo Guardrails or LlamaFirewall instead",
+    "url": "https://github.com/protectai/rebuff",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/protectai/rebuff/blob/main/README.md"
+    ],
+    "group": "Guardrails & runtime defense",
+    "status": "archived"
+  },
+  {
+    "id": "tool-079",
+    "name": "promptfoo",
+    "description": "Config-driven LLM, agent, and RAG evals and red teaming (OWASP LLM Top 10, jailbreaks) with CI integration",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.promptfoo.dev/docs/red-team/"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-080",
+    "name": "DeepTeam",
+    "description": "Python framework simulating 40+ vulnerabilities and 10+ attack methods against LLMs and agents",
+    "url": "https://github.com/confident-ai/deepteam",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://deepeval.com/docs/red-teaming-quickstart"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-081",
+    "name": "Giskard",
+    "description": "Testing library that scans LLM agents and RAG apps for injection, hallucination, harmful output, and leakage",
+    "url": "https://github.com/Giskard-AI/giskard-oss",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.giskard.ai/"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-082",
+    "name": "AI-Infra-Guard (Tencent)",
+    "description": "Full-stack AI red-team platform: AI infra CVE scanning, MCP and agent scanning, jailbreak evaluation",
+    "url": "https://github.com/Tencent/AI-Infra-Guard",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/Tencent/AI-Infra-Guard#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-083",
+    "name": "Spikee",
+    "description": "Prompt injection kit that builds datasets and tests real LLM apps and guardrails; Burp-friendly",
+    "url": "https://github.com/ReversecLabs/spikee",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://spikee.ai/"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-084",
+    "name": "FuzzyAI (CyberArk)",
+    "description": "Automated LLM jailbreak fuzzer with many attack techniques (ArtPrompt, many-shot, genetic)",
+    "url": "https://github.com/cyberark/FuzzyAI",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cyberark/FuzzyAI/wiki"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-085",
+    "name": "Agentic Security",
+    "description": "Agentic LLM vulnerability scanner with multimodal and multi-step jailbreaks, fuzzing, and CI hooks",
+    "url": "https://github.com/msoedov/agentic_security",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/msoedov/agentic_security#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-086",
+    "name": "promptmap",
+    "description": "Scanner for custom LLM apps that tests system prompt leakage and injection",
+    "url": "https://github.com/utkusen/promptmap",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/utkusen/promptmap#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-087",
+    "name": "Prompt Fuzzer (ps-fuzz)",
+    "description": "Interactive tool to test and harden a GenAI app's system prompt against dynamic attacks",
+    "url": "https://github.com/prompt-security/ps-fuzz",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/prompt-security/ps-fuzz#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-088",
+    "name": "Augustus (Praetorian)",
+    "description": "Go-based single-binary LLM security tester for prompt injection, jailbreaks, and adversarial probes",
+    "url": "https://github.com/praetorian-inc/augustus",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/praetorian-inc/augustus#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-089",
+    "name": "Rigging (Dreadnode)",
+    "description": "Lightweight LLM interaction framework for building offensive AI tooling",
+    "url": "https://github.com/dreadnode/rigging",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/dreadnode/rigging#readme"
+    ],
+    "group": "LLM red teaming & scanning"
+  },
+  {
+    "id": "tool-090",
+    "name": "LLMFuzzer",
+    "description": "Early fuzzing framework for LLM API integrations; useful for learning",
+    "url": "https://github.com/mnns/LLMFuzzer",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/mnns/LLMFuzzer#readme"
+    ],
+    "group": "LLM red teaming & scanning",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-091",
+    "name": "Inspect (UK AI Security Institute)",
+    "description": "Government-grade LLM evaluation framework behind many cyber and agentic eval suites",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://inspect.aisi.org.uk/"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-092",
+    "name": "PurpleLlama / CyberSecEval (Meta)",
+    "description": "Benchmarks for insecure code, prompt injection, and attack helpfulness, plus Llama Guard and Prompt Guard",
+    "url": "https://github.com/meta-llama/PurpleLlama",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://meta-llama.github.io/PurpleLlama/"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-093",
+    "name": "HarmBench",
+    "description": "Standardized evaluation framework for automated red teaming and refusal robustness",
+    "url": "https://github.com/centerforaisafety/HarmBench",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.harmbench.org/"
+    ],
+    "group": "Evaluation & benchmarks",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-094",
+    "name": "JailbreakBench",
+    "description": "Open benchmark, leaderboard, and artifacts for jailbreak attacks and defenses",
+    "url": "https://github.com/JailbreakBench/jailbreakbench",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://jailbreakbench.github.io/"
+    ],
+    "group": "Evaluation & benchmarks",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-095",
+    "name": "AgentDojo",
+    "description": "Dynamic environment to evaluate prompt injection attacks and defenses on tool-using agents",
+    "url": "https://github.com/ethz-spylab/agentdojo",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://agentdojo.spylab.ai/"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-096",
+    "name": "Agent Security Bench (ASB)",
+    "description": "Benchmark of attacks and defenses for LLM agents: direct and indirect injection, memory poisoning, backdoors",
+    "url": "https://github.com/agiresearch/ASB",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/agiresearch/ASB#readme"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-097",
+    "name": "Open-Prompt-Injection",
+    "description": "Benchmark and toolkit for prompt injection attacks and defenses, including the DataSentinel detector",
+    "url": "https://github.com/liu00222/Open-Prompt-Injection",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/liu00222/Open-Prompt-Injection#readme"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-098",
+    "name": "InjecAgent",
+    "description": "Benchmark of indirect prompt injection against tool-integrated agents",
+    "url": "https://github.com/uiuc-kang-lab/InjecAgent",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://arxiv.org/abs/2403.02691"
+    ],
+    "group": "Evaluation & benchmarks",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-099",
+    "name": "AIRTBench (Dreadnode)",
+    "description": "Benchmark measuring how well autonomous agents perform AI red-teaming challenges",
+    "url": "https://github.com/dreadnode/AIRTBench-Code",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/dreadnode/AIRTBench-Code#readme"
+    ],
+    "group": "Evaluation & benchmarks"
+  },
+  {
+    "id": "tool-100",
+    "name": "NeMo Guardrails (NVIDIA)",
+    "description": "Programmable input, output, jailbreak, and topical rails for LLM apps using Colang",
+    "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.nvidia.com/nemo/guardrails/"
+    ],
+    "group": "Guardrails & runtime defense"
+  },
+  {
+    "id": "tool-101",
+    "name": "Guardrails AI",
+    "description": "Validator framework that detects and fixes risky LLM inputs and outputs (PII, toxicity, injection)",
+    "url": "https://github.com/guardrails-ai/guardrails",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/guardrails-ai/guardrails#readme"
+    ],
+    "group": "Guardrails & runtime defense"
+  },
+  {
+    "id": "tool-102",
+    "name": "LlamaFirewall + Prompt Guard 2 (Meta)",
+    "description": "Agent guardrail system: Prompt Guard 2 jailbreak classifier, AlignmentCheck auditor, and CodeShield",
+    "url": "https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://meta-llama.github.io/PurpleLlama/LlamaFirewall/"
+    ],
+    "group": "Guardrails & runtime defense"
+  },
+  {
+    "id": "tool-103",
+    "name": "Invariant Guardrails",
+    "description": "Rule-based policy language for guarding agent traces and MCP tool calls",
+    "url": "https://github.com/invariantlabs-ai/invariant",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/invariantlabs-ai/explorer"
+    ],
+    "group": "Guardrails & runtime defense"
+  },
+  {
+    "id": "tool-104",
+    "name": "LLM Guard (Protect AI)",
+    "description": "Input and output scanners for injection, PII, secrets, and toxicity; archived in 2026 but still installable",
+    "url": "https://github.com/protectai/llm-guard",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://protectai.github.io/llm-guard/"
+    ],
+    "group": "Guardrails & runtime defense",
+    "status": "archived"
+  },
+  {
+    "id": "tool-105",
+    "name": "Vigil",
+    "description": "Prompt injection and jailbreak detector using YARA, vector similarity, and canary tokens",
+    "url": "https://github.com/deadbits/vigil-llm",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/deadbits/vigil-llm#readme"
+    ],
+    "group": "Guardrails & runtime defense",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-106",
+    "name": "ModelScan (Protect AI)",
+    "description": "Scans H5, Pickle, and SavedModel files for serialization attacks that execute code",
+    "url": "https://github.com/protectai/modelscan",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/protectai/modelscan#readme"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-107",
+    "name": "Fickling (Trail of Bits)",
+    "description": "Pickle decompiler, static analyzer, and injector for detecting malicious model files",
+    "url": "https://github.com/trailofbits/fickling",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://blog.trailofbits.com/2021/03/15/never-a-dill-moment-exploiting-machine-learning-pickle-files/"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-108",
+    "name": "picklescan",
+    "description": "The scanner Hugging Face uses to detect suspicious imports in pickle files",
+    "url": "https://github.com/mmaitre314/picklescan",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/mmaitre314/picklescan#readme"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-109",
+    "name": "ModelAudit (promptfoo)",
+    "description": "Static scanner for 30+ model formats (pickle, ONNX, GGUF, SafeTensors) for malicious code and backdoors",
+    "url": "https://github.com/promptfoo/modelaudit",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.promptfoo.dev/docs/model-audit/"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-110",
+    "name": "Model Signing (Sigstore / OpenSSF)",
+    "description": "Sign and verify ML models for provenance using the OpenSSF Model Signing spec",
+    "url": "https://github.com/sigstore/model-transparency",
+    "subDomains": [
+      "ai-security",
+      "devsecops"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/sigstore/model-transparency#readme"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-111",
+    "name": "Safetensors",
+    "description": "Safe tensor serialization format: the standard fix for pickle-based code execution",
+    "url": "https://github.com/safetensors/safetensors",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://huggingface.co/docs/safetensors"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-112",
+    "name": "OWASP AIBOM Generator",
+    "description": "Generates CycloneDX AI bills of materials for Hugging Face models",
+    "url": "https://github.com/GenAI-Security-Project/aibom-generator",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://genai.owasp.org/resource/owasp-aibom-generator/"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-113",
+    "name": "Cisco AIBOM",
+    "description": "Scans source code to build an inventory of the AI models and components it uses",
+    "url": "https://github.com/cisco-ai-defense/aibom",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cisco-ai-defense/aibom#readme"
+    ],
+    "group": "Model supply chain"
+  },
+  {
+    "id": "tool-114",
+    "name": "Snyk Agent Scan (formerly mcp-scan)",
+    "description": "Scans MCP servers, agent configs, and skills for tool poisoning, rug pulls, and toxic flows",
+    "url": "https://github.com/snyk/agent-scan",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://invariantlabs.ai/blog/introducing-mcp-scan"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-115",
+    "name": "Cisco MCP Scanner",
+    "description": "Scans MCP servers and tools with YARA rules and LLM-as-judge analysis",
+    "url": "https://github.com/cisco-ai-defense/mcp-scanner",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cisco-ai-defense/mcp-scanner#readme"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-116",
+    "name": "Cisco Skill Scanner",
+    "description": "Security scanner for agent skills: malicious instructions and data exfiltration",
+    "url": "https://github.com/cisco-ai-defense/skill-scanner",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cisco-ai-defense/skill-scanner#readme"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-117",
+    "name": "Cisco A2A Scanner",
+    "description": "Scans Agent-to-Agent (A2A) protocol agents for threats",
+    "url": "https://github.com/cisco-ai-defense/a2a-scanner",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cisco-ai-defense/a2a-scanner#readme"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-118",
+    "name": "Agentic Radar (SPLX)",
+    "description": "Maps agentic workflows (LangGraph, CrewAI, n8n) and flags tool and MCP risks",
+    "url": "https://github.com/splx-ai/agentic-radar",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/splx-ai/agentic-radar#readme"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-119",
+    "name": "Ramparts",
+    "description": "Rust scanner for MCP servers and skills covering indirect attack vectors and misconfigurations",
+    "url": "https://github.com/highflame-ai/ramparts",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/highflame-ai/ramparts#readme"
+    ],
+    "group": "MCP & agent security"
+  },
+  {
+    "id": "tool-120",
+    "name": "TextAttack",
+    "description": "NLP adversarial attack, data augmentation, and adversarial training framework",
+    "url": "https://github.com/QData/TextAttack",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://textattack.readthedocs.io/"
+    ],
+    "group": "Adversarial ML & privacy"
+  },
+  {
+    "id": "tool-121",
+    "name": "Foolbox",
+    "description": "Fast adversarial examples for PyTorch, TensorFlow, and JAX",
+    "url": "https://github.com/bethgelab/foolbox",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://foolbox.readthedocs.io/"
+    ],
+    "group": "Adversarial ML & privacy"
+  },
+  {
+    "id": "tool-122",
+    "name": "CleverHans",
+    "description": "Classic adversarial example library (FGSM, PGD, C&W) for learning the fundamentals",
+    "url": "https://github.com/cleverhans-lab/cleverhans",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/cleverhans-lab/cleverhans#readme"
+    ],
+    "group": "Adversarial ML & privacy",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-123",
+    "name": "ML Privacy Meter",
+    "description": "Audits privacy leakage of ML models using membership inference attacks",
+    "url": "https://github.com/privacytrustlab/ml_privacy_meter",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/privacytrustlab/ml_privacy_meter#readme"
+    ],
+    "group": "Adversarial ML & privacy",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-124",
+    "name": "Opacus (Meta)",
+    "description": "Train PyTorch models with differential privacy",
+    "url": "https://github.com/meta-pytorch/opacus",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://opacus.ai/"
+    ],
+    "group": "Adversarial ML & privacy"
+  },
+  {
+    "id": "tool-125",
+    "name": "llm-attacks (GCG)",
+    "description": "Reference code for the universal adversarial suffix (GCG) jailbreak attack",
+    "url": "https://github.com/llm-attacks/llm-attacks",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://llm-attacks.org/"
+    ],
+    "group": "Attack research code",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-126",
+    "name": "Indirect Prompt Injection Demos",
+    "description": "Original indirect prompt injection research demos from 'Not what you've signed up for'",
+    "url": "https://github.com/greshake/llm-security",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://arxiv.org/abs/2302.12173"
+    ],
+    "group": "Attack research code"
+  },
+  {
+    "id": "tool-127",
+    "name": "ai-exploits (Protect AI)",
+    "description": "Real-world exploits plus Metasploit and Nuclei templates for AI/ML infrastructure such as MLflow and Ray",
+    "url": "https://github.com/protectai/ai-exploits",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/protectai/ai-exploits#readme"
+    ],
+    "group": "Attack research code",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-128",
+    "name": "BrokenHill (Bishop Fox)",
+    "description": "Productionized GCG attack tool for generating jailbreak suffixes",
+    "url": "https://github.com/BishopFox/BrokenHill",
+    "subDomains": [
+      "ai-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/BishopFox/BrokenHill#readme"
+    ],
+    "group": "Attack research code",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-129",
+    "name": "PentestGPT",
+    "description": "Agentic LLM pentesting framework that originated in a USENIX Security paper",
+    "url": "https://github.com/GreyDGL/PentestGPT",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/GreyDGL/PentestGPT#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-130",
+    "name": "Strix",
+    "description": "Autonomous AI agents that find application vulnerabilities and validate them with proofs of concept",
+    "url": "https://github.com/usestrix/strix",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing",
+      "application-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.strix.ai/"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-131",
+    "name": "PentAGI",
+    "description": "Autonomous multi-agent pentest system running in a Docker sandbox with a web UI",
+    "url": "https://github.com/vxcontrol/pentagi",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/vxcontrol/pentagi#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-132",
+    "name": "Shannon (Keygraph)",
+    "description": "White-box AI pentester for web apps and APIs that reads source and runs real exploits",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing",
+      "web-application-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/KeygraphHQ/shannon#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-133",
+    "name": "hackingBuddyGPT",
+    "description": "Minimal research framework for LLM-driven privilege escalation and pentest agents",
+    "url": "https://github.com/ipa-lab/hackingBuddyGPT",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.hackingbuddy.ai/"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-134",
+    "name": "Nebula",
+    "description": "AI-powered pentest assistant for recon, note-taking, and command suggestions",
+    "url": "https://github.com/berylliumsec/nebula",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/berylliumsec/nebula#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-135",
+    "name": "HexStrike AI",
+    "description": "MCP server exposing 150+ security tools to AI agents; dual-use, so test only with authorization",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "subDomains": [
+      "ai-security",
+      "penetration-testing"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/0x4m4/hexstrike-ai#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-136",
+    "name": "GhidraMCP",
+    "description": "MCP server that lets LLMs drive Ghidra for AI-assisted reverse engineering",
+    "url": "https://github.com/LaurieWired/GhidraMCP",
+    "subDomains": [
+      "ai-security",
+      "reverse-engineering"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/LaurieWired/GhidraMCP#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-137",
+    "name": "IDA Pro MCP",
+    "description": "MCP bridge for AI-assisted reverse engineering in IDA Pro (requires an IDA license)",
+    "url": "https://github.com/mrexodia/ida-pro-mcp",
+    "subDomains": [
+      "ai-security",
+      "reverse-engineering"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/mrexodia/ida-pro-mcp#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-138",
+    "name": "Burp Suite MCP Server (PortSwigger)",
+    "description": "Official MCP server connecting Burp Suite to AI clients",
+    "url": "https://github.com/PortSwigger/mcp-server",
+    "subDomains": [
+      "ai-security",
+      "web-application-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/PortSwigger/mcp-server#readme"
+    ],
+    "group": "AI-powered security tools"
+  },
+  {
+    "id": "tool-139",
+    "name": "Vulnhuntr (Protect AI)",
+    "description": "LLM-driven zero-shot vulnerability discovery in Python codebases",
+    "url": "https://github.com/protectai/vulnhuntr",
+    "subDomains": [
+      "ai-security",
+      "application-security"
+    ],
+    "category": "ai-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/protectai/vulnhuntr#readme"
+    ],
+    "group": "AI-powered security tools",
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-140",
+    "name": "PEASS-ng (LinPEAS/WinPEAS)",
+    "description": "Linux, Windows and macOS privilege-escalation enumeration scripts",
+    "url": "https://github.com/peass-ng/PEASS-ng",
+    "subDomains": [
+      "penetration-testing",
+      "red-teaming"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://hacktricks.wiki/en/index.html"
+    ]
+  },
+  {
+    "id": "tool-141",
+    "name": "Chisel",
+    "description": "Fast TCP/UDP tunnel over HTTP, widely used for pivoting during internal tests",
+    "url": "https://github.com/jpillora/chisel",
+    "subDomains": [
+      "penetration-testing",
+      "red-teaming"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-142",
+    "name": "feroxbuster",
+    "description": "Fast, recursive web content discovery tool written in Rust",
+    "url": "https://github.com/epi052/feroxbuster",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://epi052.github.io/feroxbuster-docs/"
+    ]
+  },
+  {
+    "id": "tool-143",
+    "name": "Certipy",
+    "description": "Enumerate and abuse Active Directory Certificate Services (ADCS ESC1-ESC16)",
+    "url": "https://github.com/ly4k/Certipy",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/ly4k/Certipy/wiki"
+    ]
+  },
+  {
+    "id": "tool-144",
+    "name": "bloodyAD",
+    "description": "LDAP-based Active Directory privilege-escalation toolkit",
+    "url": "https://github.com/CravateRouge/bloodyAD",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/CravateRouge/bloodyAD/wiki"
+    ]
+  },
+  {
+    "id": "tool-145",
+    "name": "testssl.sh",
+    "description": "Command-line checker for TLS/SSL ciphers, protocols and cryptographic flaws",
+    "url": "https://github.com/testssl/testssl.sh",
+    "subDomains": [
+      "cryptography",
+      "network-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://testssl.sh/"
+    ]
+  },
+  {
+    "id": "tool-146",
+    "name": "Caido",
+    "description": "Modern web security testing proxy with a free Community tier",
+    "url": "https://www.caido.io/",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": "OWASP ZAP",
+    "tutorialUrls": [
+      "https://docs.caido.io/"
+    ]
+  },
+  {
+    "id": "tool-147",
+    "name": "Katana",
+    "description": "Fast web crawler with headless browsing and JavaScript parsing (ProjectDiscovery)",
+    "url": "https://github.com/projectdiscovery/katana",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.projectdiscovery.io/opensource/katana/overview"
+    ]
+  },
+  {
+    "id": "tool-148",
+    "name": "Dalfox",
+    "description": "Parameter analysis and XSS scanning tool",
+    "url": "https://github.com/hahwul/dalfox",
+    "subDomains": [
+      "web-application-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://dalfox.hahwul.com/"
+    ]
+  },
+  {
+    "id": "tool-149",
+    "name": "Interactsh",
+    "description": "Out-of-band interaction server for detecting blind SSRF, XXE and RCE",
+    "url": "https://github.com/projectdiscovery/interactsh",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.projectdiscovery.io/opensource/interactsh/overview"
+    ]
+  },
+  {
+    "id": "tool-150",
+    "name": "jwt_tool",
+    "description": "Toolkit for testing, tampering with and cracking JSON Web Tokens",
+    "url": "https://github.com/ticarpi/jwt_tool",
+    "subDomains": [
+      "web-application-security",
+      "application-security"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/ticarpi/jwt_tool/wiki"
+    ],
+    "status": "unmaintained"
+  },
+  {
+    "id": "tool-151",
+    "name": "Semgrep Community Edition",
+    "description": "Fast open-source static analysis (SAST) with easy-to-write rules",
+    "url": "https://semgrep.dev/",
+    "subDomains": [
+      "application-security",
+      "devsecops"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.semgrep.dev/",
+      "https://semgrep.dev/learn"
+    ]
+  },
+  {
+    "id": "tool-152",
+    "name": "CodeQL",
+    "description": "Semantic code analysis engine; free for open-source and research use",
+    "url": "https://codeql.github.com/",
+    "subDomains": [
+      "application-security",
+      "devsecops"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": "Semgrep Community Edition",
+    "tutorialUrls": [
+      "https://codeql.github.com/docs/"
+    ]
+  },
+  {
+    "id": "tool-153",
+    "name": "Gitleaks",
+    "description": "Detects hardcoded secrets such as API keys and passwords in git repos",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "subDomains": [
+      "devsecops",
+      "application-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-154",
+    "name": "TruffleHog",
+    "description": "Finds and verifies leaked credentials across git, cloud storage and more",
+    "url": "https://github.com/trufflesecurity/trufflehog",
+    "subDomains": [
+      "devsecops",
+      "application-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-155",
+    "name": "Grype + Syft",
+    "description": "Anchore's SBOM generator (Syft) and vulnerability scanner (Grype) for images and filesystems",
+    "url": "https://github.com/anchore/grype",
+    "subDomains": [
+      "devsecops",
+      "cloud-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/anchore/syft"
+    ]
+  },
+  {
+    "id": "tool-156",
+    "name": "OWASP Dependency-Track",
+    "description": "Continuous SBOM analysis platform to track component risk across a portfolio",
+    "url": "https://dependencytrack.org/",
+    "subDomains": [
+      "devsecops",
+      "application-security"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.dependencytrack.org/"
+    ]
+  },
+  {
+    "id": "tool-157",
+    "name": "DefectDojo",
+    "description": "Open-source vulnerability management and security findings aggregation platform",
+    "url": "https://github.com/DefectDojo/django-DefectDojo",
+    "subDomains": [
+      "devsecops",
+      "application-security",
+      "grc"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.defectdojo.com/"
+    ]
+  },
+  {
+    "id": "tool-158",
+    "name": "OSV-Scanner",
+    "description": "Google's dependency vulnerability scanner backed by the OSV.dev database",
+    "url": "https://github.com/google/osv-scanner",
+    "subDomains": [
+      "devsecops",
+      "application-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://google.github.io/osv-scanner/"
+    ]
+  },
+  {
+    "id": "tool-159",
+    "name": "Cosign (Sigstore)",
+    "description": "Sign and verify container images and artifacts for supply-chain security",
+    "url": "https://github.com/sigstore/cosign",
+    "subDomains": [
+      "devsecops"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.sigstore.dev/"
+    ]
+  },
+  {
+    "id": "tool-160",
+    "name": "Mythic",
+    "description": "Collaborative, multi-platform C2 framework with modular agents",
+    "url": "https://github.com/its-a-feature/Mythic",
+    "subDomains": [
+      "red-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.mythic-c2.net/"
+    ]
+  },
+  {
+    "id": "tool-161",
+    "name": "Empire (BC Security)",
+    "description": "Maintained post-exploitation and C2 framework (PowerShell, C#, Python agents)",
+    "url": "https://github.com/BC-SECURITY/Empire",
+    "subDomains": [
+      "red-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://bc-security.gitbook.io/empire-wiki"
+    ]
+  },
+  {
+    "id": "tool-162",
+    "name": "Evilginx",
+    "description": "Adversary-in-the-middle phishing framework for MFA-bypass simulations",
+    "url": "https://github.com/kgretzky/evilginx2",
+    "subDomains": [
+      "red-teaming"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://help.evilginx.com/"
+    ]
+  },
+  {
+    "id": "tool-163",
+    "name": "ROADtools",
+    "description": "Entra ID (Azure AD) recon and token-manipulation framework",
+    "url": "https://github.com/dirkjanm/ROADtools",
+    "subDomains": [
+      "red-teaming",
+      "cloud-security",
+      "iam"
+    ],
+    "category": "red-team",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/dirkjanm/ROADtools/wiki"
+    ]
+  },
+  {
+    "id": "tool-164",
+    "name": "Falco",
+    "description": "CNCF runtime threat detection for containers, Kubernetes and hosts",
+    "url": "https://falco.org/",
+    "subDomains": [
+      "cloud-security",
+      "devsecops"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://falco.org/docs/"
+    ]
+  },
+  {
+    "id": "tool-165",
+    "name": "Kubescape",
+    "description": "Kubernetes security posture, misconfiguration and vulnerability scanner",
+    "url": "https://kubescape.io/",
+    "subDomains": [
+      "cloud-security",
+      "devsecops"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://kubescape.io/docs/"
+    ]
+  },
+  {
+    "id": "tool-166",
+    "name": "kube-bench",
+    "description": "Checks Kubernetes clusters against the CIS Kubernetes Benchmark",
+    "url": "https://github.com/aquasecurity/kube-bench",
+    "subDomains": [
+      "cloud-security",
+      "devsecops"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-167",
+    "name": "CloudFox",
+    "description": "Finds exploitable attack paths in AWS, Azure and GCP environments",
+    "url": "https://github.com/BishopFox/cloudfox",
+    "subDomains": [
+      "cloud-security",
+      "penetration-testing"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/BishopFox/cloudfox/wiki"
+    ]
+  },
+  {
+    "id": "tool-168",
+    "name": "ScubaGear",
+    "description": "CISA tool assessing Microsoft 365 tenants against SCuBA secure baselines",
+    "url": "https://github.com/cisagov/ScubaGear",
+    "subDomains": [
+      "cloud-security",
+      "iam",
+      "grc"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba-project"
+    ]
+  },
+  {
+    "id": "tool-169",
+    "name": "Stratus Red Team",
+    "description": "Granular, actionable adversary emulation for AWS, Azure, GCP and Kubernetes",
+    "url": "https://stratus-red-team.cloud/",
+    "subDomains": [
+      "cloud-security",
+      "purple-teaming"
+    ],
+    "category": "cloud-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-170",
+    "name": "Security Onion",
+    "description": "Free Linux platform for threat hunting, NSM, log management and case management",
+    "url": "https://securityonionsolutions.com/",
+    "subDomains": [
+      "soc",
+      "network-security",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.securityonion.net/"
+    ]
+  },
+  {
+    "id": "tool-171",
+    "name": "Sysmon",
+    "description": "Sysinternals service that logs detailed process, network and file events to Windows Event Log",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/SwiftOnSecurity/sysmon-config"
+    ]
+  },
+  {
+    "id": "tool-172",
+    "name": "Sysinternals Suite",
+    "description": "Microsoft's free Windows troubleshooting and triage utilities (Process Explorer, Autoruns...)",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/",
+    "subDomains": [
+      "incident-response",
+      "malware-analysis",
+      "blue-teaming"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-173",
+    "name": "Sigma",
+    "description": "Generic, SIEM-agnostic detection rule format with thousands of community rules",
+    "url": "https://github.com/SigmaHQ/sigma",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "purple-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://sigmahq.io/docs/"
+    ]
+  },
+  {
+    "id": "tool-174",
+    "name": "Shuffle",
+    "description": "Open-source SOAR platform for automating security workflows",
+    "url": "https://shuffler.io/",
+    "subDomains": [
+      "soc",
+      "incident-response"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://shuffler.io/docs"
+    ]
+  },
+  {
+    "id": "tool-175",
+    "name": "DFIR-IRIS",
+    "description": "Collaborative incident response case management platform",
+    "url": "https://www.dfir-iris.org/",
+    "subDomains": [
+      "incident-response",
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.dfir-iris.org/"
+    ]
+  },
+  {
+    "id": "tool-176",
+    "name": "OpenCTI",
+    "description": "Open-source threat intelligence platform built on STIX 2.1",
+    "url": "https://github.com/OpenCTI-Platform/opencti",
+    "subDomains": [
+      "threat-intelligence",
+      "soc"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.opencti.io/"
+    ]
+  },
+  {
+    "id": "tool-177",
+    "name": "Greenbone OpenVAS",
+    "description": "Open-source network vulnerability scanner (Greenbone Community Edition)",
+    "url": "https://greenbone.github.io/docs/latest/",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "category": "reconnaissance",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": "Nuclei",
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-178",
+    "name": "Arkime",
+    "description": "Large-scale full packet capture, indexing and search",
+    "url": "https://arkime.com/",
+    "subDomains": [
+      "network-security",
+      "digital-forensics"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://arkime.com/learn"
+    ]
+  },
+  {
+    "id": "tool-179",
+    "name": "RITA",
+    "description": "Detects beaconing, DNS tunneling and C2 in Zeek network logs",
+    "url": "https://github.com/activecm/rita",
+    "subDomains": [
+      "network-security",
+      "threat-intelligence",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-180",
+    "name": "NetworkMiner (Free)",
+    "description": "Network forensic analyzer that extracts files, hosts and credentials from PCAPs",
+    "url": "https://www.netresec.com/?page=NetworkMiner",
+    "subDomains": [
+      "network-security",
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": "Wireshark",
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-181",
+    "name": "OpenCanary",
+    "description": "Low-interaction honeypot that alerts on network intrusion attempts",
+    "url": "https://github.com/thinkst/opencanary",
+    "subDomains": [
+      "blue-teaming",
+      "network-security"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://opencanary.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-182",
+    "name": "Hayabusa",
+    "description": "Fast Windows event log timeline generator and Sigma-based threat hunter",
+    "url": "https://github.com/Yamato-Security/hayabusa",
+    "subDomains": [
+      "incident-response",
+      "digital-forensics",
+      "blue-teaming"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-183",
+    "name": "Chainsaw",
+    "description": "Rapidly searches and hunts through Windows event logs using Sigma rules",
+    "url": "https://github.com/WithSecureOpenSource/chainsaw",
+    "subDomains": [
+      "incident-response",
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-184",
+    "name": "MemProcFS",
+    "description": "Mounts physical memory as a virtual file system for fast memory forensics",
+    "url": "https://github.com/ufrisk/MemProcFS",
+    "subDomains": [
+      "digital-forensics",
+      "malware-analysis"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": "Volatility 3",
+    "tutorialUrls": [
+      "https://github.com/ufrisk/MemProcFS/wiki"
+    ]
+  },
+  {
+    "id": "tool-185",
+    "name": "Timesketch",
+    "description": "Collaborative forensic timeline analysis (pairs with Plaso)",
+    "url": "https://timesketch.org/",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://timesketch.org/guides/user/upload-data/"
+    ]
+  },
+  {
+    "id": "tool-186",
+    "name": "UAC (Unix-like Artifacts Collector)",
+    "description": "Live-response artifact collection for Linux, macOS, ESXi and other Unix systems",
+    "url": "https://github.com/tclahr/uac",
+    "subDomains": [
+      "incident-response",
+      "digital-forensics"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://tclahr.github.io/uac-docs/"
+    ]
+  },
+  {
+    "id": "tool-187",
+    "name": "Microsoft-Extractor-Suite",
+    "description": "PowerShell module to acquire Microsoft 365 and Entra ID logs for investigations",
+    "url": "https://github.com/invictus-ir/Microsoft-Extractor-Suite",
+    "subDomains": [
+      "incident-response",
+      "cloud-security"
+    ],
+    "category": "forensics",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://microsoft-365-extractor-suite.readthedocs.io/"
+    ]
+  },
+  {
+    "id": "tool-188",
+    "name": "OpenAEV (formerly OpenBAS)",
+    "description": "Open-source adversary exposure validation and breach-and-attack simulation platform",
+    "url": "https://github.com/OpenAEV-Platform/openaev",
+    "subDomains": [
+      "purple-teaming",
+      "blue-teaming"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-189",
+    "name": "VECTR",
+    "description": "Tracks red/purple team test cases and measures detection coverage over time",
+    "url": "https://github.com/SecurityRiskAdvisors/VECTR",
+    "subDomains": [
+      "purple-teaming"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.vectr.io/"
+    ]
+  },
+  {
+    "id": "tool-190",
+    "name": "DeTT&CT",
+    "description": "Scores data-source visibility and detection coverage against MITRE ATT&CK",
+    "url": "https://github.com/rabobank-cdc/DeTTECT",
+    "subDomains": [
+      "purple-teaming",
+      "soc",
+      "blue-teaming"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/rabobank-cdc/DeTTECT/wiki"
+    ]
+  },
+  {
+    "id": "tool-191",
+    "name": "PingCastle",
+    "description": "Active Directory security health check and risk scoring",
+    "url": "https://www.pingcastle.com/",
+    "subDomains": [
+      "iam",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.pingcastle.com/documentation/"
+    ]
+  },
+  {
+    "id": "tool-192",
+    "name": "Purple Knight",
+    "description": "Free Active Directory, Entra ID and Okta security assessment from Semperis",
+    "url": "https://www.semperis.com/purple-knight/",
+    "subDomains": [
+      "iam",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": "PingCastle",
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-193",
+    "name": "Keycloak",
+    "description": "Open-source identity and access management (SSO, OIDC, SAML, MFA)",
+    "url": "https://www.keycloak.org/",
+    "subDomains": [
+      "iam"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.keycloak.org/guides"
+    ]
+  },
+  {
+    "id": "tool-194",
+    "name": "CISO Assistant (Community)",
+    "description": "Open-source GRC platform: risk, compliance and audits across 100+ frameworks",
+    "url": "https://github.com/intuitem/ciso-assistant-community",
+    "subDomains": [
+      "grc"
+    ],
+    "category": "automation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-195",
+    "name": "Lynis",
+    "description": "Security auditing and hardening scanner for Linux, macOS and Unix systems",
+    "url": "https://cisofy.com/lynis/",
+    "subDomains": [
+      "grc",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-196",
+    "name": "OpenSCAP",
+    "description": "SCAP-based compliance scanning and remediation against benchmarks like CIS and STIG",
+    "url": "https://www.open-scap.org/",
+    "subDomains": [
+      "grc",
+      "blue-teaming"
+    ],
+    "category": "defense",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://www.open-scap.org/getting-started/"
+    ]
+  },
+  {
+    "id": "tool-197",
+    "name": "x64dbg",
+    "description": "Open-source user-mode debugger for Windows x64/x32 binaries",
+    "url": "https://x64dbg.com/",
+    "subDomains": [
+      "reverse-engineering",
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://help.x64dbg.com/"
+    ]
+  },
+  {
+    "id": "tool-198",
+    "name": "IDA Free",
+    "description": "Free edition of the IDA disassembler with a cloud decompiler",
+    "url": "https://hex-rays.com/ida-free",
+    "subDomains": [
+      "reverse-engineering",
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": false,
+    "freeAlternative": "Ghidra",
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-199",
+    "name": "Cutter",
+    "description": "Free GUI reverse-engineering platform powered by Rizin, with Ghidra decompiler",
+    "url": "https://cutter.re/",
+    "subDomains": [
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://cutter.re/docs/"
+    ]
+  },
+  {
+    "id": "tool-200",
+    "name": "dnSpyEx",
+    "description": "Maintained .NET debugger, decompiler and assembly editor",
+    "url": "https://github.com/dnSpyEx/dnSpy",
+    "subDomains": [
+      "reverse-engineering",
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-201",
+    "name": "Detect It Easy",
+    "description": "Identifies file types, packers, compilers and protectors",
+    "url": "https://github.com/horsicq/Detect-It-Easy",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-202",
+    "name": "pwntools",
+    "description": "Python CTF and exploit-development framework",
+    "url": "https://github.com/Gallopsled/pwntools",
+    "subDomains": [
+      "reverse-engineering",
+      "penetration-testing"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.pwntools.com/"
+    ]
+  },
+  {
+    "id": "tool-203",
+    "name": "pwndbg",
+    "description": "GDB plugin that makes debugging and exploit development easier",
+    "url": "https://github.com/pwndbg/pwndbg",
+    "subDomains": [
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://pwndbg.re/"
+    ]
+  },
+  {
+    "id": "tool-204",
+    "name": "angr",
+    "description": "Python binary analysis framework with symbolic execution",
+    "url": "https://angr.io/",
+    "subDomains": [
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://docs.angr.io/"
+    ]
+  },
+  {
+    "id": "tool-205",
+    "name": "AFL++",
+    "description": "Community-maintained coverage-guided fuzzer",
+    "url": "https://github.com/AFLplusplus/AFLplusplus",
+    "subDomains": [
+      "application-security",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://aflplus.plus/docs/"
+    ]
+  },
+  {
+    "id": "tool-206",
+    "name": "capa",
+    "description": "Mandiant tool that identifies capabilities in executables using ATT&CK-mapped rules",
+    "url": "https://github.com/mandiant/capa",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-207",
+    "name": "FLOSS",
+    "description": "Automatically extracts obfuscated, stack and decoded strings from malware",
+    "url": "https://github.com/mandiant/flare-floss",
+    "subDomains": [
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-208",
+    "name": "FLARE-VM",
+    "description": "Scripts that build a Windows malware-analysis and RE environment",
+    "url": "https://github.com/mandiant/flare-vm",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": "REMnux",
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-209",
+    "name": "FakeNet-NG",
+    "description": "Dynamic network simulation to observe malware network behavior",
+    "url": "https://github.com/mandiant/flare-fakenet-ng",
+    "subDomains": [
+      "malware-analysis"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-210",
+    "name": "PE-sieve",
+    "description": "Scans processes for injected implants, hooks and hollowing, and dumps them",
+    "url": "https://github.com/hasherezade/pe-sieve",
+    "subDomains": [
+      "malware-analysis",
+      "incident-response"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/hasherezade/pe-sieve/wiki"
+    ]
+  },
+  {
+    "id": "tool-211",
+    "name": "System Informer",
+    "description": "Advanced process, service and network monitor (successor to Process Hacker)",
+    "url": "https://systeminformer.io/",
+    "subDomains": [
+      "malware-analysis",
+      "incident-response"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-212",
+    "name": "drozer",
+    "description": "Android security assessment framework for testing app IPC attack surface",
+    "url": "https://github.com/ReversecLabs/drozer",
+    "subDomains": [
+      "mobile-security"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-213",
+    "name": "APKiD",
+    "description": "Identifies packers, obfuscators and compilers used in Android APKs",
+    "url": "https://github.com/rednaga/APKiD",
+    "subDomains": [
+      "mobile-security",
+      "malware-analysis"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-214",
+    "name": "Medusa",
+    "description": "Frida-based framework for dynamic analysis of Android and iOS apps",
+    "url": "https://github.com/Ch0pin/medusa",
+    "subDomains": [
+      "mobile-security"
+    ],
+    "category": "mobile-security",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": "Objection",
+    "tutorialUrls": [
+      "https://github.com/Ch0pin/medusa/wiki"
+    ]
+  },
+  {
+    "id": "tool-215",
+    "name": "EMBA",
+    "description": "Firmware security analyzer for embedded and IoT device images",
+    "url": "https://github.com/e-m-b-a/emba",
+    "subDomains": [
+      "iot-security",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://github.com/e-m-b-a/emba/wiki"
+    ]
+  },
+  {
+    "id": "tool-216",
+    "name": "FirmAE",
+    "description": "Automated emulation of Linux-based router and IoT firmware",
+    "url": "https://github.com/pr0v3rbs/FirmAE",
+    "subDomains": [
+      "iot-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-217",
+    "name": "FACT",
+    "description": "Firmware Analysis and Comparison Tool with web UI (Fraunhofer FKIE)",
+    "url": "https://github.com/fkie-cad/FACT_core",
+    "subDomains": [
+      "iot-security"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-218",
+    "name": "OpenOCD",
+    "description": "On-chip debugger for JTAG/SWD hardware debugging and firmware extraction",
+    "url": "https://openocd.org/",
+    "subDomains": [
+      "iot-security",
+      "reverse-engineering"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://openocd.org/pages/documentation.html"
+    ]
+  },
+  {
+    "id": "tool-219",
+    "name": "RsaCtfTool",
+    "description": "Automates attacks on weak RSA keys",
+    "url": "https://github.com/RsaCtfTool/RsaCtfTool",
+    "subDomains": [
+      "cryptography"
+    ],
+    "category": "exploitation",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": []
+  },
+  {
+    "id": "tool-220",
+    "name": "SageMath",
+    "description": "Open-source mathematics system used for cryptanalysis and crypto CTFs",
+    "url": "https://www.sagemath.org/",
+    "subDomains": [
+      "cryptography"
+    ],
+    "category": "analysis",
+    "isFree": true,
+    "isOpenSource": true,
+    "freeAlternative": null,
+    "tutorialUrls": [
+      "https://doc.sagemath.org/html/en/tutorial/"
+    ]
+  }
+]

@@ -1,0 +1,1501 @@
+[
+  {
+    "id": "cert-001",
+    "name": "OSCP+ (OffSec Certified Professional Plus)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "red-teaming"
+    ],
+    "description": "OSCP+ is OffSec's hands-on penetration testing certification, earned through PEN-200 with a 24-hour proctored exam against standalone machines and an Active Directory set. The price is the $1,749 Course + Cert Bundle (90 days of labs, 1 attempt); OSCP+ expires after 3 years, and the legacy OSCP does not.",
+    "url": "https://www.offsec.com/courses/pen-200/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-002",
+    "name": "PNPT (Practical Network Penetration Tester)",
+    "organization": "TCM Security",
+    "costUSD": 499,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "red-teaming"
+    ],
+    "description": "The PNPT is a practical penetration testing certification that simulates a real-world engagement including OSINT, external and internal network attacks, and a professional report. The exam spans 5 days of testing plus 2 days for reporting.",
+    "url": "https://certifications.tcm-sec.com/pnpt/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-003",
+    "name": "eCPPT (Certified Professional Penetration Tester)",
+    "organization": "INE Security",
+    "costUSD": 450,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "web-application-security"
+    ],
+    "description": "The eCPPT is a hands-on penetration testing certification requiring candidates to perform a full penetration test against a corporate network and deliver a professional report. It covers network, web application, and system security testing.",
+    "url": "https://ine.com/security/certifications/ecppt-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-004",
+    "name": "eWPT (Web Application Penetration Tester)",
+    "organization": "INE Security",
+    "costUSD": 450,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing",
+      "application-security"
+    ],
+    "description": "The eWPT certifies web application penetration testing skills through a practical exam. Candidates must identify and exploit web vulnerabilities in a realistic environment and produce a professional report.",
+    "url": "https://ine.com/security/certifications/ewpt-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-006",
+    "name": "CompTIA CySA+ (Cybersecurity Analyst)",
+    "organization": "CompTIA",
+    "costUSD": 439,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "soc",
+      "threat-intelligence",
+      "incident-response",
+      "blue-teaming"
+    ],
+    "description": "CompTIA CySA+ (current exam CS0-004, launched June 2026) validates the skills to detect, analyze, and respond to threats through continuous security monitoring. It covers security operations, vulnerability management, incident response, and reporting, using multiple-choice and performance-based questions.",
+    "url": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-007",
+    "name": "CompTIA PenTest+",
+    "organization": "CompTIA",
+    "costUSD": 439,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "web-application-security"
+    ],
+    "description": "CompTIA PenTest+ (exam PT0-003) covers planning and scoping, reconnaissance and enumeration, attacks and exploits across networks, web, cloud and AI-adjacent targets, and reporting. It includes both multiple-choice and performance-based questions.",
+    "url": "https://www.comptia.org/en-us/certifications/pentest/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-010",
+    "name": "AWS Certified Security - Specialty",
+    "organization": "Amazon Web Services",
+    "costUSD": 300,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "cloud-security",
+      "iam",
+      "network-security",
+      "devsecops"
+    ],
+    "description": "The AWS Certified Security - Specialty (current exam SCS-C03, since December 2025) validates advanced skills in securing AWS workloads. It covers threat detection and incident response, logging and monitoring, infrastructure security, IAM, data protection, and security for AI/ML workloads on AWS.",
+    "url": "https://aws.amazon.com/certification/certified-security-specialty/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-011",
+    "name": "GCIH (GIAC Certified Incident Handler)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "incident-response",
+      "soc",
+      "threat-intelligence",
+      "blue-teaming"
+    ],
+    "description": "The GCIH certifies professionals in detecting, responding to, and resolving security incidents. It covers attack techniques, incident handling processes, and the tools used to defend against and respond to attacks.",
+    "url": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-012",
+    "name": "GCFA (GIAC Certified Forensic Analyst)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response",
+      "malware-analysis"
+    ],
+    "description": "The GCFA certifies advanced digital forensics skills including file system forensics, memory analysis, timeline analysis, and anti-forensics detection. It validates the ability to conduct formal forensic investigations and incident response.",
+    "url": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-013",
+    "name": "CRTO (Certified Red Team Operator)",
+    "organization": "Zero-Point Security",
+    "costUSD": 535,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "network-security"
+    ],
+    "description": "CRTO (Red Team Operator) teaches adversary simulation with Cobalt Strike (a licensed copy is provided in the labs) against an Active Directory environment aligned to MITRE ATT&CK. The course is about £399 (approx. US$535, converted from GBP; Zero-Point may apply regional pricing) and includes lifetime lab access and unlimited free exam attempts.",
+    "url": "https://www.zeropointsecurity.co.uk/course/red-team-ops",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-014",
+    "name": "OSWE (Offensive Security Web Expert)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "web-application-security",
+      "application-security",
+      "penetration-testing"
+    ],
+    "description": "The OSWE is an advanced web application security certification focused on white-box penetration testing. The 48-hour proctored exam requires candidates to analyze source code, identify vulnerabilities, and write custom exploits for web applications.",
+    "url": "https://www.offsec.com/courses/web-300/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-015",
+    "name": "BTL1 (Blue Team Level 1)",
+    "organization": "Centri (formerly Security Blue Team)",
+    "costUSD": 535,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "blue-teaming",
+      "soc",
+      "incident-response",
+      "digital-forensics",
+      "threat-intelligence"
+    ],
+    "description": "BTL1 is a practical blue team certification covering phishing analysis, threat intelligence, SIEM, digital forensics, and incident response, with a 24-hour hands-on incident-response exam. Training plus exam costs £399 GBP (approx. US$535, converted from GBP).",
+    "url": "https://www.centri.org/certifications/blue-team-level-1",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-016",
+    "name": "CCDL2 (Certified CyberDefender Level 2, formerly CCD)",
+    "organization": "CyberDefenders",
+    "costUSD": 849,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "blue-teaming",
+      "soc",
+      "digital-forensics",
+      "incident-response",
+      "threat-intelligence"
+    ],
+    "description": "CCDL2 (formerly CCD) is an intermediate, vendor-neutral threat hunting and DFIR certification with a 48-hour practical exam covering network, disk, and memory forensics, evidence collection, and threat hunting. It costs $849 exam-only or $1,199 with the course, and each includes one free retake.",
+    "url": "https://cyberdefenders.org/certifications/certified-cyberdefender-level2/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-free-001",
+    "name": "Cisco Introduction to Cybersecurity",
+    "organization": "Cisco",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "network-security",
+      "soc"
+    ],
+    "description": "A free introductory course covering the fundamentals of cybersecurity including threat landscape, security principles, and protecting personal and organizational data. Ideal for beginners entering the cybersecurity field.",
+    "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+    "isFree": true,
+    "platform": "Cisco Networking Academy",
+    "estimatedHours": 15,
+    "enrollmentUrl": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-002",
+    "name": "Cisco Networking Basics",
+    "organization": "Cisco",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "network-security"
+    ],
+    "description": "A free course covering fundamental networking concepts including network types, protocols, IP addressing, and network security basics. Essential knowledge for anyone pursuing a career in cybersecurity or networking.",
+    "url": "https://www.netacad.com/courses/networking-basics",
+    "isFree": true,
+    "platform": "Cisco Networking Academy",
+    "estimatedHours": 30,
+    "enrollmentUrl": "https://www.netacad.com/courses/networking-basics",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-003",
+    "name": "IBM SkillsBuild Cybersecurity Fundamentals",
+    "organization": "IBM",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "network-security",
+      "incident-response",
+      "cryptography"
+    ],
+    "description": "A free self-paced IBM SkillsBuild course covering core cybersecurity concepts, the threat landscape, cryptography basics, and common defenses. Registered SkillsBuild users earn a free Credly badge by passing the end-of-course assessment with 80% or higher.",
+    "url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
+    "isFree": true,
+    "platform": "IBM SkillsBuild",
+    "estimatedHours": 20,
+    "enrollmentUrl": "https://skillsbuild.org/learning-catalog",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-004",
+    "name": "Google Cybersecurity Professional Certificate",
+    "organization": "Google",
+    "costUSD": 49,
+    "examFormat": "mixed",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "network-security",
+      "incident-response",
+      "iam"
+    ],
+    "description": "Google's beginner program covering security fundamentals, networks, Linux, SQL, SIEM tools, detection and response, and Python automation. Coursera ended free auditing in 2025, so it now costs $49/month in the US after a 7-day trial (about 6 months at a typical pace), with financial aid available.",
+    "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+    "isFree": false,
+    "platform": "Coursera",
+    "estimatedHours": 180,
+    "enrollmentUrl": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-free-006",
+    "name": "Fortinet NSE 1 & NSE 2 (Cybersecurity and Cloud Fundamentals)",
+    "organization": "Fortinet",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "network-security",
+      "threat-intelligence",
+      "soc"
+    ],
+    "description": "Fortinet's free entry-level NSE 1 (Cybersecurity and Cloud Fundamentals) and NSE 2 (Introduction to Next Generation Firewall) self-paced courses, which replaced the old NSE 1-3 and FCF credentials in Fortinet's July 2026 program restructure. They cover the threat landscape, core security concepts, cloud basics, and firewall fundamentals.",
+    "url": "https://www.fortinet.com/nse-training",
+    "isFree": true,
+    "platform": "Fortinet Training Institute",
+    "estimatedHours": 12,
+    "enrollmentUrl": "https://training.fortinet.com/",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-007",
+    "name": "Microsoft SC-900 Learning Path",
+    "organization": "Microsoft",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "cloud-security",
+      "iam",
+      "grc"
+    ],
+    "description": "A free learning path covering Microsoft security, compliance, and identity fundamentals. Topics include zero trust, identity concepts, Azure AD, Microsoft security solutions, and compliance management capabilities.",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+    "isFree": true,
+    "platform": "Microsoft Learn",
+    "estimatedHours": 6,
+    "enrollmentUrl": "https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-008",
+    "name": "Qualys Vulnerability Management",
+    "organization": "Qualys",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "network-security",
+      "soc",
+      "blue-teaming"
+    ],
+    "description": "A free training course on vulnerability management fundamentals using the Qualys platform. Covers scanning, asset discovery, vulnerability assessment, and remediation prioritization.",
+    "url": "https://www.qualys.com/training/",
+    "isFree": true,
+    "platform": "Qualys",
+    "estimatedHours": 4,
+    "enrollmentUrl": "https://www.qualys.com/training/",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-free-009",
+    "name": "Splunk Free eLearning (formerly Splunk Fundamentals 1)",
+    "organization": "Splunk",
+    "costUSD": 0,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "description": "Splunk retired Fundamentals 1 and replaced it with free self-paced courses such as Intro to Splunk and Using Fields. They cover searching, fields, reports, dashboards, and basic SPL, and are essential for SOC analysts who use Splunk.",
+    "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+    "isFree": true,
+    "platform": "Splunk",
+    "estimatedHours": 12,
+    "enrollmentUrl": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-017",
+    "name": "OSED (Offensive Security Exploit Developer)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "penetration-testing",
+      "reverse-engineering",
+      "red-teaming"
+    ],
+    "description": "Advanced Windows exploit development certification. 48-hour exam requires writing custom exploits bypassing modern protections like DEP and ASLR.",
+    "url": "https://www.offsec.com/courses/exp-301/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-018",
+    "name": "OSEP (Offensive Security Experienced Penetration Tester)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "penetration-testing",
+      "red-teaming",
+      "network-security"
+    ],
+    "description": "Advanced penetration testing certification focused on evasion techniques, custom payloads, and attacking hardened enterprise environments.",
+    "url": "https://www.offsec.com/courses/pen-300/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-019",
+    "name": "BSCP (Burp Suite Certified Practitioner)",
+    "organization": "PortSwigger",
+    "costUSD": 99,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "application-security",
+      "penetration-testing"
+    ],
+    "description": "Practical web security certification from the makers of Burp Suite: a proctored, timed exam with two applications to exploit in stages using Burp. You need a Burp Suite Professional licence (or trial) to sit it, plus the exam fee of about $99.",
+    "url": "https://portswigger.net/web-security/certification",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-020",
+    "name": "eCDFP (Certified Digital Forensics Professional)",
+    "organization": "INE Security",
+    "costUSD": 450,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "digital-forensics",
+      "incident-response"
+    ],
+    "description": "Practical digital forensics certification requiring analysis of disk images, memory dumps, and network captures to solve a forensic case.",
+    "url": "https://ine.com/security/certifications/ecdfp-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-021",
+    "name": "eCTHP (Certified Threat Hunting Professional)",
+    "organization": "INE Security",
+    "costUSD": 450,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "threat-intelligence",
+      "soc",
+      "blue-teaming"
+    ],
+    "description": "Hands-on threat hunting certification focused on proactive detection using SIEM, endpoint telemetry, and threat intelligence.",
+    "url": "https://ine.com/security/certifications/ecthp-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-022",
+    "name": "CRTP (Certified Red Team Professional)",
+    "organization": "Altered Security",
+    "costUSD": 249,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "description": "Active Directory focused red team certification. 24-hour hands-on exam requires compromising a multi-domain enterprise AD environment.",
+    "url": "https://www.alteredsecurity.com/adlab",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-023",
+    "name": "CRTE (Certified Red Team Expert)",
+    "organization": "Altered Security",
+    "costUSD": 299,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "description": "Advanced AD exploitation certification covering cross-forest attacks, delegation abuse, ADCS attacks, and trust exploitation in complex environments.",
+    "url": "https://www.alteredsecurity.com/redteamlab",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-024",
+    "name": "CPTS (Certified Penetration Testing Specialist)",
+    "organization": "Hack The Box",
+    "costUSD": 210,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "web-application-security"
+    ],
+    "description": "Hands-on penetration testing certification from HTB Academy: a 10-day exam requiring full compromise of a realistic network (including Active Directory) and a commercial-grade report. You must first complete the 28-module Penetration Tester job-role path, which needs Academy access (the Silver Annual plan includes a voucher).",
+    "url": "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-025",
+    "name": "CDSA (Certified Defensive Security Analyst)",
+    "organization": "Hack The Box",
+    "costUSD": 210,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "description": "Defensive security certification from HackTheBox. Exam involves investigating real security incidents using SIEM, log analysis, and forensic techniques.",
+    "url": "https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-026",
+    "name": "HTB CWES (Certified Web Exploitation Specialist, formerly CBBH)",
+    "organization": "Hack The Box",
+    "costUSD": 210,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "description": "HTB's web exploitation certification, which replaced the Certified Bug Bounty Hunter (CBBH). The hands-on, multi-day exam requires finding and chaining web vulnerabilities across several applications and writing a professional report.",
+    "url": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-027",
+    "name": "PJPT (Practical Junior Penetration Tester)",
+    "organization": "TCM Security",
+    "costUSD": 249,
+    "examFormat": "hands-on",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "penetration-testing",
+      "network-security"
+    ],
+    "description": "Entry-level hands-on penetration testing certification. Exam simulates a real engagement with network compromise and report writing.",
+    "url": "https://certifications.tcm-sec.com/pjpt/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-028",
+    "name": "PWPP (Practical Web Pentest Professional)",
+    "organization": "TCM Security",
+    "costUSD": 499,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing",
+      "application-security"
+    ],
+    "description": "TCM Security's practical web and API penetration testing certification (formerly PWPT). The hands-on exam tests real web exploitation and requires a professional report; 12 months of the Practical Web Hacking and API Hacking courses are included in the $499 price.",
+    "url": "https://certifications.tcm-sec.com/pwpp/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-029",
+    "name": "eMAPT (Mobile Application Penetration Tester)",
+    "organization": "INE Security",
+    "costUSD": 450,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "mobile-security",
+      "application-security"
+    ],
+    "description": "INE's mobile application penetration testing certification, relaunched in July 2025 with a new exam. Candidates identify and exploit vulnerabilities in real Android and iOS applications, covering static and dynamic analysis.",
+    "url": "https://ine.com/security/certifications/emapt-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-030",
+    "name": "CARTE (Certified Azure Red Team Expert)",
+    "organization": "Altered Security",
+    "costUSD": 499,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "red-teaming",
+      "iam"
+    ],
+    "description": "Certified Az Red Team Expert from Altered Security, the advanced follow-on to CARTP. It covers cross-tenant Entra ID and Azure attack chains, abuse of identities and managed resources, and hybrid-identity exploitation, with a hands-on exam.",
+    "url": "https://www.alteredsecurity.com/carte",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-031",
+    "name": "CompTIA SecAI+",
+    "organization": "CompTIA",
+    "costUSD": 298,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "application-security",
+      "grc"
+    ],
+    "description": "CompTIA's vendor-neutral AI security certification (exam CY0-001, launched February 2026), covering securing AI systems, AI-specific attacks, AI governance, and using AI for security operations. It is a 60-minute exam of up to 60 multiple-choice and performance-based questions, aimed at people with 3-4 years of IT and 2+ years of security experience.",
+    "url": "https://www.comptia.org/en-us/certifications/secai/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-032",
+    "name": "AAISM (Advanced in AI Security Management)",
+    "organization": "ISACA",
+    "costUSD": 599,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "grc"
+    ],
+    "description": "ISACA's AI security management credential, launched in 2025, covering AI governance, AI risk management, and AI technologies and controls. Candidates must already hold CISM or CISSP; the exam is $599 for non-members ($459 for members).",
+    "url": "https://www.isaca.org/credentialing/aaism",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-033",
+    "name": "AIGP (Artificial Intelligence Governance Professional)",
+    "organization": "IAPP",
+    "costUSD": 799,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "grc"
+    ],
+    "description": "IAPP's AI governance certification covering responsible AI principles, AI law and regulation (including the EU AI Act), and governing AI development and deployment across the lifecycle. The first exam attempt is $799 for non-members ($649 for members).",
+    "url": "https://iapp.org/certify/aigp",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-034",
+    "name": "GAIPS (GIAC AI Platform Security)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "application-security",
+      "cloud-security"
+    ],
+    "description": "GIAC certification for securing generative AI applications, RAG pipelines, agents, and LLM platforms, aligned with SANS SEC545 (GenAI and LLM Application Security). Generally available since July 2026; the attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/ai-security-platform-security-gaips",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-035",
+    "name": "GOAA (GIAC Offensive AI Analyst)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "red-teaming",
+      "penetration-testing"
+    ],
+    "description": "GIAC certification covering practical offensive AI: using AI tools in attacks and attacking AI-enabled systems, aligned with SANS SEC535 (Offensive AI - Attack Tools and Techniques). The attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/offensive-ai-analyst-goaa",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-036",
+    "name": "GASAE (GIAC AI Security Automation Engineer)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "ai-security",
+      "purple-teaming",
+      "devsecops"
+    ],
+    "description": "GIAC certification for building AI-driven security automation across offensive, defensive, and cloud workflows, aligned with SANS SEC598. The exam is hands-on (3 hours, 70% to pass) and costs $999 per attempt without SANS training.",
+    "url": "https://www.giac.org/certifications/ai-security-automation-engineer-gasae",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-037",
+    "name": "CAISP (Certified AI Security Professional)",
+    "organization": "Practical DevSecOps",
+    "costUSD": 1099,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "ai-security",
+      "application-security",
+      "devsecops"
+    ],
+    "description": "A hands-on AI security course and certification covering LLM attacks such as prompt injection and data poisoning, model supply-chain risks, and defenses mapped to OWASP LLM Top 10 and MITRE ATLAS. The $1,099 list price includes the course, 60 days of browser-based labs, and one practical exam attempt.",
+    "url": "https://www.practical-devsecops.com/certified-ai-security-professional/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-038",
+    "name": "TAISE (Trusted AI Safety Expert)",
+    "organization": "Cloud Security Alliance",
+    "costUSD": 795,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "ai-security",
+      "grc",
+      "cloud-security"
+    ],
+    "description": "CSA's AI safety and security certificate spanning 10 modules on AI governance, risk, and securing AI in the cloud, with a 60-question online exam (80% to pass). The $795 price includes training and two exam attempts.",
+    "url": "https://cloudsecurityalliance.org/education/taise",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-039",
+    "name": "ISC2 CC (Certified in Cybersecurity)",
+    "organization": "ISC2",
+    "costUSD": 199,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "grc",
+      "network-security",
+      "soc",
+      "incident-response"
+    ],
+    "description": "ISC2's entry-level certification covering security principles, business continuity and incident response, access control, network security, and security operations. The free 'One Million CC' exam program closed to new participants on May 20, 2026, so the exam now costs $199 (plus a $50 annual maintenance fee).",
+    "url": "https://www.isc2.org/certifications/cc",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-040",
+    "name": "CompTIA Security+",
+    "organization": "CompTIA",
+    "costUSD": 439,
+    "examFormat": "mixed",
+    "difficultyLevel": "entry",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "network-security",
+      "soc",
+      "grc",
+      "iam",
+      "incident-response"
+    ],
+    "description": "The most widely required entry-level security certification, covering threats and vulnerabilities, security architecture, operations, and program management; V8 (SY0-801) is now the recommended version, while SY0-701 remains until June 2027. It uses multiple-choice and performance-based questions.",
+    "url": "https://www.comptia.org/en-us/certifications/security/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-041",
+    "name": "CompTIA Network+",
+    "organization": "CompTIA",
+    "costUSD": 399,
+    "examFormat": "mixed",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "network-security"
+    ],
+    "description": "CompTIA's vendor-neutral networking certification (exam N10-009) covering network concepts, implementation, operations, security, and troubleshooting. It is a common foundation before Security+ for people moving into network or SOC roles.",
+    "url": "https://www.comptia.org/en-us/certifications/network/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-042",
+    "name": "CISSP (Certified Information Systems Security Professional)",
+    "organization": "ISC2",
+    "costUSD": 749,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "grc",
+      "iam",
+      "network-security",
+      "cryptography"
+    ],
+    "description": "ISC2's flagship senior certification across eight domains, from security and risk management to software development security. It needs five years of paid experience in two or more domains; without that you become an Associate of ISC2.",
+    "url": "https://www.isc2.org/certifications/cissp",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-043",
+    "name": "CCSP (Certified Cloud Security Professional)",
+    "organization": "ISC2",
+    "costUSD": 599,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "cloud-security",
+      "grc",
+      "iam"
+    ],
+    "description": "ISC2's advanced cloud security certification covering cloud architecture, data security, platform and application security, operations, and legal and compliance. It requires five years of IT experience, including three in security and one in cloud security.",
+    "url": "https://www.isc2.org/certifications/ccsp",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-044",
+    "name": "CGRC (Certified in Governance, Risk and Compliance)",
+    "organization": "ISC2",
+    "costUSD": 599,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "grc"
+    ],
+    "description": "ISC2's GRC certification (formerly CAP) covering risk management frameworks such as the NIST RMF, security and privacy controls, authorization, and continuous monitoring. It requires two years of experience in the CGRC domains.",
+    "url": "https://www.isc2.org/certifications/cgrc",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-045",
+    "name": "CISM (Certified Information Security Manager)",
+    "organization": "ISACA",
+    "costUSD": 760,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "grc",
+      "incident-response"
+    ],
+    "description": "ISACA's management-focused certification covering information security governance, risk management, security program development, and incident management. The exam is $760 for non-members ($575 for members), and certification requires five years of experience.",
+    "url": "https://www.isaca.org/credentialing/cism",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-046",
+    "name": "CISA (Certified Information Systems Auditor)",
+    "organization": "ISACA",
+    "costUSD": 760,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "grc"
+    ],
+    "description": "ISACA's IT audit certification covering the audit process, IT governance, systems acquisition and implementation, operations and resilience, and protection of information assets. The exam is $760 for non-members ($575 for members).",
+    "url": "https://www.isaca.org/credentialing/cisa",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-047",
+    "name": "CRISC (Certified in Risk and Information Systems Control)",
+    "organization": "ISACA",
+    "costUSD": 760,
+    "examFormat": "theory-based",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "grc"
+    ],
+    "description": "ISACA's IT risk certification covering governance, risk identification and assessment, risk response and reporting, and information technology and security controls. The exam is $760 for non-members ($575 for members).",
+    "url": "https://www.isaca.org/credentialing/crisc",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-048",
+    "name": "CCSK v5 (Certificate of Cloud Security Knowledge)",
+    "organization": "Cloud Security Alliance",
+    "costUSD": 445,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "grc"
+    ],
+    "description": "CSA's vendor-neutral cloud security certificate based on the Security Guidance v5, covering cloud governance, IAM, workload and data security, and incident response. A $445 exam token includes two online, open-book attempts.",
+    "url": "https://cloudsecurityalliance.org/education/ccsk",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-049",
+    "name": "CKS (Certified Kubernetes Security Specialist)",
+    "organization": "Linux Foundation / CNCF",
+    "costUSD": 445,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "devsecops"
+    ],
+    "description": "A 2-hour, performance-based exam on securing Kubernetes clusters, the supply chain, and container runtime, including network policies, RBAC, admission control, and runtime threat detection. You must pass the CKA first; the $445 fee includes a free retake and two exam simulator sessions.",
+    "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-050",
+    "name": "Google Professional Cloud Security Engineer",
+    "organization": "Google Cloud",
+    "costUSD": 200,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "iam",
+      "network-security"
+    ],
+    "description": "Google Cloud's security certification covering access configuration, network security, data protection, security operations, and compliance on Google Cloud. It is a 2-hour exam of 50-60 multiple-choice and multiple-select questions, valid for two years.",
+    "url": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-051",
+    "name": "Microsoft SC-500 (Cloud and AI Security Engineer Associate)",
+    "organization": "Microsoft",
+    "costUSD": 165,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "ai-security",
+      "iam",
+      "network-security"
+    ],
+    "description": "SC-500 replaced AZ-500 (retired August 31, 2026) and covers securing identity, networking, compute, storage, and AI workloads across Azure, hybrid, and multicloud environments with Defender for Cloud and Sentinel. Free Microsoft Learn prep is available; the exam is $165 in the US.",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-052",
+    "name": "Microsoft SC-200 (Security Operations Analyst Associate)",
+    "organization": "Microsoft",
+    "costUSD": 165,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "threat-intelligence",
+      "incident-response"
+    ],
+    "description": "Microsoft's SOC analyst certification covering detection, investigation, and response with Microsoft Sentinel, Defender XDR, and Defender for Cloud, including KQL threat hunting. Free Microsoft Learn prep is available; the exam is $165 in the US.",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-053",
+    "name": "Microsoft SC-300 (Identity and Access Administrator Associate)",
+    "organization": "Microsoft",
+    "costUSD": 165,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "iam",
+      "cloud-security"
+    ],
+    "description": "Microsoft's identity certification covering Microsoft Entra ID user and tenant management, authentication and Conditional Access, workload identities, and identity governance. Free Microsoft Learn prep is available; the exam is $165 in the US.",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-054",
+    "name": "Microsoft SC-401 (Information Security Administrator Associate)",
+    "organization": "Microsoft",
+    "costUSD": 165,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "grc",
+      "cloud-security"
+    ],
+    "description": "SC-401 replaced SC-400 and covers data security with Microsoft Purview: information protection, data loss prevention, insider risk, and securing data used by AI such as Copilot. Free Microsoft Learn prep is available; the exam is $165 in the US.",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-055",
+    "name": "CCNA Cybersecurity (formerly Cisco CyberOps Associate)",
+    "organization": "Cisco",
+    "costUSD": 300,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "soc",
+      "network-security",
+      "incident-response"
+    ],
+    "description": "Cisco renamed CyberOps Associate to CCNA Cybersecurity. The 120-minute exam 200-201 (v1.2) covers security monitoring, host- and network-based analysis, and incident handling. The matching NetAcad CyberOps Associate course is free; the exam costs $300.",
+    "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/associate/index.html",
+    "enrollmentUrl": "https://www.netacad.com/courses/cyberops-associate",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-056",
+    "name": "Splunk Certified Cybersecurity Defense Analyst",
+    "organization": "Splunk",
+    "costUSD": 130,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "threat-intelligence"
+    ],
+    "description": "Splunk's SOC analyst certification covering security operations, threat and attack frameworks, threat hunting, and detection with Splunk Enterprise Security. It is a 75-minute, 66-question exam at Pearson VUE costing $130 per attempt.",
+    "url": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-057",
+    "name": "TryHackMe SAL1 (Security Analyst Level 1)",
+    "organization": "TryHackMe",
+    "costUSD": 349,
+    "examFormat": "hands-on",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "description": "TryHackMe's entry-level SOC certification combining multiple-choice foundations with a practical exam in the SOC Simulator, where you triage and investigate alerts within 24 hours. It costs from $349, with 25% off for premium subscribers.",
+    "url": "https://tryhackme.com/certification/security-analyst-level-1",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-058",
+    "name": "CCDL1 (Certified CyberDefender Level 1)",
+    "organization": "CyberDefenders",
+    "costUSD": 349,
+    "examFormat": "hands-on",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response",
+      "digital-forensics"
+    ],
+    "description": "CyberDefenders' entry-level SOC analyst certification with a hands-on exam covering phishing analysis, network and endpoint security, SIEM and log analysis, digital forensics, cloud threat detection, and incident handling. It costs $349 exam-only or $499 with the course, and each includes one free retake.",
+    "url": "https://cyberdefenders.org/certifications/certified-cyberdefender-level1/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-059",
+    "name": "BTL2 (Blue Team Level 2)",
+    "organization": "Centri (formerly Security Blue Team)",
+    "costUSD": 2680,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "blue-teaming",
+      "threat-intelligence",
+      "malware-analysis",
+      "incident-response"
+    ],
+    "description": "Centri's advanced blue team certification covering malware analysis, threat hunting, advanced SIEM, and vulnerability management, with a multi-day practical exam. Training plus exam costs £1,999 GBP (approx. US$2,680, converted from GBP; frequent large discounts).",
+    "url": "https://www.centri.org/certifications/blue-team-level-2",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-060",
+    "name": "OSDA (OffSec Defense Analyst)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "soc",
+      "blue-teaming",
+      "incident-response"
+    ],
+    "description": "OffSec's SOC certification from SOC-200: a 24-hour proctored exam where you detect, investigate, and document a 10-phase attack using a SIEM with endpoint telemetry. The price is the $1,749 Course + Cert Bundle (90 days, 1 attempt), and the cert does not expire.",
+    "url": "https://www.offsec.com/courses/soc-200/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-061",
+    "name": "GCIA (GIAC Certified Intrusion Analyst)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "network-security",
+      "soc",
+      "blue-teaming"
+    ],
+    "description": "GIAC's network intrusion detection certification covering TCP/IP and protocol analysis, packet analysis, IDS/NSM tooling, and traffic forensics, aligned with SANS SEC503. The attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-062",
+    "name": "GCTI (GIAC Cyber Threat Intelligence)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "threat-intelligence"
+    ],
+    "description": "GIAC's threat intelligence certification covering intelligence requirements, collection, campaign and intrusion analysis, attribution, and producing strategic and tactical CTI. Aligned with SANS FOR578; the attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/cyber-threat-intelligence-gcti",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-063",
+    "name": "eJPT (Junior Penetration Tester)",
+    "organization": "INE Security",
+    "costUSD": 249,
+    "examFormat": "hands-on",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "web-application-security"
+    ],
+    "description": "One of the most common entry-level practical pentest certifications, with a hands-on, auto-graded exam covering assessment methodology, host and network auditing, host and network penetration testing, and basic web app testing. The free Penetration Testing Student learning path on INE prepares you for it.",
+    "url": "https://ine.com/security/certifications/ejpt-certification/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-064",
+    "name": "OSWA (OffSec Web Assessor)",
+    "organization": "OffSec",
+    "costUSD": 1749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "penetration-testing"
+    ],
+    "description": "OffSec's black-box web application assessment certification from WEB-200: a 24-hour proctored exam against five independent web targets covering XSS, SQLi, SSTI, SSRF, and more. The price is the $1,749 Course + Cert Bundle; the cert does not expire.",
+    "url": "https://www.offsec.com/courses/web-200/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-065",
+    "name": "OSWP (OffSec Wireless Professional)",
+    "organization": "OffSec",
+    "costUSD": 2749,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "network-security",
+      "penetration-testing"
+    ],
+    "description": "OffSec's wireless attack certification from PEN-210: a 4-hour proctored exam cracking three Wi-Fi network scenarios (WPA/WPA2 PSK, enterprise, and others). It has no standalone price; an OSWP attempt is included with the $2,749/yr Learn One subscription, which also includes a 200/300-level course.",
+    "url": "https://www.offsec.com/courses/pen-210/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-066",
+    "name": "HTB CAPE (Certified Active Directory Pentesting Expert)",
+    "organization": "Hack The Box",
+    "costUSD": 350,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing",
+      "iam"
+    ],
+    "description": "HTB's expert-level Active Directory certification (launched Dec 2024): a 10-day exam against hardened multi-domain AD environments requiring advanced attacks such as ADCS, trust, and delegation abuse, plus a professional report. Requires completing the Active Directory Penetration Tester path.",
+    "url": "https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-067",
+    "name": "HTB CWEE (Certified Web Exploitation Expert)",
+    "organization": "Hack The Box",
+    "costUSD": 350,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "web-application-security",
+      "application-security",
+      "penetration-testing"
+    ],
+    "description": "HTB's expert web certification focused on advanced and white-box web exploitation, including code review and chaining complex vulnerabilities, with a 10-day exam and report. Requires completing the Senior Web Penetration Tester path.",
+    "url": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-068",
+    "name": "PMPA (Practical Mobile Pentest Associate)",
+    "organization": "TCM Security",
+    "costUSD": 249,
+    "examFormat": "hands-on",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "mobile-security",
+      "application-security"
+    ],
+    "description": "TCM Security's practical mobile application pentesting certification (formerly PJMT), covering Android and iOS static and dynamic analysis with a report-based exam. The $249 price includes 12 months of the related training.",
+    "url": "https://certifications.tcm-sec.com/pmpa/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-069",
+    "name": "PMRP (Practical Malware Research Professional)",
+    "organization": "TCM Security",
+    "costUSD": 499,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering"
+    ],
+    "description": "TCM Security's practical malware analysis certification (formerly PJMR): analyze real malware samples with static and dynamic techniques and deliver a professional report. The $499 price includes 12 months of the related training.",
+    "url": "https://certifications.tcm-sec.com/pmrp/",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-070",
+    "name": "CRTL (Red Team Lead)",
+    "organization": "Zero-Point Security",
+    "costUSD": 600,
+    "examFormat": "hands-on",
+    "difficultyLevel": "expert",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "red-teaming",
+      "penetration-testing"
+    ],
+    "description": "The follow-on to CRTO (Red Team Ops II), focused on operating against modern defenses: OPSEC, EDR and AV evasion, and advanced Cobalt Strike tradecraft. The course includes lifetime lab access and unlimited free exam attempts.",
+    "url": "https://www.zeropointsecurity.co.uk/course/red-team-ops-ii",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-071",
+    "name": "CARTP (Certified Az Red Team Professional)",
+    "organization": "Altered Security",
+    "costUSD": 449,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "cloud-security",
+      "red-teaming",
+      "iam"
+    ],
+    "description": "Altered Security's entry Azure/Entra ID red team certification covering enumeration, initial access, privilege escalation, and lateral movement in Azure, with a 24-hour hands-on exam. $449 includes 30 days of lab access plus the exam.",
+    "url": "https://www.alteredsecurity.com/cartp",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-072",
+    "name": "GREM (GIAC Reverse Engineering Malware)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "expert",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "malware-analysis",
+      "reverse-engineering",
+      "incident-response"
+    ],
+    "description": "The reference malware analysis certification, covering behavioral and code analysis of Windows malware, debugging, unpacking, and handling obfuscation, aligned with SANS FOR610. The attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/reverse-engineering-malware-grem",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-073",
+    "name": "GMOB (GIAC Mobile Device Security Analyst)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "mixed",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "intermediate",
+    "subDomains": [
+      "mobile-security",
+      "application-security"
+    ],
+    "description": "GIAC's mobile security certification covering Android and iOS architecture, mobile app analysis and pentesting, device management, and mobile malware. Aligned with SANS SEC575; the attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/mobile-device-security-analyst-gmob",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-074",
+    "name": "GICSP (Global Industrial Cyber Security Professional)",
+    "organization": "SANS/GIAC",
+    "costUSD": 999,
+    "examFormat": "theory-based",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "expert",
+    "subDomains": [
+      "iot-security",
+      "network-security",
+      "grc"
+    ],
+    "description": "A vendor-neutral OT/ICS security certification bridging IT, engineering, and security, covering ICS architecture, protocols, and secure operations of industrial control systems. Aligned with SANS ICS410; the attempt costs $999 without SANS training.",
+    "url": "https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp",
+    "isFree": false,
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "id": "cert-075",
+    "name": "CDP (Certified DevSecOps Professional)",
+    "organization": "Practical DevSecOps",
+    "costUSD": 899,
+    "examFormat": "hands-on",
+    "difficultyLevel": "intermediate",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "devsecops",
+      "application-security"
+    ],
+    "description": "A hands-on DevSecOps certification covering security in CI/CD pipelines: SCA, SAST, DAST, infrastructure as code, and compliance as code, using browser-based labs. The $899 list price includes the course, labs, and a practical exam attempt.",
+    "url": "https://www.practical-devsecops.com/certified-devsecops-professional/",
+    "isFree": false,
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  },
+  {
+    "id": "cert-076",
+    "name": "Cisco Ethical Hacker",
+    "organization": "Cisco",
+    "costUSD": 0,
+    "isFree": true,
+    "examFormat": "theory-based",
+    "difficultyLevel": "entry",
+    "industryRecognition": "entry",
+    "subDomains": [
+      "penetration-testing",
+      "network-security",
+      "web-application-security"
+    ],
+    "description": "A free Cisco Networking Academy course covering penetration testing methodology, reconnaissance, exploiting network, web, wireless, cloud, and IoT targets, and reporting, with hands-on labs. Completing it earns a Cisco digital badge.",
+    "url": "https://www.netacad.com/courses/ethical-hacker",
+    "platform": "Cisco Networking Academy",
+    "estimatedHours": 70,
+    "enrollmentUrl": "https://www.netacad.com/courses/ethical-hacker",
+    "lastVerified": "2026-12-05",
+    "priceApproximate": true
+  }
+]

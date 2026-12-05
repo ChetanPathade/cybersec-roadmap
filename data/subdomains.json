@@ -1,0 +1,409 @@
+[
+  {
+    "id": "sd-001",
+    "slug": "network-security",
+    "name": "Network Security",
+    "description": "Protect and defend computer networks from unauthorized access, misuse, and attacks. Covers firewalls, IDS/IPS, VPNs, network monitoring, and protocol analysis.",
+    "icon": "Network",
+    "relatedDomains": [
+      "cloud-security",
+      "soc",
+      "penetration-testing"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-netsec-beginner",
+      "lp-netsec-intermediate",
+      "lp-netsec-advanced"
+    ]
+  },
+  {
+    "id": "sd-002",
+    "slug": "penetration-testing",
+    "name": "Penetration Testing",
+    "description": "Simulate real-world attacks to identify vulnerabilities in systems, networks, and applications before malicious actors can exploit them.",
+    "icon": "Target",
+    "relatedDomains": [
+      "web-application-security",
+      "network-security",
+      "red-teaming"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-pentest-beginner",
+      "lp-pentest-intermediate",
+      "lp-pentest-advanced"
+    ]
+  },
+  {
+    "id": "sd-003",
+    "slug": "web-application-security",
+    "name": "Web Application Security",
+    "description": "Secure web applications against common vulnerabilities like XSS, SQL injection, CSRF, and authentication flaws. Covers OWASP Top 10 and secure coding practices.",
+    "icon": "Globe",
+    "relatedDomains": [
+      "application-security",
+      "penetration-testing",
+      "devsecops"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-webapp-beginner",
+      "lp-webapp-intermediate",
+      "lp-webapp-advanced"
+    ]
+  },
+  {
+    "id": "sd-004",
+    "slug": "cloud-security",
+    "name": "Cloud Security",
+    "description": "Secure cloud infrastructure and services across AWS, Azure, and GCP. Covers IAM, encryption, compliance, container security, and cloud-native threats.",
+    "icon": "Cloud",
+    "relatedDomains": [
+      "network-security",
+      "iam",
+      "devsecops"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-cloud-beginner",
+      "lp-cloud-intermediate",
+      "lp-cloud-advanced"
+    ]
+  },
+  {
+    "id": "sd-005",
+    "slug": "soc",
+    "name": "Security Operations (SOC)",
+    "description": "Monitor, detect, analyze, and respond to cybersecurity incidents in real-time. Covers SIEM tools, log analysis, alert triage, and incident handling.",
+    "icon": "Monitor",
+    "relatedDomains": [
+      "incident-response",
+      "threat-intelligence",
+      "blue-teaming"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-soc-beginner",
+      "lp-soc-intermediate",
+      "lp-soc-advanced"
+    ]
+  },
+  {
+    "id": "sd-006",
+    "slug": "application-security",
+    "name": "Application Security",
+    "description": "Build security into the software development lifecycle. Covers secure coding, code review, SAST/DAST, threat modeling, and security architecture.",
+    "icon": "Shield",
+    "relatedDomains": [
+      "web-application-security",
+      "devsecops",
+      "cloud-security"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-appsec-beginner",
+      "lp-appsec-intermediate",
+      "lp-appsec-advanced"
+    ]
+  },
+  {
+    "id": "sd-007",
+    "slug": "digital-forensics",
+    "name": "Digital Forensics",
+    "description": "Collect, preserve, and analyze digital evidence from computers, networks, and mobile devices for legal proceedings and incident investigation.",
+    "icon": "Search",
+    "relatedDomains": [
+      "incident-response",
+      "malware-analysis",
+      "soc"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-forensics-beginner",
+      "lp-forensics-intermediate",
+      "lp-forensics-advanced"
+    ]
+  },
+  {
+    "id": "sd-008",
+    "slug": "incident-response",
+    "name": "Incident Response",
+    "description": "Prepare for, detect, contain, and recover from cybersecurity incidents. Covers IR planning, playbooks, containment strategies, and post-incident analysis.",
+    "icon": "AlertTriangle",
+    "relatedDomains": [
+      "soc",
+      "digital-forensics",
+      "malware-analysis"
+    ],
+    "prerequisites": [
+      "soc"
+    ],
+    "learningPaths": [
+      "lp-ir-beginner",
+      "lp-ir-intermediate",
+      "lp-ir-advanced"
+    ]
+  },
+  {
+    "id": "sd-009",
+    "slug": "malware-analysis",
+    "name": "Malware Analysis",
+    "description": "Analyze malicious software to understand its behavior, capabilities, and indicators of compromise. Covers static analysis, dynamic analysis, and reverse engineering.",
+    "icon": "Bug",
+    "relatedDomains": [
+      "reverse-engineering",
+      "digital-forensics",
+      "threat-intelligence"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-malware-beginner",
+      "lp-malware-intermediate",
+      "lp-malware-advanced"
+    ]
+  },
+  {
+    "id": "sd-010",
+    "slug": "cryptography",
+    "name": "Cryptography",
+    "description": "Understand and implement encryption, hashing, digital signatures, and key management to protect data confidentiality and integrity.",
+    "icon": "Lock",
+    "relatedDomains": [
+      "application-security",
+      "network-security",
+      "cloud-security"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-crypto-beginner",
+      "lp-crypto-intermediate",
+      "lp-crypto-advanced"
+    ]
+  },
+  {
+    "id": "sd-011",
+    "slug": "grc",
+    "name": "Governance, Risk & Compliance",
+    "description": "Manage cybersecurity risk through policies, frameworks, and regulatory compliance. Covers NIST, ISO 27001, SOC 2, GDPR, and risk assessment methodologies.",
+    "icon": "FileCheck",
+    "relatedDomains": [
+      "iam",
+      "cloud-security"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-grc-beginner",
+      "lp-grc-intermediate",
+      "lp-grc-advanced"
+    ]
+  },
+  {
+    "id": "sd-012",
+    "slug": "iam",
+    "name": "Identity & Access Management",
+    "description": "Control who can access what in an organization. Covers authentication, authorization, SSO, MFA, privileged access management, and zero trust architecture.",
+    "icon": "Users",
+    "relatedDomains": [
+      "cloud-security",
+      "grc",
+      "application-security"
+    ],
+    "prerequisites": [],
+    "learningPaths": [
+      "lp-iam-beginner",
+      "lp-iam-intermediate",
+      "lp-iam-advanced"
+    ]
+  },
+  {
+    "id": "sd-013",
+    "slug": "threat-intelligence",
+    "name": "Threat Intelligence",
+    "description": "Collect, analyze, and act on information about current and emerging cyber threats. Covers OSINT, threat feeds, MITRE ATT&CK, and intelligence sharing.",
+    "icon": "Eye",
+    "relatedDomains": [
+      "soc",
+      "incident-response",
+      "red-teaming"
+    ],
+    "prerequisites": [
+      "soc"
+    ],
+    "learningPaths": [
+      "lp-ti-beginner",
+      "lp-ti-intermediate",
+      "lp-ti-advanced"
+    ]
+  },
+  {
+    "id": "sd-014",
+    "slug": "reverse-engineering",
+    "name": "Reverse Engineering",
+    "description": "Disassemble and analyze software binaries to understand functionality, find vulnerabilities, or analyze malware without access to source code.",
+    "icon": "Cpu",
+    "relatedDomains": [
+      "malware-analysis",
+      "penetration-testing"
+    ],
+    "prerequisites": [
+      "malware-analysis"
+    ],
+    "learningPaths": [
+      "lp-re-beginner",
+      "lp-re-intermediate",
+      "lp-re-advanced"
+    ]
+  },
+  {
+    "id": "sd-015",
+    "slug": "red-teaming",
+    "name": "Red Teaming",
+    "description": "Conduct full-scope adversary simulations to test an organization's detection, response, and resilience capabilities against real-world attack scenarios.",
+    "icon": "Swords",
+    "relatedDomains": [
+      "penetration-testing",
+      "blue-teaming",
+      "purple-teaming"
+    ],
+    "prerequisites": [
+      "penetration-testing"
+    ],
+    "learningPaths": [
+      "lp-redteam-beginner",
+      "lp-redteam-intermediate",
+      "lp-redteam-advanced"
+    ]
+  },
+  {
+    "id": "sd-016",
+    "slug": "blue-teaming",
+    "name": "Blue Teaming",
+    "description": "Defend organizations by detecting, preventing, and responding to cyber attacks. Covers defensive strategies, hardening, monitoring, and security architecture.",
+    "icon": "ShieldCheck",
+    "relatedDomains": [
+      "soc",
+      "red-teaming",
+      "purple-teaming"
+    ],
+    "prerequisites": [
+      "soc"
+    ],
+    "learningPaths": [
+      "lp-blueteam-beginner",
+      "lp-blueteam-intermediate",
+      "lp-blueteam-advanced"
+    ]
+  },
+  {
+    "id": "sd-017",
+    "slug": "purple-teaming",
+    "name": "Purple Teaming",
+    "description": "Bridge the gap between offensive and defensive security through collaborative exercises that improve both attack detection and defensive capabilities.",
+    "icon": "Blend",
+    "relatedDomains": [
+      "red-teaming",
+      "blue-teaming",
+      "soc"
+    ],
+    "prerequisites": [
+      "red-teaming",
+      "blue-teaming"
+    ],
+    "learningPaths": [
+      "lp-purple-beginner",
+      "lp-purple-intermediate",
+      "lp-purple-advanced"
+    ]
+  },
+  {
+    "id": "sd-018",
+    "slug": "iot-security",
+    "name": "IoT Security",
+    "description": "Secure Internet of Things devices and ecosystems against unique threats. Covers firmware analysis, protocol security, embedded systems, and IoT attack surfaces.",
+    "icon": "Wifi",
+    "relatedDomains": [
+      "network-security",
+      "reverse-engineering",
+      "penetration-testing"
+    ],
+    "prerequisites": [
+      "network-security"
+    ],
+    "learningPaths": [
+      "lp-iot-beginner",
+      "lp-iot-intermediate",
+      "lp-iot-advanced"
+    ]
+  },
+  {
+    "id": "sd-019",
+    "slug": "mobile-security",
+    "name": "Mobile Security",
+    "description": "Secure mobile applications and devices on iOS and Android platforms. Covers app analysis, mobile pentesting, MDM, and mobile malware.",
+    "icon": "Smartphone",
+    "relatedDomains": [
+      "application-security",
+      "penetration-testing",
+      "reverse-engineering"
+    ],
+    "prerequisites": [
+      "application-security"
+    ],
+    "learningPaths": [
+      "lp-mobile-beginner",
+      "lp-mobile-intermediate",
+      "lp-mobile-advanced"
+    ]
+  },
+  {
+    "id": "sd-020",
+    "slug": "devsecops",
+    "name": "DevSecOps",
+    "description": "Integrate security into CI/CD pipelines and DevOps workflows. Covers automated security testing, container security, infrastructure as code, and shift-left practices.",
+    "icon": "GitBranch",
+    "relatedDomains": [
+      "application-security",
+      "cloud-security",
+      "web-application-security"
+    ],
+    "prerequisites": [
+      "application-security"
+    ],
+    "learningPaths": [
+      "lp-devsecops-beginner",
+      "lp-devsecops-intermediate",
+      "lp-devsecops-advanced"
+    ]
+  },
+  {
+    "id": "sd-021",
+    "slug": "ai-security",
+    "name": "AI / GenAI Security",
+    "description": "Secure AI systems and defend against AI-powered threats. Covers prompt injection, model security, LLM vulnerabilities, adversarial ML, AI red teaming, and responsible AI deployment.",
+    "icon": "Brain",
+    "relatedDomains": [
+      "application-security",
+      "red-teaming",
+      "cloud-security"
+    ],
+    "prerequisites": [
+      "application-security"
+    ],
+    "learningPaths": [
+      "lp-aisec-beginner",
+      "lp-aisec-intermediate",
+      "lp-aisec-advanced"
+    ]
+  }
+]

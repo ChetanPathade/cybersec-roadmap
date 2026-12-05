@@ -1,0 +1,21 @@
+{
+  "name": "Your Name",
+  "title": "Security Engineer @ AWS",
+  "bio": "Building free cybersecurity learning resources for the community. AWS Security Engineer by day, educator by passion.",
+  "extendedBio": "I am a Security Engineer at AWS with a passion for making cybersecurity education accessible to everyone. This website is my contribution to the community — a comprehensive, free roadmap that covers every sub-domain of cybersecurity, from complete beginner to advanced professional. I believe that financial barriers should never prevent someone from learning to protect the digital world.",
+  "photoUrl": "/images/author/profile.jpg",
+  "instagramHandle": "_chetanpathade",
+  "instagramUrl": "https://www.instagram.com/_chetanpathade",
+  "linkedinUrl": "https://linkedin.com/in/your-profile",
+  "twitterUrl": "https://twitter.com/your_handle",
+  "githubUrl": "https://github.com/your-username/cybersec-roadmap",
+  "credentials": [
+    "AWS Security Engineer",
+    "AWS Certified Security - Specialty"
+  ],
+  "supportLinks": {
+    "kofi": "https://ko-fi.com/your_handle",
+    "buyMeACoffee": "https://buymeacoffee.com/your_handle",
+    "githubSponsors": "https://github.com/sponsors/your-username"
+  }
+}

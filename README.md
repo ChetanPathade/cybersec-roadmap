@@ -1,6 +1,6 @@
 <div align="center">
 
-# CyberSec Roadmap
+<img src=".github/assets/banner.svg" alt="CyberSec Roadmap: free, structured learning paths across every security domain. 21 domains, 554 free resources, 220 tools, 81 certifications, 0 trackers." width="100%">
 
 **A free, structured path through every cybersecurity domain, from your first Linux command to AI red teaming.**
 

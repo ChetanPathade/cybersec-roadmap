@@ -1,0 +1,1779 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+<title id="t">CyberSec Roadmap</title>
+<desc id="d">Free, structured cybersecurity learning paths across 21 domains: 554 free resources, 220 tools, 81 certifications, zero trackers.</desc>
+<defs>
+  <linearGradient id="title" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#3ee67f"/><stop offset="0.55" stop-color="#2be0a4"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.18" cy="0.0" r="0.75">
+    <stop offset="0" stop-color="#16a34a" stop-opacity="0.28"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.85" cy="0.5" r="0.45">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.10"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fadeL" x1="0" x2="1">
+    <stop offset="0" stop-color="#040907" stop-opacity="0.92"/><stop offset="0.5" stop-color="#040907" stop-opacity="0.55"/><stop offset="0.8" stop-color="#040907" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fadeV" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#040907" stop-opacity="0.6"/><stop offset="0.25" stop-color="#040907" stop-opacity="0"/>
+    <stop offset="0.8" stop-color="#040907" stop-opacity="0"/><stop offset="1" stop-color="#040907" stop-opacity="0.7"/>
+  </linearGradient>
+  <pattern id="crt" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.025"/></pattern>
+  <filter id="beamglow" x="-5%" y="-400%" width="110%" height="900%"><feGaussianBlur stdDeviation="3"/></filter>
+  <clipPath id="frame"><rect width="1280" height="400" rx="16"/></clipPath>
+</defs>
+<style>
+  .col { animation: fall linear infinite; }
+  .beam { animation: sweep 9s linear infinite; }
+  .cursor { animation: blink 1.1s steps(1) infinite; }
+  @keyframes fall { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+  @keyframes sweep { from { transform: translateY(-20px); } to { transform: translateY(420px); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .col, .beam, .cursor { animation: none; } .beam { opacity: 0; } }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+</style>
+<g clip-path="url(#frame)">
+<rect width="1280" height="400" fill="#040907"/>
+<rect width="1280" height="400" fill="url(#glow)"/><rect width="1280" height="400" fill="url(#glow2)"/>
+<g class="col" style="animation-duration:16.7s;animation-delay:-7.7s">
+<text class="mono" x="3" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="3" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="3" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.2">C</text>
+<text class="mono" x="3" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.25">6</text>
+<text class="mono" x="3" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.29">B</text>
+<text class="mono" x="3" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="3" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.37">D</text>
+<text class="mono" x="3" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.42">C</text>
+<text class="mono" x="3" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="3" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.5">B</text>
+<text class="mono" x="3" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.54">C</text>
+<text class="mono" x="3" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.59">C</text>
+<text class="mono" x="3" y="-130" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="3" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="3" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.18">B</text>
+<text class="mono" x="3" y="86" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="3" y="104" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="3" y="122" font-size="14" fill="#22c55e" fill-opacity="0.2">C</text>
+<text class="mono" x="3" y="140" font-size="14" fill="#22c55e" fill-opacity="0.25">6</text>
+<text class="mono" x="3" y="158" font-size="14" fill="#22c55e" fill-opacity="0.29">B</text>
+<text class="mono" x="3" y="176" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="3" y="194" font-size="14" fill="#22c55e" fill-opacity="0.37">D</text>
+<text class="mono" x="3" y="212" font-size="14" fill="#22c55e" fill-opacity="0.42">C</text>
+<text class="mono" x="3" y="230" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="3" y="248" font-size="14" fill="#22c55e" fill-opacity="0.5">B</text>
+<text class="mono" x="3" y="266" font-size="14" fill="#22c55e" fill-opacity="0.54">C</text>
+<text class="mono" x="3" y="284" font-size="14" fill="#22c55e" fill-opacity="0.59">C</text>
+<text class="mono" x="3" y="302" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="3" y="410" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="3" y="428" font-size="14" fill="#22c55e" fill-opacity="0.18">B</text>
+</g>
+<g class="col" style="animation-duration:9.2s;animation-delay:-8.6s">
+<text class="mono" x="21" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.54">6</text>
+<text class="mono" x="21" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.59">2</text>
+<text class="mono" x="21" y="-382" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="21" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="21" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.16">D</text>
+<text class="mono" x="21" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.2">1</text>
+<text class="mono" x="21" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.25">0</text>
+<text class="mono" x="21" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.29">6</text>
+<text class="mono" x="21" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.33">6</text>
+<text class="mono" x="21" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="21" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="21" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="21" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.5">E</text>
+<text class="mono" x="21" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.54">A</text>
+<text class="mono" x="21" y="14" font-size="14" fill="#22c55e" fill-opacity="0.54">6</text>
+<text class="mono" x="21" y="32" font-size="14" fill="#22c55e" fill-opacity="0.59">2</text>
+<text class="mono" x="21" y="50" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="21" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="21" y="266" font-size="14" fill="#22c55e" fill-opacity="0.16">D</text>
+<text class="mono" x="21" y="284" font-size="14" fill="#22c55e" fill-opacity="0.2">1</text>
+<text class="mono" x="21" y="302" font-size="14" fill="#22c55e" fill-opacity="0.25">0</text>
+<text class="mono" x="21" y="320" font-size="14" fill="#22c55e" fill-opacity="0.29">6</text>
+<text class="mono" x="21" y="338" font-size="14" fill="#22c55e" fill-opacity="0.33">6</text>
+<text class="mono" x="21" y="356" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="21" y="374" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="21" y="392" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="21" y="410" font-size="14" fill="#22c55e" fill-opacity="0.5">E</text>
+<text class="mono" x="21" y="428" font-size="14" fill="#22c55e" fill-opacity="0.54">A</text>
+</g>
+<g class="col" style="animation-duration:21.3s;animation-delay:-19.2s">
+<text class="mono" x="39" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="39" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.26">5</text>
+<text class="mono" x="39" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="39" y="-364" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="39" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="39" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.19">0</text>
+<text class="mono" x="39" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.26">F</text>
+<text class="mono" x="39" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.33">B</text>
+<text class="mono" x="39" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.4">8</text>
+<text class="mono" x="39" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="39" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="39" y="-22" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="39" y="14" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="39" y="32" font-size="14" fill="#22c55e" fill-opacity="0.26">5</text>
+<text class="mono" x="39" y="50" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="39" y="68" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="39" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="39" y="302" font-size="14" fill="#22c55e" fill-opacity="0.19">0</text>
+<text class="mono" x="39" y="320" font-size="14" fill="#22c55e" fill-opacity="0.26">F</text>
+<text class="mono" x="39" y="338" font-size="14" fill="#22c55e" fill-opacity="0.33">B</text>
+<text class="mono" x="39" y="356" font-size="14" fill="#22c55e" fill-opacity="0.4">8</text>
+<text class="mono" x="39" y="374" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="39" y="392" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="39" y="410" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+</g>
+<g class="col" style="animation-duration:13.6s;animation-delay:-9.2s">
+<text class="mono" x="57" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="57" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.36">4</text>
+<text class="mono" x="57" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.43">D</text>
+<text class="mono" x="57" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="57" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="57" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="57" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.17">9</text>
+<text class="mono" x="57" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.21">4</text>
+<text class="mono" x="57" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.26">1</text>
+<text class="mono" x="57" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.3">E</text>
+<text class="mono" x="57" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="57" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="57" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.44">2</text>
+<text class="mono" x="57" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.49">6</text>
+<text class="mono" x="57" y="14" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="57" y="32" font-size="14" fill="#22c55e" fill-opacity="0.36">4</text>
+<text class="mono" x="57" y="50" font-size="14" fill="#22c55e" fill-opacity="0.43">D</text>
+<text class="mono" x="57" y="68" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="57" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="57" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="57" y="302" font-size="14" fill="#22c55e" fill-opacity="0.17">9</text>
+<text class="mono" x="57" y="320" font-size="14" fill="#22c55e" fill-opacity="0.21">4</text>
+<text class="mono" x="57" y="338" font-size="14" fill="#22c55e" fill-opacity="0.26">1</text>
+<text class="mono" x="57" y="356" font-size="14" fill="#22c55e" fill-opacity="0.3">E</text>
+<text class="mono" x="57" y="374" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="57" y="392" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="57" y="410" font-size="14" fill="#22c55e" fill-opacity="0.44">2</text>
+<text class="mono" x="57" y="428" font-size="14" fill="#22c55e" fill-opacity="0.49">6</text>
+</g>
+<g class="col" style="animation-duration:17.1s;animation-delay:-10.8s">
+<text class="mono" x="75" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="75" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.17">8</text>
+<text class="mono" x="75" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.23">5</text>
+<text class="mono" x="75" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="75" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.34">A</text>
+<text class="mono" x="75" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="75" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.45">6</text>
+<text class="mono" x="75" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.51">D</text>
+<text class="mono" x="75" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.56">5</text>
+<text class="mono" x="75" y="-130" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="75" y="140" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="75" y="158" font-size="14" fill="#22c55e" fill-opacity="0.17">8</text>
+<text class="mono" x="75" y="176" font-size="14" fill="#22c55e" fill-opacity="0.23">5</text>
+<text class="mono" x="75" y="194" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="75" y="212" font-size="14" fill="#22c55e" fill-opacity="0.34">A</text>
+<text class="mono" x="75" y="230" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="75" y="248" font-size="14" fill="#22c55e" fill-opacity="0.45">6</text>
+<text class="mono" x="75" y="266" font-size="14" fill="#22c55e" fill-opacity="0.51">D</text>
+<text class="mono" x="75" y="284" font-size="14" fill="#22c55e" fill-opacity="0.56">5</text>
+<text class="mono" x="75" y="302" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+</g>
+<g class="col" style="animation-duration:19.9s;animation-delay:-5.5s">
+<text class="mono" x="111" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="111" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="111" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.56">7</text>
+<text class="mono" x="111" y="-364" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="111" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="111" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="111" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.21">C</text>
+<text class="mono" x="111" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.26">4</text>
+<text class="mono" x="111" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.3">8</text>
+<text class="mono" x="111" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.35">7</text>
+<text class="mono" x="111" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="111" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.44">2</text>
+<text class="mono" x="111" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="111" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.53">0</text>
+<text class="mono" x="111" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.58">A</text>
+<text class="mono" x="111" y="-22" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="111" y="14" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="111" y="32" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="111" y="50" font-size="14" fill="#22c55e" fill-opacity="0.56">7</text>
+<text class="mono" x="111" y="68" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="111" y="212" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="111" y="230" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="111" y="248" font-size="14" fill="#22c55e" fill-opacity="0.21">C</text>
+<text class="mono" x="111" y="266" font-size="14" fill="#22c55e" fill-opacity="0.26">4</text>
+<text class="mono" x="111" y="284" font-size="14" fill="#22c55e" fill-opacity="0.3">8</text>
+<text class="mono" x="111" y="302" font-size="14" fill="#22c55e" fill-opacity="0.35">7</text>
+<text class="mono" x="111" y="320" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="111" y="338" font-size="14" fill="#22c55e" fill-opacity="0.44">2</text>
+<text class="mono" x="111" y="356" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="111" y="374" font-size="14" fill="#22c55e" fill-opacity="0.53">0</text>
+<text class="mono" x="111" y="392" font-size="14" fill="#22c55e" fill-opacity="0.58">A</text>
+<text class="mono" x="111" y="410" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+</g>
+<g class="col" style="animation-duration:15.6s;animation-delay:-9.2s">
+<text class="mono" x="129" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="129" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.16">E</text>
+<text class="mono" x="129" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="129" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.25">7</text>
+<text class="mono" x="129" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.29">9</text>
+<text class="mono" x="129" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.33">1</text>
+<text class="mono" x="129" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="129" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.42">6</text>
+<text class="mono" x="129" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="129" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.5">A</text>
+<text class="mono" x="129" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.54">8</text>
+<text class="mono" x="129" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.59">3</text>
+<text class="mono" x="129" y="-4" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="129" y="212" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="129" y="230" font-size="14" fill="#22c55e" fill-opacity="0.16">E</text>
+<text class="mono" x="129" y="248" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="129" y="266" font-size="14" fill="#22c55e" fill-opacity="0.25">7</text>
+<text class="mono" x="129" y="284" font-size="14" fill="#22c55e" fill-opacity="0.29">9</text>
+<text class="mono" x="129" y="302" font-size="14" fill="#22c55e" fill-opacity="0.33">1</text>
+<text class="mono" x="129" y="320" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="129" y="338" font-size="14" fill="#22c55e" fill-opacity="0.42">6</text>
+<text class="mono" x="129" y="356" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="129" y="374" font-size="14" fill="#22c55e" fill-opacity="0.5">A</text>
+<text class="mono" x="129" y="392" font-size="14" fill="#22c55e" fill-opacity="0.54">8</text>
+<text class="mono" x="129" y="410" font-size="14" fill="#22c55e" fill-opacity="0.59">3</text>
+<text class="mono" x="129" y="428" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+</g>
+<g class="col" style="animation-duration:17.8s;animation-delay:-13.4s">
+<text class="mono" x="147" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="147" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.19">2</text>
+<text class="mono" x="147" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.26">F</text>
+<text class="mono" x="147" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.33">E</text>
+<text class="mono" x="147" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="147" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.46">5</text>
+<text class="mono" x="147" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="147" y="-256" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="147" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="147" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="147" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.3">1</text>
+<text class="mono" x="147" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="147" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="147" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="147" y="50" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="147" y="68" font-size="14" fill="#22c55e" fill-opacity="0.19">2</text>
+<text class="mono" x="147" y="86" font-size="14" fill="#22c55e" fill-opacity="0.26">F</text>
+<text class="mono" x="147" y="104" font-size="14" fill="#22c55e" fill-opacity="0.33">E</text>
+<text class="mono" x="147" y="122" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="147" y="140" font-size="14" fill="#22c55e" fill-opacity="0.46">5</text>
+<text class="mono" x="147" y="158" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="147" y="176" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="147" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="147" y="266" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="147" y="284" font-size="14" fill="#22c55e" fill-opacity="0.3">1</text>
+<text class="mono" x="147" y="302" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="147" y="320" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="147" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+</g>
+<g class="col" style="animation-duration:18.7s;animation-delay:-1.4s">
+<text class="mono" x="183" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.26">3</text>
+<text class="mono" x="183" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.33">2</text>
+<text class="mono" x="183" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="183" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.46">C</text>
+<text class="mono" x="183" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.53">7</text>
+<text class="mono" x="183" y="-328" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="183" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="183" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="183" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.3">D</text>
+<text class="mono" x="183" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="183" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="183" y="-112" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="183" y="14" font-size="14" fill="#22c55e" fill-opacity="0.26">3</text>
+<text class="mono" x="183" y="32" font-size="14" fill="#22c55e" fill-opacity="0.33">2</text>
+<text class="mono" x="183" y="50" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="183" y="68" font-size="14" fill="#22c55e" fill-opacity="0.46">C</text>
+<text class="mono" x="183" y="86" font-size="14" fill="#22c55e" fill-opacity="0.53">7</text>
+<text class="mono" x="183" y="104" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="183" y="230" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="183" y="248" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="183" y="266" font-size="14" fill="#22c55e" fill-opacity="0.3">D</text>
+<text class="mono" x="183" y="284" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="183" y="302" font-size="14" fill="#22c55e" fill-opacity="0.49">E</text>
+<text class="mono" x="183" y="320" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+</g>
+<g class="col" style="animation-duration:18.8s;animation-delay:-1.1s">
+<text class="mono" x="219" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="219" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.43">0</text>
+<text class="mono" x="219" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="219" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.55">1</text>
+<text class="mono" x="219" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="219" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="219" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.16">8</text>
+<text class="mono" x="219" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.2">9</text>
+<text class="mono" x="219" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.25">4</text>
+<text class="mono" x="219" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.29">0</text>
+<text class="mono" x="219" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.33">D</text>
+<text class="mono" x="219" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.37">9</text>
+<text class="mono" x="219" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="219" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="219" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.5">1</text>
+<text class="mono" x="219" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.54">A</text>
+<text class="mono" x="219" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.59">0</text>
+<text class="mono" x="219" y="14" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="219" y="32" font-size="14" fill="#22c55e" fill-opacity="0.43">0</text>
+<text class="mono" x="219" y="50" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="219" y="68" font-size="14" fill="#22c55e" fill-opacity="0.55">1</text>
+<text class="mono" x="219" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="219" y="230" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="219" y="248" font-size="14" fill="#22c55e" fill-opacity="0.16">8</text>
+<text class="mono" x="219" y="266" font-size="14" fill="#22c55e" fill-opacity="0.2">9</text>
+<text class="mono" x="219" y="284" font-size="14" fill="#22c55e" fill-opacity="0.25">4</text>
+<text class="mono" x="219" y="302" font-size="14" fill="#22c55e" fill-opacity="0.29">0</text>
+<text class="mono" x="219" y="320" font-size="14" fill="#22c55e" fill-opacity="0.33">D</text>
+<text class="mono" x="219" y="338" font-size="14" fill="#22c55e" fill-opacity="0.37">9</text>
+<text class="mono" x="219" y="356" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="219" y="374" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="219" y="392" font-size="14" fill="#22c55e" fill-opacity="0.5">1</text>
+<text class="mono" x="219" y="410" font-size="14" fill="#22c55e" fill-opacity="0.54">A</text>
+<text class="mono" x="219" y="428" font-size="14" fill="#22c55e" fill-opacity="0.59">0</text>
+</g>
+<g class="col" style="animation-duration:21.4s;animation-delay:-10.7s">
+<text class="mono" x="237" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.18">C</text>
+<text class="mono" x="237" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.24">F</text>
+<text class="mono" x="237" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.3">5</text>
+<text class="mono" x="237" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="237" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="237" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.49">5</text>
+<text class="mono" x="237" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.55">6</text>
+<text class="mono" x="237" y="-292" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="237" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="237" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.16">6</text>
+<text class="mono" x="237" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.2">2</text>
+<text class="mono" x="237" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.25">5</text>
+<text class="mono" x="237" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.29">D</text>
+<text class="mono" x="237" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.33">7</text>
+<text class="mono" x="237" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+<text class="mono" x="237" y="14" font-size="14" fill="#22c55e" fill-opacity="0.18">C</text>
+<text class="mono" x="237" y="32" font-size="14" fill="#22c55e" fill-opacity="0.24">F</text>
+<text class="mono" x="237" y="50" font-size="14" fill="#22c55e" fill-opacity="0.3">5</text>
+<text class="mono" x="237" y="68" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="237" y="86" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="237" y="104" font-size="14" fill="#22c55e" fill-opacity="0.49">5</text>
+<text class="mono" x="237" y="122" font-size="14" fill="#22c55e" fill-opacity="0.55">6</text>
+<text class="mono" x="237" y="140" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="237" y="320" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="237" y="338" font-size="14" fill="#22c55e" fill-opacity="0.16">6</text>
+<text class="mono" x="237" y="356" font-size="14" fill="#22c55e" fill-opacity="0.2">2</text>
+<text class="mono" x="237" y="374" font-size="14" fill="#22c55e" fill-opacity="0.25">5</text>
+<text class="mono" x="237" y="392" font-size="14" fill="#22c55e" fill-opacity="0.29">D</text>
+<text class="mono" x="237" y="410" font-size="14" fill="#22c55e" fill-opacity="0.33">7</text>
+<text class="mono" x="237" y="428" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+</g>
+<g class="col" style="animation-duration:18.1s;animation-delay:-1.1s">
+<text class="mono" x="255" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="255" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.19">F</text>
+<text class="mono" x="255" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.26">B</text>
+<text class="mono" x="255" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.33">A</text>
+<text class="mono" x="255" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="255" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="255" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.53">A</text>
+<text class="mono" x="255" y="-112" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="255" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="255" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.18">0</text>
+<text class="mono" x="255" y="194" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="255" y="212" font-size="14" fill="#22c55e" fill-opacity="0.19">F</text>
+<text class="mono" x="255" y="230" font-size="14" fill="#22c55e" fill-opacity="0.26">B</text>
+<text class="mono" x="255" y="248" font-size="14" fill="#22c55e" fill-opacity="0.33">A</text>
+<text class="mono" x="255" y="266" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="255" y="284" font-size="14" fill="#22c55e" fill-opacity="0.46">B</text>
+<text class="mono" x="255" y="302" font-size="14" fill="#22c55e" fill-opacity="0.53">A</text>
+<text class="mono" x="255" y="320" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="255" y="410" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="255" y="428" font-size="14" fill="#22c55e" fill-opacity="0.18">0</text>
+</g>
+<g class="col" style="animation-duration:11.6s;animation-delay:-9.5s">
+<text class="mono" x="273" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="273" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.26">2</text>
+<text class="mono" x="273" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="273" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="273" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="273" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.16">2</text>
+<text class="mono" x="273" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.2">E</text>
+<text class="mono" x="273" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="273" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.29">B</text>
+<text class="mono" x="273" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.33">1</text>
+<text class="mono" x="273" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="273" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.42">4</text>
+<text class="mono" x="273" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.46">3</text>
+<text class="mono" x="273" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="273" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.54">D</text>
+<text class="mono" x="273" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.59">5</text>
+<text class="mono" x="273" y="-58" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="273" y="32" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="273" y="50" font-size="14" fill="#22c55e" fill-opacity="0.26">2</text>
+<text class="mono" x="273" y="68" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="273" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="273" y="158" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="273" y="176" font-size="14" fill="#22c55e" fill-opacity="0.16">2</text>
+<text class="mono" x="273" y="194" font-size="14" fill="#22c55e" fill-opacity="0.2">E</text>
+<text class="mono" x="273" y="212" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="273" y="230" font-size="14" fill="#22c55e" fill-opacity="0.29">B</text>
+<text class="mono" x="273" y="248" font-size="14" fill="#22c55e" fill-opacity="0.33">1</text>
+<text class="mono" x="273" y="266" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="273" y="284" font-size="14" fill="#22c55e" fill-opacity="0.42">4</text>
+<text class="mono" x="273" y="302" font-size="14" fill="#22c55e" fill-opacity="0.46">3</text>
+<text class="mono" x="273" y="320" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="273" y="338" font-size="14" fill="#22c55e" fill-opacity="0.54">D</text>
+<text class="mono" x="273" y="356" font-size="14" fill="#22c55e" fill-opacity="0.59">5</text>
+<text class="mono" x="273" y="374" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+</g>
+<g class="col" style="animation-duration:12.1s;animation-delay:-4.3s">
+<text class="mono" x="291" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="291" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.16">8</text>
+<text class="mono" x="291" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.2">2</text>
+<text class="mono" x="291" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.25">8</text>
+<text class="mono" x="291" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.29">F</text>
+<text class="mono" x="291" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.33">8</text>
+<text class="mono" x="291" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="291" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.42">3</text>
+<text class="mono" x="291" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="291" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.5">4</text>
+<text class="mono" x="291" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.54">5</text>
+<text class="mono" x="291" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.59">4</text>
+<text class="mono" x="291" y="-148" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="291" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="291" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+<text class="mono" x="291" y="68" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="291" y="86" font-size="14" fill="#22c55e" fill-opacity="0.16">8</text>
+<text class="mono" x="291" y="104" font-size="14" fill="#22c55e" fill-opacity="0.2">2</text>
+<text class="mono" x="291" y="122" font-size="14" fill="#22c55e" fill-opacity="0.25">8</text>
+<text class="mono" x="291" y="140" font-size="14" fill="#22c55e" fill-opacity="0.29">F</text>
+<text class="mono" x="291" y="158" font-size="14" fill="#22c55e" fill-opacity="0.33">8</text>
+<text class="mono" x="291" y="176" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="291" y="194" font-size="14" fill="#22c55e" fill-opacity="0.42">3</text>
+<text class="mono" x="291" y="212" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="291" y="230" font-size="14" fill="#22c55e" fill-opacity="0.5">4</text>
+<text class="mono" x="291" y="248" font-size="14" fill="#22c55e" fill-opacity="0.54">5</text>
+<text class="mono" x="291" y="266" font-size="14" fill="#22c55e" fill-opacity="0.59">4</text>
+<text class="mono" x="291" y="284" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="291" y="410" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="291" y="428" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+</g>
+<g class="col" style="animation-duration:12.7s;animation-delay:-11.1s">
+<text class="mono" x="309" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="309" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="309" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.51">2</text>
+<text class="mono" x="309" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.56">6</text>
+<text class="mono" x="309" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="309" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="309" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.17">6</text>
+<text class="mono" x="309" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+<text class="mono" x="309" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="309" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.3">3</text>
+<text class="mono" x="309" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.35">9</text>
+<text class="mono" x="309" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="309" y="14" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="309" y="32" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="309" y="50" font-size="14" fill="#22c55e" fill-opacity="0.51">2</text>
+<text class="mono" x="309" y="68" font-size="14" fill="#22c55e" fill-opacity="0.56">6</text>
+<text class="mono" x="309" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="309" y="320" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="309" y="338" font-size="14" fill="#22c55e" fill-opacity="0.17">6</text>
+<text class="mono" x="309" y="356" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+<text class="mono" x="309" y="374" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="309" y="392" font-size="14" fill="#22c55e" fill-opacity="0.3">3</text>
+<text class="mono" x="309" y="410" font-size="14" fill="#22c55e" fill-opacity="0.35">9</text>
+<text class="mono" x="309" y="428" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+</g>
+<g class="col" style="animation-duration:21.7s;animation-delay:-14.3s">
+<text class="mono" x="327" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+<text class="mono" x="327" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="327" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="327" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.18">A</text>
+<text class="mono" x="327" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.24">1</text>
+<text class="mono" x="327" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.3">4</text>
+<text class="mono" x="327" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.36">D</text>
+<text class="mono" x="327" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="327" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.49">F</text>
+<text class="mono" x="327" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.55">A</text>
+<text class="mono" x="327" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="327" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="327" y="14" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+<text class="mono" x="327" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="327" y="194" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="327" y="212" font-size="14" fill="#22c55e" fill-opacity="0.18">A</text>
+<text class="mono" x="327" y="230" font-size="14" fill="#22c55e" fill-opacity="0.24">1</text>
+<text class="mono" x="327" y="248" font-size="14" fill="#22c55e" fill-opacity="0.3">4</text>
+<text class="mono" x="327" y="266" font-size="14" fill="#22c55e" fill-opacity="0.36">D</text>
+<text class="mono" x="327" y="284" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="327" y="302" font-size="14" fill="#22c55e" fill-opacity="0.49">F</text>
+<text class="mono" x="327" y="320" font-size="14" fill="#22c55e" fill-opacity="0.55">A</text>
+<text class="mono" x="327" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="327" y="428" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+</g>
+<g class="col" style="animation-duration:17.1s;animation-delay:-2.2s">
+<text class="mono" x="345" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="345" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.17">D</text>
+<text class="mono" x="345" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.23">E</text>
+<text class="mono" x="345" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="345" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.34">C</text>
+<text class="mono" x="345" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="345" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="345" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="345" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.56">2</text>
+<text class="mono" x="345" y="-256" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="345" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="345" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="345" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.28">8</text>
+<text class="mono" x="345" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="345" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.43">8</text>
+<text class="mono" x="345" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.51">3</text>
+<text class="mono" x="345" y="-4" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="345" y="14" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="345" y="32" font-size="14" fill="#22c55e" fill-opacity="0.17">D</text>
+<text class="mono" x="345" y="50" font-size="14" fill="#22c55e" fill-opacity="0.23">E</text>
+<text class="mono" x="345" y="68" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="345" y="86" font-size="14" fill="#22c55e" fill-opacity="0.34">C</text>
+<text class="mono" x="345" y="104" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="345" y="122" font-size="14" fill="#22c55e" fill-opacity="0.45">C</text>
+<text class="mono" x="345" y="140" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="345" y="158" font-size="14" fill="#22c55e" fill-opacity="0.56">2</text>
+<text class="mono" x="345" y="176" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="345" y="320" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="345" y="338" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="345" y="356" font-size="14" fill="#22c55e" fill-opacity="0.28">8</text>
+<text class="mono" x="345" y="374" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="345" y="392" font-size="14" fill="#22c55e" fill-opacity="0.43">8</text>
+<text class="mono" x="345" y="410" font-size="14" fill="#22c55e" fill-opacity="0.51">3</text>
+<text class="mono" x="345" y="428" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+</g>
+<g class="col" style="animation-duration:12.0s;animation-delay:-0.8s">
+<text class="mono" x="363" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.3">C</text>
+<text class="mono" x="363" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="363" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+<text class="mono" x="363" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.44">0</text>
+<text class="mono" x="363" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.49">9</text>
+<text class="mono" x="363" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="363" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.58">C</text>
+<text class="mono" x="363" y="-292" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="363" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="363" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+<text class="mono" x="363" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.3">3</text>
+<text class="mono" x="363" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="363" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="363" y="-112" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="363" y="14" font-size="14" fill="#22c55e" fill-opacity="0.3">C</text>
+<text class="mono" x="363" y="32" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="363" y="50" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+<text class="mono" x="363" y="68" font-size="14" fill="#22c55e" fill-opacity="0.44">0</text>
+<text class="mono" x="363" y="86" font-size="14" fill="#22c55e" fill-opacity="0.49">9</text>
+<text class="mono" x="363" y="104" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="363" y="122" font-size="14" fill="#22c55e" fill-opacity="0.58">C</text>
+<text class="mono" x="363" y="140" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="363" y="230" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="363" y="248" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+<text class="mono" x="363" y="266" font-size="14" fill="#22c55e" fill-opacity="0.3">3</text>
+<text class="mono" x="363" y="284" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="363" y="302" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="363" y="320" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+</g>
+<g class="col" style="animation-duration:12.0s;animation-delay:-8.5s">
+<text class="mono" x="399" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.16">0</text>
+<text class="mono" x="399" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="399" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.25">4</text>
+<text class="mono" x="399" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="399" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.33">7</text>
+<text class="mono" x="399" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.37">9</text>
+<text class="mono" x="399" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="399" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.46">A</text>
+<text class="mono" x="399" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+<text class="mono" x="399" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.54">C</text>
+<text class="mono" x="399" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.59">A</text>
+<text class="mono" x="399" y="-220" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="399" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="399" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.16">C</text>
+<text class="mono" x="399" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="399" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.25">D</text>
+<text class="mono" x="399" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.29">D</text>
+<text class="mono" x="399" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.33">C</text>
+<text class="mono" x="399" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="399" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.42">E</text>
+<text class="mono" x="399" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="399" y="14" font-size="14" fill="#22c55e" fill-opacity="0.16">0</text>
+<text class="mono" x="399" y="32" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="399" y="50" font-size="14" fill="#22c55e" fill-opacity="0.25">4</text>
+<text class="mono" x="399" y="68" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="399" y="86" font-size="14" fill="#22c55e" fill-opacity="0.33">7</text>
+<text class="mono" x="399" y="104" font-size="14" fill="#22c55e" fill-opacity="0.37">9</text>
+<text class="mono" x="399" y="122" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="399" y="140" font-size="14" fill="#22c55e" fill-opacity="0.46">A</text>
+<text class="mono" x="399" y="158" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+<text class="mono" x="399" y="176" font-size="14" fill="#22c55e" fill-opacity="0.54">C</text>
+<text class="mono" x="399" y="194" font-size="14" fill="#22c55e" fill-opacity="0.59">A</text>
+<text class="mono" x="399" y="212" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="399" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="399" y="302" font-size="14" fill="#22c55e" fill-opacity="0.16">C</text>
+<text class="mono" x="399" y="320" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="399" y="338" font-size="14" fill="#22c55e" fill-opacity="0.25">D</text>
+<text class="mono" x="399" y="356" font-size="14" fill="#22c55e" fill-opacity="0.29">D</text>
+<text class="mono" x="399" y="374" font-size="14" fill="#22c55e" fill-opacity="0.33">C</text>
+<text class="mono" x="399" y="392" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="399" y="410" font-size="14" fill="#22c55e" fill-opacity="0.42">E</text>
+<text class="mono" x="399" y="428" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+</g>
+<g class="col" style="animation-duration:10.4s;animation-delay:-0.5s">
+<text class="mono" x="417" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="417" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.16">E</text>
+<text class="mono" x="417" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.2">5</text>
+<text class="mono" x="417" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.25">2</text>
+<text class="mono" x="417" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.29">0</text>
+<text class="mono" x="417" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.33">8</text>
+<text class="mono" x="417" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.37">A</text>
+<text class="mono" x="417" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.42">E</text>
+<text class="mono" x="417" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.46">0</text>
+<text class="mono" x="417" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+<text class="mono" x="417" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+<text class="mono" x="417" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.59">F</text>
+<text class="mono" x="417" y="-58" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="417" y="158" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="417" y="176" font-size="14" fill="#22c55e" fill-opacity="0.16">E</text>
+<text class="mono" x="417" y="194" font-size="14" fill="#22c55e" fill-opacity="0.2">5</text>
+<text class="mono" x="417" y="212" font-size="14" fill="#22c55e" fill-opacity="0.25">2</text>
+<text class="mono" x="417" y="230" font-size="14" fill="#22c55e" fill-opacity="0.29">0</text>
+<text class="mono" x="417" y="248" font-size="14" fill="#22c55e" fill-opacity="0.33">8</text>
+<text class="mono" x="417" y="266" font-size="14" fill="#22c55e" fill-opacity="0.37">A</text>
+<text class="mono" x="417" y="284" font-size="14" fill="#22c55e" fill-opacity="0.42">E</text>
+<text class="mono" x="417" y="302" font-size="14" fill="#22c55e" fill-opacity="0.46">0</text>
+<text class="mono" x="417" y="320" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+<text class="mono" x="417" y="338" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+<text class="mono" x="417" y="356" font-size="14" fill="#22c55e" fill-opacity="0.59">F</text>
+<text class="mono" x="417" y="374" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+</g>
+<g class="col" style="animation-duration:16.7s;animation-delay:-9.2s">
+<text class="mono" x="453" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="453" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="453" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.22">E</text>
+<text class="mono" x="453" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.27">C</text>
+<text class="mono" x="453" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.32">1</text>
+<text class="mono" x="453" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="453" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="453" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.47">5</text>
+<text class="mono" x="453" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.52">F</text>
+<text class="mono" x="453" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.57">8</text>
+<text class="mono" x="453" y="-220" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="453" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="453" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+<text class="mono" x="453" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.22">9</text>
+<text class="mono" x="453" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.27">C</text>
+<text class="mono" x="453" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.32">E</text>
+<text class="mono" x="453" y="32" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="453" y="50" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="453" y="68" font-size="14" fill="#22c55e" fill-opacity="0.22">E</text>
+<text class="mono" x="453" y="86" font-size="14" fill="#22c55e" fill-opacity="0.27">C</text>
+<text class="mono" x="453" y="104" font-size="14" fill="#22c55e" fill-opacity="0.32">1</text>
+<text class="mono" x="453" y="122" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="453" y="140" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="453" y="158" font-size="14" fill="#22c55e" fill-opacity="0.47">5</text>
+<text class="mono" x="453" y="176" font-size="14" fill="#22c55e" fill-opacity="0.52">F</text>
+<text class="mono" x="453" y="194" font-size="14" fill="#22c55e" fill-opacity="0.57">8</text>
+<text class="mono" x="453" y="212" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="453" y="356" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="453" y="374" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+<text class="mono" x="453" y="392" font-size="14" fill="#22c55e" fill-opacity="0.22">9</text>
+<text class="mono" x="453" y="410" font-size="14" fill="#22c55e" fill-opacity="0.27">C</text>
+<text class="mono" x="453" y="428" font-size="14" fill="#22c55e" fill-opacity="0.32">E</text>
+</g>
+<g class="col" style="animation-duration:20.0s;animation-delay:-2.2s">
+<text class="mono" x="471" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.21">C</text>
+<text class="mono" x="471" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.3">A</text>
+<text class="mono" x="471" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="471" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="471" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="471" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="471" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.23">8</text>
+<text class="mono" x="471" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.34">5</text>
+<text class="mono" x="471" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.45">E</text>
+<text class="mono" x="471" y="-112" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="471" y="14" font-size="14" fill="#22c55e" fill-opacity="0.21">C</text>
+<text class="mono" x="471" y="32" font-size="14" fill="#22c55e" fill-opacity="0.3">A</text>
+<text class="mono" x="471" y="50" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="471" y="68" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="471" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="471" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="471" y="266" font-size="14" fill="#22c55e" fill-opacity="0.23">8</text>
+<text class="mono" x="471" y="284" font-size="14" fill="#22c55e" fill-opacity="0.34">5</text>
+<text class="mono" x="471" y="302" font-size="14" fill="#22c55e" fill-opacity="0.45">E</text>
+<text class="mono" x="471" y="320" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+</g>
+<g class="col" style="animation-duration:21.7s;animation-delay:-7.1s">
+<text class="mono" x="489" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="489" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="489" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="489" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="489" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.43">4</text>
+<text class="mono" x="489" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.51">7</text>
+<text class="mono" x="489" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">0</text>
+<text class="mono" x="489" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="489" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+<text class="mono" x="489" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+<text class="mono" x="489" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="489" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.3">2</text>
+<text class="mono" x="489" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="489" y="140" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="489" y="158" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="489" y="176" font-size="14" fill="#22c55e" fill-opacity="0.36">0</text>
+<text class="mono" x="489" y="194" font-size="14" fill="#22c55e" fill-opacity="0.43">4</text>
+<text class="mono" x="489" y="212" font-size="14" fill="#22c55e" fill-opacity="0.51">7</text>
+<text class="mono" x="489" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">0</text>
+<text class="mono" x="489" y="356" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="489" y="374" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+<text class="mono" x="489" y="392" font-size="14" fill="#22c55e" fill-opacity="0.21">1</text>
+<text class="mono" x="489" y="410" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="489" y="428" font-size="14" fill="#22c55e" fill-opacity="0.3">2</text>
+</g>
+<g class="col" style="animation-duration:18.6s;animation-delay:-1.6s">
+<text class="mono" x="507" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.58">E</text>
+<text class="mono" x="507" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="507" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="507" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.19">E</text>
+<text class="mono" x="507" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.26">9</text>
+<text class="mono" x="507" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="507" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="507" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.46">1</text>
+<text class="mono" x="507" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="507" y="-58" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="507" y="14" font-size="14" fill="#22c55e" fill-opacity="0.58">E</text>
+<text class="mono" x="507" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="507" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="507" y="266" font-size="14" fill="#22c55e" fill-opacity="0.19">E</text>
+<text class="mono" x="507" y="284" font-size="14" fill="#22c55e" fill-opacity="0.26">9</text>
+<text class="mono" x="507" y="302" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="507" y="320" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="507" y="338" font-size="14" fill="#22c55e" fill-opacity="0.46">1</text>
+<text class="mono" x="507" y="356" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="507" y="374" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+</g>
+<g class="col" style="animation-duration:18.0s;animation-delay:-3.5s">
+<text class="mono" x="525" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="525" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.23">2</text>
+<text class="mono" x="525" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.34">5</text>
+<text class="mono" x="525" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.45">8</text>
+<text class="mono" x="525" y="-274" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="525" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="525" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.21">D</text>
+<text class="mono" x="525" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="525" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+<text class="mono" x="525" y="86" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="525" y="104" font-size="14" fill="#22c55e" fill-opacity="0.23">2</text>
+<text class="mono" x="525" y="122" font-size="14" fill="#22c55e" fill-opacity="0.34">5</text>
+<text class="mono" x="525" y="140" font-size="14" fill="#22c55e" fill-opacity="0.45">8</text>
+<text class="mono" x="525" y="158" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="525" y="374" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="525" y="392" font-size="14" fill="#22c55e" fill-opacity="0.21">D</text>
+<text class="mono" x="525" y="410" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="525" y="428" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+</g>
+<g class="col" style="animation-duration:19.9s;animation-delay:-15.4s">
+<text class="mono" x="543" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="543" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.17">5</text>
+<text class="mono" x="543" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.23">A</text>
+<text class="mono" x="543" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="543" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.34">F</text>
+<text class="mono" x="543" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="543" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.45">4</text>
+<text class="mono" x="543" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.51">D</text>
+<text class="mono" x="543" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+<text class="mono" x="543" y="-256" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="543" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="543" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="543" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.2">B</text>
+<text class="mono" x="543" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.25">1</text>
+<text class="mono" x="543" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="543" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.33">F</text>
+<text class="mono" x="543" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+<text class="mono" x="543" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+<text class="mono" x="543" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.46">4</text>
+<text class="mono" x="543" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+<text class="mono" x="543" y="14" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="543" y="32" font-size="14" fill="#22c55e" fill-opacity="0.17">5</text>
+<text class="mono" x="543" y="50" font-size="14" fill="#22c55e" fill-opacity="0.23">A</text>
+<text class="mono" x="543" y="68" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="543" y="86" font-size="14" fill="#22c55e" fill-opacity="0.34">F</text>
+<text class="mono" x="543" y="104" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="543" y="122" font-size="14" fill="#22c55e" fill-opacity="0.45">4</text>
+<text class="mono" x="543" y="140" font-size="14" fill="#22c55e" fill-opacity="0.51">D</text>
+<text class="mono" x="543" y="158" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+<text class="mono" x="543" y="176" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="543" y="266" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="543" y="284" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="543" y="302" font-size="14" fill="#22c55e" fill-opacity="0.2">B</text>
+<text class="mono" x="543" y="320" font-size="14" fill="#22c55e" fill-opacity="0.25">1</text>
+<text class="mono" x="543" y="338" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="543" y="356" font-size="14" fill="#22c55e" fill-opacity="0.33">F</text>
+<text class="mono" x="543" y="374" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+<text class="mono" x="543" y="392" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+<text class="mono" x="543" y="410" font-size="14" fill="#22c55e" fill-opacity="0.46">4</text>
+<text class="mono" x="543" y="428" font-size="14" fill="#22c55e" fill-opacity="0.5">9</text>
+</g>
+<g class="col" style="animation-duration:21.1s;animation-delay:-10.1s">
+<text class="mono" x="561" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.56">7</text>
+<text class="mono" x="561" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="561" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="561" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+<text class="mono" x="561" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.3">B</text>
+<text class="mono" x="561" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="561" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="561" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+<text class="mono" x="561" y="14" font-size="14" fill="#22c55e" fill-opacity="0.56">7</text>
+<text class="mono" x="561" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="561" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="561" y="266" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+<text class="mono" x="561" y="284" font-size="14" fill="#22c55e" fill-opacity="0.3">B</text>
+<text class="mono" x="561" y="302" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="561" y="320" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="561" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+</g>
+<g class="col" style="animation-duration:19.0s;animation-delay:-16.9s">
+<text class="mono" x="579" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.43">4</text>
+<text class="mono" x="579" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.51">9</text>
+<text class="mono" x="579" y="-382" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="579" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="579" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.19">1</text>
+<text class="mono" x="579" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.26">8</text>
+<text class="mono" x="579" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.33">9</text>
+<text class="mono" x="579" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="579" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.46">0</text>
+<text class="mono" x="579" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.53">5</text>
+<text class="mono" x="579" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+<text class="mono" x="579" y="14" font-size="14" fill="#22c55e" fill-opacity="0.43">4</text>
+<text class="mono" x="579" y="32" font-size="14" fill="#22c55e" fill-opacity="0.51">9</text>
+<text class="mono" x="579" y="50" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="579" y="212" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="579" y="230" font-size="14" fill="#22c55e" fill-opacity="0.19">1</text>
+<text class="mono" x="579" y="248" font-size="14" fill="#22c55e" fill-opacity="0.26">8</text>
+<text class="mono" x="579" y="266" font-size="14" fill="#22c55e" fill-opacity="0.33">9</text>
+<text class="mono" x="579" y="284" font-size="14" fill="#22c55e" fill-opacity="0.4">A</text>
+<text class="mono" x="579" y="302" font-size="14" fill="#22c55e" fill-opacity="0.46">0</text>
+<text class="mono" x="579" y="320" font-size="14" fill="#22c55e" fill-opacity="0.53">5</text>
+<text class="mono" x="579" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+</g>
+<g class="col" style="animation-duration:10.4s;animation-delay:-6.0s">
+<text class="mono" x="597" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.58">B</text>
+<text class="mono" x="597" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="597" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="597" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="597" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.22">6</text>
+<text class="mono" x="597" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.27">7</text>
+<text class="mono" x="597" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.32">0</text>
+<text class="mono" x="597" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.37">B</text>
+<text class="mono" x="597" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.42">5</text>
+<text class="mono" x="597" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.47">F</text>
+<text class="mono" x="597" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.52">A</text>
+<text class="mono" x="597" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="597" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="597" y="14" font-size="14" fill="#22c55e" fill-opacity="0.58">B</text>
+<text class="mono" x="597" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="597" y="158" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="597" y="176" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="597" y="194" font-size="14" fill="#22c55e" fill-opacity="0.22">6</text>
+<text class="mono" x="597" y="212" font-size="14" fill="#22c55e" fill-opacity="0.27">7</text>
+<text class="mono" x="597" y="230" font-size="14" fill="#22c55e" fill-opacity="0.32">0</text>
+<text class="mono" x="597" y="248" font-size="14" fill="#22c55e" fill-opacity="0.37">B</text>
+<text class="mono" x="597" y="266" font-size="14" fill="#22c55e" fill-opacity="0.42">5</text>
+<text class="mono" x="597" y="284" font-size="14" fill="#22c55e" fill-opacity="0.47">F</text>
+<text class="mono" x="597" y="302" font-size="14" fill="#22c55e" fill-opacity="0.52">A</text>
+<text class="mono" x="597" y="320" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="597" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+</g>
+<g class="col" style="animation-duration:10.3s;animation-delay:-3.5s">
+<text class="mono" x="615" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="615" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.22">9</text>
+<text class="mono" x="615" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.27">7</text>
+<text class="mono" x="615" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.32">4</text>
+<text class="mono" x="615" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="615" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="615" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.47">D</text>
+<text class="mono" x="615" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.52">0</text>
+<text class="mono" x="615" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.57">E</text>
+<text class="mono" x="615" y="-256" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+<text class="mono" x="615" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="615" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="615" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.22">B</text>
+<text class="mono" x="615" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.27">F</text>
+<text class="mono" x="615" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.32">2</text>
+<text class="mono" x="615" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="615" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+<text class="mono" x="615" y="14" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="615" y="32" font-size="14" fill="#22c55e" fill-opacity="0.22">9</text>
+<text class="mono" x="615" y="50" font-size="14" fill="#22c55e" fill-opacity="0.27">7</text>
+<text class="mono" x="615" y="68" font-size="14" fill="#22c55e" fill-opacity="0.32">4</text>
+<text class="mono" x="615" y="86" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="615" y="104" font-size="14" fill="#22c55e" fill-opacity="0.42">9</text>
+<text class="mono" x="615" y="122" font-size="14" fill="#22c55e" fill-opacity="0.47">D</text>
+<text class="mono" x="615" y="140" font-size="14" fill="#22c55e" fill-opacity="0.52">0</text>
+<text class="mono" x="615" y="158" font-size="14" fill="#22c55e" fill-opacity="0.57">E</text>
+<text class="mono" x="615" y="176" font-size="14" fill="#d9ffe6" fill-opacity="0.95">A</text>
+<text class="mono" x="615" y="320" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="615" y="338" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="615" y="356" font-size="14" fill="#22c55e" fill-opacity="0.22">B</text>
+<text class="mono" x="615" y="374" font-size="14" fill="#22c55e" fill-opacity="0.27">F</text>
+<text class="mono" x="615" y="392" font-size="14" fill="#22c55e" fill-opacity="0.32">2</text>
+<text class="mono" x="615" y="410" font-size="14" fill="#22c55e" fill-opacity="0.37">F</text>
+<text class="mono" x="615" y="428" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+</g>
+<g class="col" style="animation-duration:13.2s;animation-delay:-3.8s">
+<text class="mono" x="633" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.47">3</text>
+<text class="mono" x="633" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.52">2</text>
+<text class="mono" x="633" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="633" y="-364" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="633" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="633" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.23">C</text>
+<text class="mono" x="633" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.34">E</text>
+<text class="mono" x="633" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.45">A</text>
+<text class="mono" x="633" y="-112" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="633" y="14" font-size="14" fill="#22c55e" fill-opacity="0.47">3</text>
+<text class="mono" x="633" y="32" font-size="14" fill="#22c55e" fill-opacity="0.52">2</text>
+<text class="mono" x="633" y="50" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="633" y="68" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="633" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="633" y="266" font-size="14" fill="#22c55e" fill-opacity="0.23">C</text>
+<text class="mono" x="633" y="284" font-size="14" fill="#22c55e" fill-opacity="0.34">E</text>
+<text class="mono" x="633" y="302" font-size="14" fill="#22c55e" fill-opacity="0.45">A</text>
+<text class="mono" x="633" y="320" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+</g>
+<g class="col" style="animation-duration:18.6s;animation-delay:-1.6s">
+<text class="mono" x="651" y="-418" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="651" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="651" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.16">6</text>
+<text class="mono" x="651" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="651" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="651" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.29">8</text>
+<text class="mono" x="651" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.33">C</text>
+<text class="mono" x="651" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="651" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.42">5</text>
+<text class="mono" x="651" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="651" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.5">0</text>
+<text class="mono" x="651" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+<text class="mono" x="651" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.59">D</text>
+<text class="mono" x="651" y="-76" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="651" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="651" y="14" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="651" y="140" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="651" y="158" font-size="14" fill="#22c55e" fill-opacity="0.16">6</text>
+<text class="mono" x="651" y="176" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="651" y="194" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="651" y="212" font-size="14" fill="#22c55e" fill-opacity="0.29">8</text>
+<text class="mono" x="651" y="230" font-size="14" fill="#22c55e" fill-opacity="0.33">C</text>
+<text class="mono" x="651" y="248" font-size="14" fill="#22c55e" fill-opacity="0.37">4</text>
+<text class="mono" x="651" y="266" font-size="14" fill="#22c55e" fill-opacity="0.42">5</text>
+<text class="mono" x="651" y="284" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="651" y="302" font-size="14" fill="#22c55e" fill-opacity="0.5">0</text>
+<text class="mono" x="651" y="320" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+<text class="mono" x="651" y="338" font-size="14" fill="#22c55e" fill-opacity="0.59">D</text>
+<text class="mono" x="651" y="356" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="651" y="428" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+</g>
+<g class="col" style="animation-duration:21.9s;animation-delay:-7.0s">
+<text class="mono" x="669" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.55">A</text>
+<text class="mono" x="669" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="669" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="669" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.17">6</text>
+<text class="mono" x="669" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.21">2</text>
+<text class="mono" x="669" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.26">5</text>
+<text class="mono" x="669" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.3">7</text>
+<text class="mono" x="669" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.35">A</text>
+<text class="mono" x="669" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="669" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.44">3</text>
+<text class="mono" x="669" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.49">D</text>
+<text class="mono" x="669" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="669" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.58">4</text>
+<text class="mono" x="669" y="14" font-size="14" fill="#22c55e" fill-opacity="0.55">A</text>
+<text class="mono" x="669" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="669" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="669" y="266" font-size="14" fill="#22c55e" fill-opacity="0.17">6</text>
+<text class="mono" x="669" y="284" font-size="14" fill="#22c55e" fill-opacity="0.21">2</text>
+<text class="mono" x="669" y="302" font-size="14" fill="#22c55e" fill-opacity="0.26">5</text>
+<text class="mono" x="669" y="320" font-size="14" fill="#22c55e" fill-opacity="0.3">7</text>
+<text class="mono" x="669" y="338" font-size="14" fill="#22c55e" fill-opacity="0.35">A</text>
+<text class="mono" x="669" y="356" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="669" y="374" font-size="14" fill="#22c55e" fill-opacity="0.44">3</text>
+<text class="mono" x="669" y="392" font-size="14" fill="#22c55e" fill-opacity="0.49">D</text>
+<text class="mono" x="669" y="410" font-size="14" fill="#22c55e" fill-opacity="0.53">2</text>
+<text class="mono" x="669" y="428" font-size="14" fill="#22c55e" fill-opacity="0.58">4</text>
+</g>
+<g class="col" style="animation-duration:21.9s;animation-delay:-12.3s">
+<text class="mono" x="705" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="705" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.17">B</text>
+<text class="mono" x="705" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.21">9</text>
+<text class="mono" x="705" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="705" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.3">F</text>
+<text class="mono" x="705" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.35">A</text>
+<text class="mono" x="705" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.4">2</text>
+<text class="mono" x="705" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.44">1</text>
+<text class="mono" x="705" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.49">2</text>
+<text class="mono" x="705" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.53">D</text>
+<text class="mono" x="705" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.58">E</text>
+<text class="mono" x="705" y="-148" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="705" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="705" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+<text class="mono" x="705" y="86" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="705" y="104" font-size="14" fill="#22c55e" fill-opacity="0.17">B</text>
+<text class="mono" x="705" y="122" font-size="14" fill="#22c55e" fill-opacity="0.21">9</text>
+<text class="mono" x="705" y="140" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="705" y="158" font-size="14" fill="#22c55e" fill-opacity="0.3">F</text>
+<text class="mono" x="705" y="176" font-size="14" fill="#22c55e" fill-opacity="0.35">A</text>
+<text class="mono" x="705" y="194" font-size="14" fill="#22c55e" fill-opacity="0.4">2</text>
+<text class="mono" x="705" y="212" font-size="14" fill="#22c55e" fill-opacity="0.44">1</text>
+<text class="mono" x="705" y="230" font-size="14" fill="#22c55e" fill-opacity="0.49">2</text>
+<text class="mono" x="705" y="248" font-size="14" fill="#22c55e" fill-opacity="0.53">D</text>
+<text class="mono" x="705" y="266" font-size="14" fill="#22c55e" fill-opacity="0.58">E</text>
+<text class="mono" x="705" y="284" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="705" y="410" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="705" y="428" font-size="14" fill="#22c55e" fill-opacity="0.2">3</text>
+</g>
+<g class="col" style="animation-duration:20.1s;animation-delay:-17.4s">
+<text class="mono" x="723" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.44">0</text>
+<text class="mono" x="723" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.49">0</text>
+<text class="mono" x="723" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="723" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.58">A</text>
+<text class="mono" x="723" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="723" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="723" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.17">0</text>
+<text class="mono" x="723" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.23">F</text>
+<text class="mono" x="723" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="723" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.34">7</text>
+<text class="mono" x="723" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.4">8</text>
+<text class="mono" x="723" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.45">2</text>
+<text class="mono" x="723" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.51">4</text>
+<text class="mono" x="723" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.56">9</text>
+<text class="mono" x="723" y="14" font-size="14" fill="#22c55e" fill-opacity="0.44">0</text>
+<text class="mono" x="723" y="32" font-size="14" fill="#22c55e" fill-opacity="0.49">0</text>
+<text class="mono" x="723" y="50" font-size="14" fill="#22c55e" fill-opacity="0.53">6</text>
+<text class="mono" x="723" y="68" font-size="14" fill="#22c55e" fill-opacity="0.58">A</text>
+<text class="mono" x="723" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">7</text>
+<text class="mono" x="723" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="723" y="302" font-size="14" fill="#22c55e" fill-opacity="0.17">0</text>
+<text class="mono" x="723" y="320" font-size="14" fill="#22c55e" fill-opacity="0.23">F</text>
+<text class="mono" x="723" y="338" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="723" y="356" font-size="14" fill="#22c55e" fill-opacity="0.34">7</text>
+<text class="mono" x="723" y="374" font-size="14" fill="#22c55e" fill-opacity="0.4">8</text>
+<text class="mono" x="723" y="392" font-size="14" fill="#22c55e" fill-opacity="0.45">2</text>
+<text class="mono" x="723" y="410" font-size="14" fill="#22c55e" fill-opacity="0.51">4</text>
+<text class="mono" x="723" y="428" font-size="14" fill="#22c55e" fill-opacity="0.56">9</text>
+</g>
+<g class="col" style="animation-duration:19.5s;animation-delay:-4.1s">
+<text class="mono" x="741" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="741" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="741" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="741" y="-256" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="741" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="741" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.21">5</text>
+<text class="mono" x="741" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.3">8</text>
+<text class="mono" x="741" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="741" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="741" y="-76" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="741" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">0</text>
+<text class="mono" x="741" y="140" font-size="14" fill="#22c55e" fill-opacity="0.26">7</text>
+<text class="mono" x="741" y="158" font-size="14" fill="#22c55e" fill-opacity="0.4">C</text>
+<text class="mono" x="741" y="176" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="741" y="266" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="741" y="284" font-size="14" fill="#22c55e" fill-opacity="0.21">5</text>
+<text class="mono" x="741" y="302" font-size="14" fill="#22c55e" fill-opacity="0.3">8</text>
+<text class="mono" x="741" y="320" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="741" y="338" font-size="14" fill="#22c55e" fill-opacity="0.49">7</text>
+<text class="mono" x="741" y="356" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+</g>
+<g class="col" style="animation-duration:19.4s;animation-delay:-5.6s">
+<text class="mono" x="777" y="-418" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="777" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="777" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="777" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="777" y="-166" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="777" y="14" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="777" y="212" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="777" y="230" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="777" y="248" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="777" y="266" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+</g>
+<g class="col" style="animation-duration:14.8s;animation-delay:-13.6s">
+<text class="mono" x="813" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="813" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="813" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="813" y="-346" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="813" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="813" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="813" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.28">8</text>
+<text class="mono" x="813" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="813" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.43">A</text>
+<text class="mono" x="813" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="813" y="-58" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="813" y="32" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="813" y="50" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="813" y="68" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="813" y="86" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="813" y="266" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="813" y="284" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="813" y="302" font-size="14" fill="#22c55e" fill-opacity="0.28">8</text>
+<text class="mono" x="813" y="320" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="813" y="338" font-size="14" fill="#22c55e" fill-opacity="0.43">A</text>
+<text class="mono" x="813" y="356" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="813" y="374" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+</g>
+<g class="col" style="animation-duration:13.1s;animation-delay:-6.1s">
+<text class="mono" x="831" y="-418" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="831" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="831" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.23">2</text>
+<text class="mono" x="831" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.34">B</text>
+<text class="mono" x="831" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.45">0</text>
+<text class="mono" x="831" y="-238" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="831" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="831" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="831" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="831" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.29">C</text>
+<text class="mono" x="831" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.34">7</text>
+<text class="mono" x="831" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+<text class="mono" x="831" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.45">A</text>
+<text class="mono" x="831" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.51">8</text>
+<text class="mono" x="831" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+<text class="mono" x="831" y="14" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="831" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="831" y="140" font-size="14" fill="#22c55e" fill-opacity="0.23">2</text>
+<text class="mono" x="831" y="158" font-size="14" fill="#22c55e" fill-opacity="0.34">B</text>
+<text class="mono" x="831" y="176" font-size="14" fill="#22c55e" fill-opacity="0.45">0</text>
+<text class="mono" x="831" y="194" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="831" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="831" y="302" font-size="14" fill="#22c55e" fill-opacity="0.17">C</text>
+<text class="mono" x="831" y="320" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="831" y="338" font-size="14" fill="#22c55e" fill-opacity="0.29">C</text>
+<text class="mono" x="831" y="356" font-size="14" fill="#22c55e" fill-opacity="0.34">7</text>
+<text class="mono" x="831" y="374" font-size="14" fill="#22c55e" fill-opacity="0.4">D</text>
+<text class="mono" x="831" y="392" font-size="14" fill="#22c55e" fill-opacity="0.45">A</text>
+<text class="mono" x="831" y="410" font-size="14" fill="#22c55e" fill-opacity="0.51">8</text>
+<text class="mono" x="831" y="428" font-size="14" fill="#22c55e" fill-opacity="0.56">8</text>
+</g>
+<g class="col" style="animation-duration:18.5s;animation-delay:-15.7s">
+<text class="mono" x="867" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="867" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.55">2</text>
+<text class="mono" x="867" y="-382" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="867" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="867" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.16">5</text>
+<text class="mono" x="867" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="867" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.25">C</text>
+<text class="mono" x="867" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="867" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.33">B</text>
+<text class="mono" x="867" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="867" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.42">7</text>
+<text class="mono" x="867" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.46">E</text>
+<text class="mono" x="867" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.5">D</text>
+<text class="mono" x="867" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.54">D</text>
+<text class="mono" x="867" y="14" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="867" y="32" font-size="14" fill="#22c55e" fill-opacity="0.55">2</text>
+<text class="mono" x="867" y="50" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="867" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="867" y="266" font-size="14" fill="#22c55e" fill-opacity="0.16">5</text>
+<text class="mono" x="867" y="284" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="867" y="302" font-size="14" fill="#22c55e" fill-opacity="0.25">C</text>
+<text class="mono" x="867" y="320" font-size="14" fill="#22c55e" fill-opacity="0.29">A</text>
+<text class="mono" x="867" y="338" font-size="14" fill="#22c55e" fill-opacity="0.33">B</text>
+<text class="mono" x="867" y="356" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="867" y="374" font-size="14" fill="#22c55e" fill-opacity="0.42">7</text>
+<text class="mono" x="867" y="392" font-size="14" fill="#22c55e" fill-opacity="0.46">E</text>
+<text class="mono" x="867" y="410" font-size="14" fill="#22c55e" fill-opacity="0.5">D</text>
+<text class="mono" x="867" y="428" font-size="14" fill="#22c55e" fill-opacity="0.54">D</text>
+</g>
+<g class="col" style="animation-duration:14.2s;animation-delay:-3.0s">
+<text class="mono" x="885" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="885" y="-400" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="885" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="885" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="885" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.2">6</text>
+<text class="mono" x="885" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.25">A</text>
+<text class="mono" x="885" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="885" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.33">A</text>
+<text class="mono" x="885" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.37">E</text>
+<text class="mono" x="885" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.42">D</text>
+<text class="mono" x="885" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="885" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="885" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.54">6</text>
+<text class="mono" x="885" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.59">8</text>
+<text class="mono" x="885" y="-22" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="885" y="14" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="885" y="32" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="885" y="194" font-size="14" fill="#22c55e" fill-opacity="0.12">6</text>
+<text class="mono" x="885" y="212" font-size="14" fill="#22c55e" fill-opacity="0.16">9</text>
+<text class="mono" x="885" y="230" font-size="14" fill="#22c55e" fill-opacity="0.2">6</text>
+<text class="mono" x="885" y="248" font-size="14" fill="#22c55e" fill-opacity="0.25">A</text>
+<text class="mono" x="885" y="266" font-size="14" fill="#22c55e" fill-opacity="0.29">4</text>
+<text class="mono" x="885" y="284" font-size="14" fill="#22c55e" fill-opacity="0.33">A</text>
+<text class="mono" x="885" y="302" font-size="14" fill="#22c55e" fill-opacity="0.37">E</text>
+<text class="mono" x="885" y="320" font-size="14" fill="#22c55e" fill-opacity="0.42">D</text>
+<text class="mono" x="885" y="338" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="885" y="356" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="885" y="374" font-size="14" fill="#22c55e" fill-opacity="0.54">6</text>
+<text class="mono" x="885" y="392" font-size="14" fill="#22c55e" fill-opacity="0.59">8</text>
+<text class="mono" x="885" y="410" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+</g>
+<g class="col" style="animation-duration:20.1s;animation-delay:-0.5s">
+<text class="mono" x="903" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="903" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.2">D</text>
+<text class="mono" x="903" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="903" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.36">E</text>
+<text class="mono" x="903" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.43">5</text>
+<text class="mono" x="903" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.51">E</text>
+<text class="mono" x="903" y="-166" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+<text class="mono" x="903" y="158" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="903" y="176" font-size="14" fill="#22c55e" fill-opacity="0.2">D</text>
+<text class="mono" x="903" y="194" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="903" y="212" font-size="14" fill="#22c55e" fill-opacity="0.36">E</text>
+<text class="mono" x="903" y="230" font-size="14" fill="#22c55e" fill-opacity="0.43">5</text>
+<text class="mono" x="903" y="248" font-size="14" fill="#22c55e" fill-opacity="0.51">E</text>
+<text class="mono" x="903" y="266" font-size="14" fill="#d9ffe6" fill-opacity="0.95">1</text>
+</g>
+<g class="col" style="animation-duration:17.1s;animation-delay:-12.1s">
+<text class="mono" x="921" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="921" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="921" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.28">9</text>
+<text class="mono" x="921" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.36">9</text>
+<text class="mono" x="921" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="921" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="921" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="921" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="921" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.16">0</text>
+<text class="mono" x="921" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="921" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="921" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.29">8</text>
+<text class="mono" x="921" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.33">F</text>
+<text class="mono" x="921" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="921" y="140" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="921" y="158" font-size="14" fill="#22c55e" fill-opacity="0.28">9</text>
+<text class="mono" x="921" y="176" font-size="14" fill="#22c55e" fill-opacity="0.36">9</text>
+<text class="mono" x="921" y="194" font-size="14" fill="#22c55e" fill-opacity="0.43">F</text>
+<text class="mono" x="921" y="212" font-size="14" fill="#22c55e" fill-opacity="0.51">B</text>
+<text class="mono" x="921" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="921" y="338" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="921" y="356" font-size="14" fill="#22c55e" fill-opacity="0.16">0</text>
+<text class="mono" x="921" y="374" font-size="14" fill="#22c55e" fill-opacity="0.2">8</text>
+<text class="mono" x="921" y="392" font-size="14" fill="#22c55e" fill-opacity="0.25">B</text>
+<text class="mono" x="921" y="410" font-size="14" fill="#22c55e" fill-opacity="0.29">8</text>
+<text class="mono" x="921" y="428" font-size="14" fill="#22c55e" fill-opacity="0.33">F</text>
+</g>
+<g class="col" style="animation-duration:19.4s;animation-delay:-5.6s">
+<text class="mono" x="939" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="939" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.21">A</text>
+<text class="mono" x="939" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="939" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.3">D</text>
+<text class="mono" x="939" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="939" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="939" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.44">6</text>
+<text class="mono" x="939" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.49">9</text>
+<text class="mono" x="939" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.53">0</text>
+<text class="mono" x="939" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.58">9</text>
+<text class="mono" x="939" y="-238" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="939" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="939" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.2">F</text>
+<text class="mono" x="939" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="939" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="939" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.43">7</text>
+<text class="mono" x="939" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.51">2</text>
+<text class="mono" x="939" y="-40" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="939" y="14" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="939" y="32" font-size="14" fill="#22c55e" fill-opacity="0.21">A</text>
+<text class="mono" x="939" y="50" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="939" y="68" font-size="14" fill="#22c55e" fill-opacity="0.3">D</text>
+<text class="mono" x="939" y="86" font-size="14" fill="#22c55e" fill-opacity="0.35">B</text>
+<text class="mono" x="939" y="104" font-size="14" fill="#22c55e" fill-opacity="0.4">5</text>
+<text class="mono" x="939" y="122" font-size="14" fill="#22c55e" fill-opacity="0.44">6</text>
+<text class="mono" x="939" y="140" font-size="14" fill="#22c55e" fill-opacity="0.49">9</text>
+<text class="mono" x="939" y="158" font-size="14" fill="#22c55e" fill-opacity="0.53">0</text>
+<text class="mono" x="939" y="176" font-size="14" fill="#22c55e" fill-opacity="0.58">9</text>
+<text class="mono" x="939" y="194" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="939" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="939" y="302" font-size="14" fill="#22c55e" fill-opacity="0.2">F</text>
+<text class="mono" x="939" y="320" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="939" y="338" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="939" y="356" font-size="14" fill="#22c55e" fill-opacity="0.43">7</text>
+<text class="mono" x="939" y="374" font-size="14" fill="#22c55e" fill-opacity="0.51">2</text>
+<text class="mono" x="939" y="392" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+</g>
+<g class="col" style="animation-duration:9.5s;animation-delay:-6.4s">
+<text class="mono" x="957" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">9</text>
+<text class="mono" x="957" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="957" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.34">6</text>
+<text class="mono" x="957" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.45">D</text>
+<text class="mono" x="957" y="-238" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="957" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="957" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">9</text>
+<text class="mono" x="957" y="140" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="957" y="158" font-size="14" fill="#22c55e" fill-opacity="0.34">6</text>
+<text class="mono" x="957" y="176" font-size="14" fill="#22c55e" fill-opacity="0.45">D</text>
+<text class="mono" x="957" y="194" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="957" y="428" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+</g>
+<g class="col" style="animation-duration:13.7s;animation-delay:-3.8s">
+<text class="mono" x="975" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.32">5</text>
+<text class="mono" x="975" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.37">6</text>
+<text class="mono" x="975" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.42">0</text>
+<text class="mono" x="975" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.47">E</text>
+<text class="mono" x="975" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.52">9</text>
+<text class="mono" x="975" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.57">4</text>
+<text class="mono" x="975" y="-310" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="975" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="975" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.21">8</text>
+<text class="mono" x="975" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.3">A</text>
+<text class="mono" x="975" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="975" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.49">F</text>
+<text class="mono" x="975" y="-148" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="975" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="975" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.2">5</text>
+<text class="mono" x="975" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.28">4</text>
+<text class="mono" x="975" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="975" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.43">A</text>
+<text class="mono" x="975" y="14" font-size="14" fill="#22c55e" fill-opacity="0.32">5</text>
+<text class="mono" x="975" y="32" font-size="14" fill="#22c55e" fill-opacity="0.37">6</text>
+<text class="mono" x="975" y="50" font-size="14" fill="#22c55e" fill-opacity="0.42">0</text>
+<text class="mono" x="975" y="68" font-size="14" fill="#22c55e" fill-opacity="0.47">E</text>
+<text class="mono" x="975" y="86" font-size="14" fill="#22c55e" fill-opacity="0.52">9</text>
+<text class="mono" x="975" y="104" font-size="14" fill="#22c55e" fill-opacity="0.57">4</text>
+<text class="mono" x="975" y="122" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="975" y="194" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="975" y="212" font-size="14" fill="#22c55e" fill-opacity="0.21">8</text>
+<text class="mono" x="975" y="230" font-size="14" fill="#22c55e" fill-opacity="0.3">A</text>
+<text class="mono" x="975" y="248" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="975" y="266" font-size="14" fill="#22c55e" fill-opacity="0.49">F</text>
+<text class="mono" x="975" y="284" font-size="14" fill="#d9ffe6" fill-opacity="0.95">5</text>
+<text class="mono" x="975" y="356" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="975" y="374" font-size="14" fill="#22c55e" fill-opacity="0.2">5</text>
+<text class="mono" x="975" y="392" font-size="14" fill="#22c55e" fill-opacity="0.28">4</text>
+<text class="mono" x="975" y="410" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="975" y="428" font-size="14" fill="#22c55e" fill-opacity="0.43">A</text>
+</g>
+<g class="col" style="animation-duration:9.6s;animation-delay:-1.2s">
+<text class="mono" x="993" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="993" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="993" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="993" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.36">E</text>
+<text class="mono" x="993" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.43">3</text>
+<text class="mono" x="993" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.51">E</text>
+<text class="mono" x="993" y="-238" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="993" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="993" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.17">5</text>
+<text class="mono" x="993" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.23">C</text>
+<text class="mono" x="993" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="993" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.34">2</text>
+<text class="mono" x="993" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="993" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.45">F</text>
+<text class="mono" x="993" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.51">0</text>
+<text class="mono" x="993" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.56">5</text>
+<text class="mono" x="993" y="86" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="993" y="104" font-size="14" fill="#22c55e" fill-opacity="0.2">A</text>
+<text class="mono" x="993" y="122" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="993" y="140" font-size="14" fill="#22c55e" fill-opacity="0.36">E</text>
+<text class="mono" x="993" y="158" font-size="14" fill="#22c55e" fill-opacity="0.43">3</text>
+<text class="mono" x="993" y="176" font-size="14" fill="#22c55e" fill-opacity="0.51">E</text>
+<text class="mono" x="993" y="194" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="993" y="284" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="993" y="302" font-size="14" fill="#22c55e" fill-opacity="0.17">5</text>
+<text class="mono" x="993" y="320" font-size="14" fill="#22c55e" fill-opacity="0.23">C</text>
+<text class="mono" x="993" y="338" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="993" y="356" font-size="14" fill="#22c55e" fill-opacity="0.34">2</text>
+<text class="mono" x="993" y="374" font-size="14" fill="#22c55e" fill-opacity="0.4">1</text>
+<text class="mono" x="993" y="392" font-size="14" fill="#22c55e" fill-opacity="0.45">F</text>
+<text class="mono" x="993" y="410" font-size="14" fill="#22c55e" fill-opacity="0.51">0</text>
+<text class="mono" x="993" y="428" font-size="14" fill="#22c55e" fill-opacity="0.56">5</text>
+</g>
+<g class="col" style="animation-duration:11.1s;animation-delay:-0.7s">
+<text class="mono" x="1011" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="1011" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.4">6</text>
+<text class="mono" x="1011" y="-382" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="1011" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1011" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.16">4</text>
+<text class="mono" x="1011" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.2">0</text>
+<text class="mono" x="1011" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.25">3</text>
+<text class="mono" x="1011" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="1011" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.33">5</text>
+<text class="mono" x="1011" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="1011" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="1011" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="1011" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="1011" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+<text class="mono" x="1011" y="14" font-size="14" fill="#22c55e" fill-opacity="0.26">A</text>
+<text class="mono" x="1011" y="32" font-size="14" fill="#22c55e" fill-opacity="0.4">6</text>
+<text class="mono" x="1011" y="50" font-size="14" fill="#d9ffe6" fill-opacity="0.95">4</text>
+<text class="mono" x="1011" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1011" y="266" font-size="14" fill="#22c55e" fill-opacity="0.16">4</text>
+<text class="mono" x="1011" y="284" font-size="14" fill="#22c55e" fill-opacity="0.2">0</text>
+<text class="mono" x="1011" y="302" font-size="14" fill="#22c55e" fill-opacity="0.25">3</text>
+<text class="mono" x="1011" y="320" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="1011" y="338" font-size="14" fill="#22c55e" fill-opacity="0.33">5</text>
+<text class="mono" x="1011" y="356" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="1011" y="374" font-size="14" fill="#22c55e" fill-opacity="0.42">F</text>
+<text class="mono" x="1011" y="392" font-size="14" fill="#22c55e" fill-opacity="0.46">2</text>
+<text class="mono" x="1011" y="410" font-size="14" fill="#22c55e" fill-opacity="0.5">7</text>
+<text class="mono" x="1011" y="428" font-size="14" fill="#22c55e" fill-opacity="0.54">7</text>
+</g>
+<g class="col" style="animation-duration:18.6s;animation-delay:-16.3s">
+<text class="mono" x="1029" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1029" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.2">B</text>
+<text class="mono" x="1029" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="1029" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="1029" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.43">C</text>
+<text class="mono" x="1029" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="1029" y="-238" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="1029" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1029" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.18">C</text>
+<text class="mono" x="1029" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.24">3</text>
+<text class="mono" x="1029" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="1029" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="1029" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.43">9</text>
+<text class="mono" x="1029" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.49">3</text>
+<text class="mono" x="1029" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.55">4</text>
+<text class="mono" x="1029" y="86" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1029" y="104" font-size="14" fill="#22c55e" fill-opacity="0.2">B</text>
+<text class="mono" x="1029" y="122" font-size="14" fill="#22c55e" fill-opacity="0.28">6</text>
+<text class="mono" x="1029" y="140" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="1029" y="158" font-size="14" fill="#22c55e" fill-opacity="0.43">C</text>
+<text class="mono" x="1029" y="176" font-size="14" fill="#22c55e" fill-opacity="0.51">5</text>
+<text class="mono" x="1029" y="194" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="1029" y="302" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1029" y="320" font-size="14" fill="#22c55e" fill-opacity="0.18">C</text>
+<text class="mono" x="1029" y="338" font-size="14" fill="#22c55e" fill-opacity="0.24">3</text>
+<text class="mono" x="1029" y="356" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="1029" y="374" font-size="14" fill="#22c55e" fill-opacity="0.36">8</text>
+<text class="mono" x="1029" y="392" font-size="14" fill="#22c55e" fill-opacity="0.43">9</text>
+<text class="mono" x="1029" y="410" font-size="14" fill="#22c55e" fill-opacity="0.49">3</text>
+<text class="mono" x="1029" y="428" font-size="14" fill="#22c55e" fill-opacity="0.55">4</text>
+</g>
+<g class="col" style="animation-duration:9.8s;animation-delay:-4.3s">
+<text class="mono" x="1047" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="1047" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.21">2</text>
+<text class="mono" x="1047" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.3">1</text>
+<text class="mono" x="1047" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.4">9</text>
+<text class="mono" x="1047" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.49">6</text>
+<text class="mono" x="1047" y="-274" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="1047" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="1047" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="1047" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="1047" y="-130" font-size="14" fill="#d9ffe6" fill-opacity="0.95">0</text>
+<text class="mono" x="1047" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="1047" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.17">4</text>
+<text class="mono" x="1047" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.23">B</text>
+<text class="mono" x="1047" y="68" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="1047" y="86" font-size="14" fill="#22c55e" fill-opacity="0.21">2</text>
+<text class="mono" x="1047" y="104" font-size="14" fill="#22c55e" fill-opacity="0.3">1</text>
+<text class="mono" x="1047" y="122" font-size="14" fill="#22c55e" fill-opacity="0.4">9</text>
+<text class="mono" x="1047" y="140" font-size="14" fill="#22c55e" fill-opacity="0.49">6</text>
+<text class="mono" x="1047" y="158" font-size="14" fill="#d9ffe6" fill-opacity="0.95">F</text>
+<text class="mono" x="1047" y="248" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="1047" y="266" font-size="14" fill="#22c55e" fill-opacity="0.26">6</text>
+<text class="mono" x="1047" y="284" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="1047" y="302" font-size="14" fill="#d9ffe6" fill-opacity="0.95">0</text>
+<text class="mono" x="1047" y="392" font-size="14" fill="#22c55e" fill-opacity="0.12">7</text>
+<text class="mono" x="1047" y="410" font-size="14" fill="#22c55e" fill-opacity="0.17">4</text>
+<text class="mono" x="1047" y="428" font-size="14" fill="#22c55e" fill-opacity="0.23">B</text>
+</g>
+<g class="col" style="animation-duration:15.5s;animation-delay:-4.7s">
+<text class="mono" x="1065" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="1065" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.16">5</text>
+<text class="mono" x="1065" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.2">C</text>
+<text class="mono" x="1065" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.25">1</text>
+<text class="mono" x="1065" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.29">2</text>
+<text class="mono" x="1065" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.33">E</text>
+<text class="mono" x="1065" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.37">5</text>
+<text class="mono" x="1065" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+<text class="mono" x="1065" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.46">9</text>
+<text class="mono" x="1065" y="-148" font-size="14" fill="#22c55e" fill-opacity="0.5">5</text>
+<text class="mono" x="1065" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.54">5</text>
+<text class="mono" x="1065" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.59">3</text>
+<text class="mono" x="1065" y="-94" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="1065" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">4</text>
+<text class="mono" x="1065" y="140" font-size="14" fill="#22c55e" fill-opacity="0.16">5</text>
+<text class="mono" x="1065" y="158" font-size="14" fill="#22c55e" fill-opacity="0.2">C</text>
+<text class="mono" x="1065" y="176" font-size="14" fill="#22c55e" fill-opacity="0.25">1</text>
+<text class="mono" x="1065" y="194" font-size="14" fill="#22c55e" fill-opacity="0.29">2</text>
+<text class="mono" x="1065" y="212" font-size="14" fill="#22c55e" fill-opacity="0.33">E</text>
+<text class="mono" x="1065" y="230" font-size="14" fill="#22c55e" fill-opacity="0.37">5</text>
+<text class="mono" x="1065" y="248" font-size="14" fill="#22c55e" fill-opacity="0.42">8</text>
+<text class="mono" x="1065" y="266" font-size="14" fill="#22c55e" fill-opacity="0.46">9</text>
+<text class="mono" x="1065" y="284" font-size="14" fill="#22c55e" fill-opacity="0.5">5</text>
+<text class="mono" x="1065" y="302" font-size="14" fill="#22c55e" fill-opacity="0.54">5</text>
+<text class="mono" x="1065" y="320" font-size="14" fill="#22c55e" fill-opacity="0.59">3</text>
+<text class="mono" x="1065" y="338" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+</g>
+<g class="col" style="animation-duration:20.5s;animation-delay:-11.6s">
+<text class="mono" x="1083" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="1083" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.2">0</text>
+<text class="mono" x="1083" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.28">7</text>
+<text class="mono" x="1083" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.36">9</text>
+<text class="mono" x="1083" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.43">6</text>
+<text class="mono" x="1083" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.51">A</text>
+<text class="mono" x="1083" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="1083" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="1083" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="1083" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+<text class="mono" x="1083" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="1083" y="140" font-size="14" fill="#22c55e" fill-opacity="0.2">0</text>
+<text class="mono" x="1083" y="158" font-size="14" fill="#22c55e" fill-opacity="0.28">7</text>
+<text class="mono" x="1083" y="176" font-size="14" fill="#22c55e" fill-opacity="0.36">9</text>
+<text class="mono" x="1083" y="194" font-size="14" fill="#22c55e" fill-opacity="0.43">6</text>
+<text class="mono" x="1083" y="212" font-size="14" fill="#22c55e" fill-opacity="0.51">A</text>
+<text class="mono" x="1083" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="1083" y="392" font-size="14" fill="#22c55e" fill-opacity="0.12">8</text>
+<text class="mono" x="1083" y="410" font-size="14" fill="#22c55e" fill-opacity="0.17">A</text>
+<text class="mono" x="1083" y="428" font-size="14" fill="#22c55e" fill-opacity="0.21">0</text>
+</g>
+<g class="col" style="animation-duration:16.2s;animation-delay:-5.2s">
+<text class="mono" x="1119" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="1119" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.17">B</text>
+<text class="mono" x="1119" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.22">8</text>
+<text class="mono" x="1119" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.27">9</text>
+<text class="mono" x="1119" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.32">4</text>
+<text class="mono" x="1119" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="1119" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.42">4</text>
+<text class="mono" x="1119" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.47">2</text>
+<text class="mono" x="1119" y="-184" font-size="14" fill="#22c55e" fill-opacity="0.52">3</text>
+<text class="mono" x="1119" y="-166" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="1119" y="-148" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+<text class="mono" x="1119" y="104" font-size="14" fill="#22c55e" fill-opacity="0.12">A</text>
+<text class="mono" x="1119" y="122" font-size="14" fill="#22c55e" fill-opacity="0.17">B</text>
+<text class="mono" x="1119" y="140" font-size="14" fill="#22c55e" fill-opacity="0.22">8</text>
+<text class="mono" x="1119" y="158" font-size="14" fill="#22c55e" fill-opacity="0.27">9</text>
+<text class="mono" x="1119" y="176" font-size="14" fill="#22c55e" fill-opacity="0.32">4</text>
+<text class="mono" x="1119" y="194" font-size="14" fill="#22c55e" fill-opacity="0.37">7</text>
+<text class="mono" x="1119" y="212" font-size="14" fill="#22c55e" fill-opacity="0.42">4</text>
+<text class="mono" x="1119" y="230" font-size="14" fill="#22c55e" fill-opacity="0.47">2</text>
+<text class="mono" x="1119" y="248" font-size="14" fill="#22c55e" fill-opacity="0.52">3</text>
+<text class="mono" x="1119" y="266" font-size="14" fill="#22c55e" fill-opacity="0.57">3</text>
+<text class="mono" x="1119" y="284" font-size="14" fill="#d9ffe6" fill-opacity="0.95">B</text>
+</g>
+<g class="col" style="animation-duration:16.0s;animation-delay:-2.3s">
+<text class="mono" x="1137" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="1137" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.17">D</text>
+<text class="mono" x="1137" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.22">F</text>
+<text class="mono" x="1137" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.27">9</text>
+<text class="mono" x="1137" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.32">1</text>
+<text class="mono" x="1137" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="1137" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.42">A</text>
+<text class="mono" x="1137" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.47">C</text>
+<text class="mono" x="1137" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.52">C</text>
+<text class="mono" x="1137" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.57">4</text>
+<text class="mono" x="1137" y="-220" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="1137" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="1137" y="32" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+<text class="mono" x="1137" y="50" font-size="14" fill="#22c55e" fill-opacity="0.17">D</text>
+<text class="mono" x="1137" y="68" font-size="14" fill="#22c55e" fill-opacity="0.22">F</text>
+<text class="mono" x="1137" y="86" font-size="14" fill="#22c55e" fill-opacity="0.27">9</text>
+<text class="mono" x="1137" y="104" font-size="14" fill="#22c55e" fill-opacity="0.32">1</text>
+<text class="mono" x="1137" y="122" font-size="14" fill="#22c55e" fill-opacity="0.37">3</text>
+<text class="mono" x="1137" y="140" font-size="14" fill="#22c55e" fill-opacity="0.42">A</text>
+<text class="mono" x="1137" y="158" font-size="14" fill="#22c55e" fill-opacity="0.47">C</text>
+<text class="mono" x="1137" y="176" font-size="14" fill="#22c55e" fill-opacity="0.52">C</text>
+<text class="mono" x="1137" y="194" font-size="14" fill="#22c55e" fill-opacity="0.57">4</text>
+<text class="mono" x="1137" y="212" font-size="14" fill="#d9ffe6" fill-opacity="0.95">9</text>
+<text class="mono" x="1137" y="428" font-size="14" fill="#22c55e" fill-opacity="0.12">1</text>
+</g>
+<g class="col" style="animation-duration:17.1s;animation-delay:-7.3s">
+<text class="mono" x="1155" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="1155" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.34">E</text>
+<text class="mono" x="1155" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.4">B</text>
+<text class="mono" x="1155" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.45">4</text>
+<text class="mono" x="1155" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.51">F</text>
+<text class="mono" x="1155" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.56">2</text>
+<text class="mono" x="1155" y="-310" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="1155" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="1155" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.2">6</text>
+<text class="mono" x="1155" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="1155" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="1155" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.43">9</text>
+<text class="mono" x="1155" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.51">6</text>
+<text class="mono" x="1155" y="14" font-size="14" fill="#22c55e" fill-opacity="0.29">7</text>
+<text class="mono" x="1155" y="32" font-size="14" fill="#22c55e" fill-opacity="0.34">E</text>
+<text class="mono" x="1155" y="50" font-size="14" fill="#22c55e" fill-opacity="0.4">B</text>
+<text class="mono" x="1155" y="68" font-size="14" fill="#22c55e" fill-opacity="0.45">4</text>
+<text class="mono" x="1155" y="86" font-size="14" fill="#22c55e" fill-opacity="0.51">F</text>
+<text class="mono" x="1155" y="104" font-size="14" fill="#22c55e" fill-opacity="0.56">2</text>
+<text class="mono" x="1155" y="122" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="1155" y="338" font-size="14" fill="#22c55e" fill-opacity="0.12">C</text>
+<text class="mono" x="1155" y="356" font-size="14" fill="#22c55e" fill-opacity="0.2">6</text>
+<text class="mono" x="1155" y="374" font-size="14" fill="#22c55e" fill-opacity="0.28">1</text>
+<text class="mono" x="1155" y="392" font-size="14" fill="#22c55e" fill-opacity="0.36">B</text>
+<text class="mono" x="1155" y="410" font-size="14" fill="#22c55e" fill-opacity="0.43">9</text>
+<text class="mono" x="1155" y="428" font-size="14" fill="#22c55e" fill-opacity="0.51">6</text>
+</g>
+<g class="col" style="animation-duration:14.7s;animation-delay:-13.7s">
+<text class="mono" x="1191" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="1191" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.53">7</text>
+<text class="mono" x="1191" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.58">C</text>
+<text class="mono" x="1191" y="-364" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="1191" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="1191" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="1191" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.3">B</text>
+<text class="mono" x="1191" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="1191" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.49">0</text>
+<text class="mono" x="1191" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="1191" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1191" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.18">A</text>
+<text class="mono" x="1191" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.24">9</text>
+<text class="mono" x="1191" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="1191" y="-58" font-size="14" fill="#22c55e" fill-opacity="0.36">3</text>
+<text class="mono" x="1191" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.43">7</text>
+<text class="mono" x="1191" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="1191" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.55">C</text>
+<text class="mono" x="1191" y="14" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="1191" y="32" font-size="14" fill="#22c55e" fill-opacity="0.53">7</text>
+<text class="mono" x="1191" y="50" font-size="14" fill="#22c55e" fill-opacity="0.58">C</text>
+<text class="mono" x="1191" y="68" font-size="14" fill="#d9ffe6" fill-opacity="0.95">6</text>
+<text class="mono" x="1191" y="140" font-size="14" fill="#22c55e" fill-opacity="0.12">E</text>
+<text class="mono" x="1191" y="158" font-size="14" fill="#22c55e" fill-opacity="0.21">7</text>
+<text class="mono" x="1191" y="176" font-size="14" fill="#22c55e" fill-opacity="0.3">B</text>
+<text class="mono" x="1191" y="194" font-size="14" fill="#22c55e" fill-opacity="0.4">0</text>
+<text class="mono" x="1191" y="212" font-size="14" fill="#22c55e" fill-opacity="0.49">0</text>
+<text class="mono" x="1191" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="1191" y="302" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1191" y="320" font-size="14" fill="#22c55e" fill-opacity="0.18">A</text>
+<text class="mono" x="1191" y="338" font-size="14" fill="#22c55e" fill-opacity="0.24">9</text>
+<text class="mono" x="1191" y="356" font-size="14" fill="#22c55e" fill-opacity="0.3">0</text>
+<text class="mono" x="1191" y="374" font-size="14" fill="#22c55e" fill-opacity="0.36">3</text>
+<text class="mono" x="1191" y="392" font-size="14" fill="#22c55e" fill-opacity="0.43">7</text>
+<text class="mono" x="1191" y="410" font-size="14" fill="#22c55e" fill-opacity="0.49">1</text>
+<text class="mono" x="1191" y="428" font-size="14" fill="#22c55e" fill-opacity="0.55">C</text>
+</g>
+<g class="col" style="animation-duration:12.6s;animation-delay:-0.7s">
+<text class="mono" x="1209" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1209" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.19">6</text>
+<text class="mono" x="1209" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.26">0</text>
+<text class="mono" x="1209" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="1209" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="1209" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="1209" y="-202" font-size="14" fill="#22c55e" fill-opacity="0.53">8</text>
+<text class="mono" x="1209" y="-184" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="1209" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="1209" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+<text class="mono" x="1209" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1209" y="140" font-size="14" fill="#22c55e" fill-opacity="0.19">6</text>
+<text class="mono" x="1209" y="158" font-size="14" fill="#22c55e" fill-opacity="0.26">0</text>
+<text class="mono" x="1209" y="176" font-size="14" fill="#22c55e" fill-opacity="0.33">3</text>
+<text class="mono" x="1209" y="194" font-size="14" fill="#22c55e" fill-opacity="0.4">3</text>
+<text class="mono" x="1209" y="212" font-size="14" fill="#22c55e" fill-opacity="0.46">8</text>
+<text class="mono" x="1209" y="230" font-size="14" fill="#22c55e" fill-opacity="0.53">8</text>
+<text class="mono" x="1209" y="248" font-size="14" fill="#d9ffe6" fill-opacity="0.95">8</text>
+<text class="mono" x="1209" y="410" font-size="14" fill="#22c55e" fill-opacity="0.12">B</text>
+<text class="mono" x="1209" y="428" font-size="14" fill="#22c55e" fill-opacity="0.17">F</text>
+</g>
+<g class="col" style="animation-duration:18.3s;animation-delay:-11.6s">
+<text class="mono" x="1227" y="-418" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="1227" y="-400" font-size="14" fill="#22c55e" fill-opacity="0.16">3</text>
+<text class="mono" x="1227" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="1227" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.25">D</text>
+<text class="mono" x="1227" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.29">E</text>
+<text class="mono" x="1227" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.33">2</text>
+<text class="mono" x="1227" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+<text class="mono" x="1227" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.42">C</text>
+<text class="mono" x="1227" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="1227" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.5">4</text>
+<text class="mono" x="1227" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.54">B</text>
+<text class="mono" x="1227" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.59">2</text>
+<text class="mono" x="1227" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="1227" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="1227" y="14" font-size="14" fill="#22c55e" fill-opacity="0.12">3</text>
+<text class="mono" x="1227" y="32" font-size="14" fill="#22c55e" fill-opacity="0.16">3</text>
+<text class="mono" x="1227" y="50" font-size="14" fill="#22c55e" fill-opacity="0.2">4</text>
+<text class="mono" x="1227" y="68" font-size="14" fill="#22c55e" fill-opacity="0.25">D</text>
+<text class="mono" x="1227" y="86" font-size="14" fill="#22c55e" fill-opacity="0.29">E</text>
+<text class="mono" x="1227" y="104" font-size="14" fill="#22c55e" fill-opacity="0.33">2</text>
+<text class="mono" x="1227" y="122" font-size="14" fill="#22c55e" fill-opacity="0.37">2</text>
+<text class="mono" x="1227" y="140" font-size="14" fill="#22c55e" fill-opacity="0.42">C</text>
+<text class="mono" x="1227" y="158" font-size="14" fill="#22c55e" fill-opacity="0.46">6</text>
+<text class="mono" x="1227" y="176" font-size="14" fill="#22c55e" fill-opacity="0.5">4</text>
+<text class="mono" x="1227" y="194" font-size="14" fill="#22c55e" fill-opacity="0.54">B</text>
+<text class="mono" x="1227" y="212" font-size="14" fill="#22c55e" fill-opacity="0.59">2</text>
+<text class="mono" x="1227" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">D</text>
+<text class="mono" x="1227" y="428" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+</g>
+<g class="col" style="animation-duration:12.4s;animation-delay:-11.1s">
+<text class="mono" x="1245" y="-382" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1245" y="-364" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="1245" y="-346" font-size="14" fill="#22c55e" fill-opacity="0.22">6</text>
+<text class="mono" x="1245" y="-328" font-size="14" fill="#22c55e" fill-opacity="0.27">E</text>
+<text class="mono" x="1245" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.32">C</text>
+<text class="mono" x="1245" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.37">A</text>
+<text class="mono" x="1245" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.42">3</text>
+<text class="mono" x="1245" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.47">2</text>
+<text class="mono" x="1245" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.52">7</text>
+<text class="mono" x="1245" y="-220" font-size="14" fill="#22c55e" fill-opacity="0.57">8</text>
+<text class="mono" x="1245" y="-202" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="1245" y="-40" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1245" y="-22" font-size="14" fill="#22c55e" fill-opacity="0.19">C</text>
+<text class="mono" x="1245" y="-4" font-size="14" fill="#22c55e" fill-opacity="0.26">2</text>
+<text class="mono" x="1245" y="50" font-size="14" fill="#22c55e" fill-opacity="0.12">D</text>
+<text class="mono" x="1245" y="68" font-size="14" fill="#22c55e" fill-opacity="0.17">7</text>
+<text class="mono" x="1245" y="86" font-size="14" fill="#22c55e" fill-opacity="0.22">6</text>
+<text class="mono" x="1245" y="104" font-size="14" fill="#22c55e" fill-opacity="0.27">E</text>
+<text class="mono" x="1245" y="122" font-size="14" fill="#22c55e" fill-opacity="0.32">C</text>
+<text class="mono" x="1245" y="140" font-size="14" fill="#22c55e" fill-opacity="0.37">A</text>
+<text class="mono" x="1245" y="158" font-size="14" fill="#22c55e" fill-opacity="0.42">3</text>
+<text class="mono" x="1245" y="176" font-size="14" fill="#22c55e" fill-opacity="0.47">2</text>
+<text class="mono" x="1245" y="194" font-size="14" fill="#22c55e" fill-opacity="0.52">7</text>
+<text class="mono" x="1245" y="212" font-size="14" fill="#22c55e" fill-opacity="0.57">8</text>
+<text class="mono" x="1245" y="230" font-size="14" fill="#d9ffe6" fill-opacity="0.95">3</text>
+<text class="mono" x="1245" y="392" font-size="14" fill="#22c55e" fill-opacity="0.12">5</text>
+<text class="mono" x="1245" y="410" font-size="14" fill="#22c55e" fill-opacity="0.19">C</text>
+<text class="mono" x="1245" y="428" font-size="14" fill="#22c55e" fill-opacity="0.26">2</text>
+</g>
+<g class="col" style="animation-duration:14.9s;animation-delay:-3.6s">
+<text class="mono" x="1263" y="-418" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="1263" y="-310" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="1263" y="-292" font-size="14" fill="#22c55e" fill-opacity="0.21">5</text>
+<text class="mono" x="1263" y="-274" font-size="14" fill="#22c55e" fill-opacity="0.3">2</text>
+<text class="mono" x="1263" y="-256" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="1263" y="-238" font-size="14" fill="#22c55e" fill-opacity="0.49">B</text>
+<text class="mono" x="1263" y="-220" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="1263" y="-130" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="1263" y="-112" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="1263" y="-94" font-size="14" fill="#22c55e" fill-opacity="0.34">3</text>
+<text class="mono" x="1263" y="-76" font-size="14" fill="#22c55e" fill-opacity="0.45">3</text>
+<text class="mono" x="1263" y="-58" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+<text class="mono" x="1263" y="14" font-size="14" fill="#d9ffe6" fill-opacity="0.95">E</text>
+<text class="mono" x="1263" y="122" font-size="14" fill="#22c55e" fill-opacity="0.12">2</text>
+<text class="mono" x="1263" y="140" font-size="14" fill="#22c55e" fill-opacity="0.21">5</text>
+<text class="mono" x="1263" y="158" font-size="14" fill="#22c55e" fill-opacity="0.3">2</text>
+<text class="mono" x="1263" y="176" font-size="14" fill="#22c55e" fill-opacity="0.4">E</text>
+<text class="mono" x="1263" y="194" font-size="14" fill="#22c55e" fill-opacity="0.49">B</text>
+<text class="mono" x="1263" y="212" font-size="14" fill="#d9ffe6" fill-opacity="0.95">2</text>
+<text class="mono" x="1263" y="302" font-size="14" fill="#22c55e" fill-opacity="0.12">F</text>
+<text class="mono" x="1263" y="320" font-size="14" fill="#22c55e" fill-opacity="0.23">1</text>
+<text class="mono" x="1263" y="338" font-size="14" fill="#22c55e" fill-opacity="0.34">3</text>
+<text class="mono" x="1263" y="356" font-size="14" fill="#22c55e" fill-opacity="0.45">3</text>
+<text class="mono" x="1263" y="374" font-size="14" fill="#d9ffe6" fill-opacity="0.95">C</text>
+</g>
+<rect width="1280" height="400" fill="url(#fadeL)"/><rect width="1280" height="400" fill="url(#fadeV)"/>
+<rect width="1280" height="400" fill="url(#crt)"/>
+<g class="beam">
+<rect x="0" y="0" width="1280" height="3" fill="#4ade80" opacity="0.55" filter="url(#beamglow)"/>
+<rect x="0" y="1" width="1280" height="1" fill="#86efac" opacity="0.9"/>
+</g>
+<g transform="translate(1060,200)">
+<path d="M0,-118 L96,-78 L96,8 C96,70 52,108 0,128 C-52,108 -96,70 -96,8 L-96,-78 Z" fill="#06140d" fill-opacity="0.85" stroke="#22c55e" stroke-opacity="0.75" stroke-width="2"/>
+<path d="M0,-98 L78,-66 L78,6 C78,56 43,88 0,106 C-43,88 -78,56 -78,6 L-78,-66 Z" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 6"/>
+<circle cx="0" cy="-10" r="22" fill="none" stroke="#4ade80" stroke-width="3"/>
+<path d="M-9,4 L-14,48 L14,48 L9,4 Z" fill="#4ade80"/>
+<text class="mono" x="0" y="80" font-size="12" fill="#86efac" fill-opacity="0.8" text-anchor="middle" letter-spacing="2">SECURE BY DESIGN</text>
+</g>
+<text class="mono" x="64" y="92" font-size="16" fill="#22c55e">┌──(learner㉿cybersec-roadmap)-[~]</text>
+<text class="mono" x="64" y="116" font-size="16" fill="#22c55e">└─$ <tspan fill="#d1fae5">./roadmap --from beginner --to advanced</tspan><tspan class="cursor" fill="#4ade80"> █</tspan></text>
+<text class="sans" x="61" y="196" font-size="68" font-weight="700" letter-spacing="-2" fill="#f0fdf4">CyberSec <tspan fill="url(#title)">Roadmap</tspan></text>
+<text class="sans" x="64" y="240" font-size="22" fill="#a7c4b5">Free, structured learning paths across every security domain.</text>
+<g transform="translate(64,284)">
+<rect width="112" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">21<tspan fill="#a7c4b5" font-weight="400"> domains</tspan></text>
+</g>
+<g transform="translate(186,284)">
+<rect width="180" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">554<tspan fill="#a7c4b5" font-weight="400"> free resources</tspan></text>
+</g>
+<g transform="translate(376,284)">
+<rect width="106" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">220<tspan fill="#a7c4b5" font-weight="400"> tools</tspan></text>
+</g>
+<g transform="translate(492,284)">
+<rect width="169" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">81<tspan fill="#a7c4b5" font-weight="400"> certifications</tspan></text>
+</g>
+<g transform="translate(671,284)">
+<rect width="110" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">0<tspan fill="#a7c4b5" font-weight="400"> trackers</tspan></text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="399" rx="16" fill="none" stroke="#1f3b2b"/>
+</g></svg>

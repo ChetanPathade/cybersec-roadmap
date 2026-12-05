@@ -1,17 +1,28 @@
-import { Clock, ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Clock } from "lucide-react";
 import { accentStyle } from "@/lib/domainStyles";
 import resources from "../../../data/resources.json";
 import subdomains from "../../../data/subdomains.json";
+import learningPaths from "../../../data/learningPaths.json";
 
 /*
  * The hero's visual is not a stock illustration — it is the product, built from
  * the same data the real domain pages render. Nothing here is invented.
  */
-const SHOWCASE_SLUG = "network-security";
+const SHOWCASE_SLUG = "penetration-testing";
+const SHOWCASE_LABEL = "Offensive Security";
 
 const domain = subdomains.find((d) => d.slug === SHOWCASE_SLUG)!;
 const domainResources = resources.filter((r) => r.subDomain === SHOWCASE_SLUG);
-const beginner = domainResources.filter((r) => r.skillLevel === "beginner").slice(0, 3);
+
+// The first steps of the track's real "Start here" path, in the recommended order.
+const startHere = (learningPaths as Record<string, { beginner?: { steps: { resourceId: string }[] } }>)[
+  SHOWCASE_SLUG
+]?.beginner?.steps ?? [];
+const beginner = startHere
+  .map((step) => domainResources.find((r) => r.id === step.resourceId))
+  .filter((r): r is (typeof domainResources)[number] => Boolean(r))
+  .slice(0, 3);
 
 const counts = {
   beginner: domainResources.filter((r) => r.skillLevel === "beginner").length,
@@ -27,14 +38,19 @@ function duration(minutes: number) {
 
 export function PathPreview() {
   return (
-    <div className="relative accent-scope" style={accentStyle(SHOWCASE_SLUG)}>
+    <Link
+      href={`/domains/${SHOWCASE_SLUG}/#start-here`}
+      aria-label={`${SHOWCASE_LABEL}: start the ${domain.name} track`}
+      className="group relative block rounded-xl accent-scope"
+      style={accentStyle(SHOWCASE_SLUG)}
+    >
       {/* Stacked card behind, to give the panel physical depth. */}
       <div
         aria-hidden="true"
         className="absolute -right-3 -top-3 hidden h-full w-full rounded-xl border border-border bg-surface-raised/60 sm:block"
       />
 
-      <div className="surface-raised bevel relative overflow-hidden">
+      <div className="surface-raised bevel relative overflow-hidden transition-colors group-hover:border-border-strong">
         {/* Accent wash across the top edge */}
         <div
           aria-hidden="true"
@@ -57,7 +73,10 @@ export function PathPreview() {
               style={{ background: "hsl(var(--card-accent))" }}
               aria-hidden="true"
             />
-            <span className="text-sm font-semibold tracking-tight">{domain.name}</span>
+            <span className="text-sm font-semibold tracking-tight">{SHOWCASE_LABEL}</span>
+            <span className="hidden text-xs text-faint-foreground sm:inline">
+              · {domain.name} track
+            </span>
           </div>
           <span className="tabular text-xs text-faint-foreground">
             {domainResources.length} resources
@@ -103,17 +122,18 @@ export function PathPreview() {
                   </span>
                 </div>
               </div>
-              <ExternalLink
-                className="mt-0.5 h-3.5 w-3.5 shrink-0 text-faint-foreground"
-                aria-hidden="true"
-              />
+
             </li>
           ))}
         </ol>
 
         <div className="flex items-center justify-between border-t border-border bg-subtle/50 px-5 py-3">
-          <span className="text-xs text-muted-foreground">
-            Then intermediate, then advanced
+          <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground group-hover:text-foreground">
+            Start this path
+            <ArrowRight
+              className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
           </span>
           <span
             className="rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider"
@@ -126,6 +146,6 @@ export function PathPreview() {
           </span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }

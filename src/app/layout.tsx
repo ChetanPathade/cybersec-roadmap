@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import resourcesData from "../../data/resources.json";
@@ -56,22 +56,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-/*
- * Runs before first paint so the stored or system theme is applied without a flash.
- * Mirrors the read in useDarkMode — keep the storage key in sync with that hook.
- */
-const themeScript = `
-(function() {
-  try {
-    var stored = localStorage.getItem('csr_prefs_theme');
-    var theme = stored ? JSON.parse(stored) : null;
-    if (theme !== 'light' && theme !== 'dark') {
-      theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    }
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-  } catch (e) {}
-})();
-`;
+// Dark-only site: tell the browser so form controls, scrollbars and the mobile address bar match.
+export const viewport: Viewport = {
+  colorScheme: "dark",
+  themeColor: "#050a08",
+};
 
 export default function RootLayout({
   children,
@@ -79,10 +68,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
+    // Dark only: the theme is fixed, so no script or toggle is needed.
+    <html lang="en" className={`dark ${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen bg-background font-sans text-foreground">
         <a
           href="#main"

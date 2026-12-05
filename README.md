@@ -41,6 +41,32 @@ npm run build
 npx serve out
 ```
 
+`npm run build` also runs `scripts/add-csp.mjs`, which adds a per-page Content-Security-Policy
+to every exported page. Always deploy the output of `npm run build`, never a bare `next build`.
+
+## Deploy (free, on Cloudflare Pages)
+
+The site is plain static files, so it can be hosted for free with no bandwidth limit.
+
+1. Push this repository to GitHub.
+2. In the Cloudflare dashboard, open **Workers & Pages → Create → Pages → Connect to Git** and
+   pick the repository.
+3. Use these build settings:
+   - Framework preset: **None**
+   - Build command: `npm run build`
+   - Build output directory: `out`
+   - The Node.js version is read from `.nvmrc`.
+4. Deploy. The site is served at `https://<project-name>.pages.dev` with HTTPS. A custom domain
+   is optional and is the only part that costs money.
+
+Security headers come from `public/_headers`, which Cloudflare applies automatically.
+
+### After the first push
+
+- In the repository's **Settings → Code security**, turn on **Private vulnerability reporting**,
+  **Dependabot alerts** and **Secret scanning**. All three are free for public repositories.
+- In **Settings → Branches**, protect `main` and require the **CI** checks to pass before merging.
+
 ## Project Structure
 
 ```

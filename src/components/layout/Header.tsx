@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, Search, X } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const navItems = [
   { label: "Domains", href: "/domains" },
@@ -81,8 +80,6 @@ export function Header() {
             >
               <Search className="h-4 w-4" aria-hidden="true" />
             </Link>
-
-            <ThemeToggle />
 
             <Link
               href="/quiz"

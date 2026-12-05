@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/add-csp.mjs",
     "start": "next start",
     "lint": "next lint",
     "check-links": "node scripts/check-links.mjs",

@@ -194,7 +194,7 @@ function FeatureRow({
 }) {
   return (
     <div className="reveal grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-      <div className={flip ? "lg:order-2" : undefined}>
+      <div className={flip ? "min-w-0 lg:order-2" : "min-w-0"}>
         <span className="chip">
           <span className="text-primary">{icon}</span>
           <span className="text-muted-foreground">{eyebrow}</span>
@@ -229,7 +229,7 @@ function FeatureRow({
         </Link>
       </div>
 
-      <div className={flip ? "lg:order-1" : undefined}>{visual}</div>
+      <div className={flip ? "min-w-0 lg:order-1" : "min-w-0"}>{visual}</div>
     </div>
   );
 }

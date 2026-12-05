@@ -15,28 +15,28 @@
     --background: 0 0% 100%;
     --surface: 0 0% 100%;
     --surface-raised: 0 0% 100%;
-    --subtle: 220 16% 97%;
-    --foreground: 224 32% 9%;
-    --muted-foreground: 220 10% 40%;
-    --faint-foreground: 220 9% 54%;
+    --subtle: 150 14% 96%;
+    --foreground: 160 30% 8%;
+    --muted-foreground: 160 8% 36%;
+    --faint-foreground: 160 6% 48%;
 
-    --border: 220 14% 90%;
-    --border-strong: 220 14% 80%;
-    --input: 220 14% 90%;
+    --border: 150 12% 89%;
+    --border-strong: 150 10% 78%;
+    --input: 150 12% 89%;
 
-    --primary: 243 75% 56%;
-    --primary-hover: 243 70% 48%;
+    --primary: 142 76% 28%;
+    --primary-hover: 142 80% 22%;
     --primary-foreground: 0 0% 100%;
-    --primary-subtle: 243 100% 97%;
-    --ring: 243 75% 58%;
+    --primary-subtle: 140 70% 95%;
+    --ring: 142 76% 32%;
 
     /* Gradient stops used for accents, never for whole surfaces. */
-    --grad-from: 243 75% 58%;
-    --grad-mid: 262 72% 60%;
-    --grad-to: 190 92% 46%;
+    --grad-from: 142 76% 30%;
+    --grad-mid: 160 84% 28%;
+    --grad-to: 184 90% 30%;
 
-    --beginner: 158 68% 27%;
-    --beginner-bg: 154 62% 95%;
+    --beginner: 199 89% 32%;
+    --beginner-bg: 199 90% 95%;
     --intermediate: 32 84% 32%;
     --intermediate-bg: 44 92% 94%;
     --advanced: 349 68% 42%;
@@ -47,36 +47,41 @@
     --elevation-3: 0 4px 8px hsl(224 32% 12% / 0.05), 0 20px 40px -12px hsl(224 32% 12% / 0.16);
 
     --hairline: 224 32% 12% / 0.06;
+
+    /* Hero code rain and scan beam. */
+    --rain: 142 70% 32%;
+    --rain-head: 142 60% 22%;
+    --scan: 142 76% 36%;
     --radius: 0.75rem;
   }
 
   .dark {
     color-scheme: dark;
 
-    --background: 228 24% 5%;
-    --surface: 227 22% 8%;
-    --surface-raised: 226 20% 11%;
-    --subtle: 226 20% 13%;
-    --foreground: 210 30% 97%;
-    --muted-foreground: 218 14% 68%;
-    --faint-foreground: 218 12% 54%;
+    --background: 150 30% 3%;
+    --surface: 152 22% 6%;
+    --surface-raised: 152 18% 9%;
+    --subtle: 152 16% 11%;
+    --foreground: 120 20% 95%;
+    --muted-foreground: 140 10% 68%;
+    --faint-foreground: 140 8% 52%;
 
-    --border: 224 18% 17%;
-    --border-strong: 224 16% 26%;
-    --input: 224 18% 17%;
+    --border: 150 18% 14%;
+    --border-strong: 150 16% 23%;
+    --input: 150 18% 14%;
 
-    --primary: 243 90% 72%;
-    --primary-hover: 243 95% 78%;
-    --primary-foreground: 228 24% 6%;
-    --primary-subtle: 243 60% 16%;
-    --ring: 243 90% 72%;
+    --primary: 142 80% 55%;
+    --primary-hover: 142 90% 64%;
+    --primary-foreground: 150 30% 4%;
+    --primary-subtle: 142 50% 11%;
+    --ring: 142 80% 55%;
 
-    --grad-from: 243 90% 72%;
-    --grad-mid: 268 85% 72%;
-    --grad-to: 187 92% 58%;
+    --grad-from: 142 80% 55%;
+    --grad-mid: 158 80% 50%;
+    --grad-to: 184 92% 55%;
 
-    --beginner: 152 60% 62%;
-    --beginner-bg: 156 45% 12%;
+    --beginner: 195 85% 64%;
+    --beginner-bg: 198 50% 12%;
     --intermediate: 40 88% 64%;
     --intermediate-bg: 36 50% 12%;
     --advanced: 352 82% 70%;
@@ -85,6 +90,10 @@
     --elevation-1: 0 1px 2px hsl(0 0% 0% / 0.4);
     --elevation-2: 0 4px 16px -4px hsl(0 0% 0% / 0.5);
     --elevation-3: 0 12px 40px -12px hsl(0 0% 0% / 0.7);
+
+    --rain: 142 85% 50%;
+    --rain-head: 120 100% 88%;
+    --scan: 142 90% 58%;
 
     --hairline: 0 0% 100% / 0.07;
   }
@@ -310,6 +319,72 @@
       transparent 70%
     );
   }
+
+  /*
+    Hero code rain. On phones the text spans the full width, so the rain stays evenly faint.
+    From lg up, it is quiet behind the headline (left) and fuller on the right.
+  */
+  .hero-rain {
+    opacity: 0.55;
+    mask-image: linear-gradient(rgb(0 0 0 / 0.32), rgb(0 0 0 / 0.32));
+    -webkit-mask-image: linear-gradient(rgb(0 0 0 / 0.32), rgb(0 0 0 / 0.32));
+  }
+
+  @media (min-width: 1024px) {
+    .hero-rain {
+      mask-image: linear-gradient(to right, rgb(0 0 0 / 0.18) 0%, rgb(0 0 0 / 0.3) 45%, #000 78%);
+      -webkit-mask-image: linear-gradient(to right, rgb(0 0 0 / 0.18) 0%, rgb(0 0 0 / 0.3) 45%, #000 78%);
+    }
+  }
+
+  /*
+    Scan beam: one thin glowing line sweeping top to bottom.
+    The element fills the hero and the line is drawn on its bottom edge, so translating
+    it from -100% to 0 moves the line from the top edge to the bottom edge using only
+    transform (no layout work per frame).
+  */
+  .scan-beam {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    transform: translateY(-100%);
+  }
+
+  .scan-beam::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 1px;
+    background: hsl(var(--scan) / 0.9);
+    box-shadow: 0 0 8px 1px hsl(var(--scan) / 0.45);
+  }
+
+  /* Faint CRT-style horizontal lines over the hero. */
+  .scanlines {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      hsl(var(--foreground) / 0.025) 0px,
+      hsl(var(--foreground) / 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  }
+}
+
+@keyframes scan-sweep {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scan-beam {
+    animation: scan-sweep 12s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scan-beam { display: none; }
 }
 
 @layer utilities {

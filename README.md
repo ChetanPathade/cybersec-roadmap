@@ -4,6 +4,8 @@
 
 **A free, structured path through every cybersecurity domain, from your first Linux command to AI red teaming.**
 
+### [Open the live site →](https://cybersec-roadmap-1sx.pages.dev)
+
 [![CI](https://github.com/ChetanPathade/cybersec-roadmap/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanPathade/cybersec-roadmap/actions/workflows/ci.yml)
 [![Link check](https://github.com/ChetanPathade/cybersec-roadmap/actions/workflows/link-check.yml/badge.svg)](https://github.com/ChetanPathade/cybersec-roadmap/actions/workflows/link-check.yml)
 [![Secrets: gitleaks](https://img.shields.io/badge/secrets-gitleaks%20clean-2ea043?logo=git&logoColor=white)](.github/workflows/ci.yml)

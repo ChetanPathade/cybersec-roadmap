@@ -32,11 +32,12 @@ type PathFile = Record<
   Partial<Record<SkillLevel, { intro: string; steps: { resourceId: string; why: string }[] }>>
 >;
 
-/* Issues link for "report a broken link", shown only once author.json holds a real repository. */
-const reportUrl =
+/* GitHub issue forms (.github/ISSUE_TEMPLATE), linked only once author.json holds a real repository. */
+const issuesUrl =
   authorData.githubUrl && !/your[-_]/i.test(authorData.githubUrl)
     ? `${authorData.githubUrl.replace(/\/$/, "")}/issues/new`
     : null;
+const reportUrl = issuesUrl ? `${issuesUrl}?template=2-broken-link.yml` : null;
 
 type Tool = (typeof toolsData)[number] & { group?: string; status?: string };
 
@@ -340,6 +341,28 @@ export default async function DomainDetailPage({
                     </li>
                   ))}
                 </ul>
+              </section>
+            )}
+
+            {issuesUrl && (
+              <section className="reveal surface mt-16 flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <h2 className="text-[15px] font-semibold tracking-tight">
+                    Know a free resource that belongs here?
+                  </h2>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    Suggest it for the {domain.name} track. It takes a minute and needs a GitHub account.
+                  </p>
+                </div>
+                <a
+                  href={`${issuesUrl}?template=1-suggest-resource.yml&track=${encodeURIComponent(domain.name)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg border border-border px-4 text-sm font-medium text-foreground transition-colors duration-150 hover:border-border-strong"
+                >
+                  Suggest a resource
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
               </section>
             )}
 

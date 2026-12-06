@@ -46,6 +46,14 @@ export function Footer() {
               A free, structured route through every cybersecurity domain. No
               paywalls, no sign-up, no gatekeeping.
             </p>
+            <a
+              href={`${authorData.githubUrl.replace(/\/$/, "")}/issues/new/choose`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-block text-sm text-muted-foreground transition-colors duration-150 hover:text-foreground"
+            >
+              Suggest a resource or fix →
+            </a>
           </div>
 
           {columns.map((column) => (

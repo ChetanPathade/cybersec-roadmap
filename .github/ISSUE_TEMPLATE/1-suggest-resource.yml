@@ -1,0 +1,91 @@
+name: Suggest a resource
+description: Recommend a free course, video, lab, book or article for a learning path.
+title: "Resource: "
+labels: ["resource suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Resources must be **free to use** (a free tier or free audit is fine) and
+        about **legal, authorised** security work. One resource per issue, please.
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - "Network Security"
+        - "Penetration Testing"
+        - "Web Application Security"
+        - "Cloud Security"
+        - "Security Operations (SOC)"
+        - "Application Security"
+        - "Digital Forensics"
+        - "Incident Response"
+        - "Malware Analysis"
+        - "Cryptography"
+        - "Governance, Risk & Compliance"
+        - "Identity & Access Management"
+        - "Threat Intelligence"
+        - "Reverse Engineering"
+        - "Red Teaming"
+        - "Blue Teaming"
+        - "Purple Teaming"
+        - "IoT Security"
+        - "Mobile Security"
+        - "DevSecOps"
+        - "AI / GenAI Security"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - "Beginner"
+        - "Intermediate"
+        - "Advanced"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title and author or platform
+      placeholder: "Example: Practical Malware Analysis labs (Michael Sikorski)"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - "Course"
+        - "Video or playlist"
+        - "Hands-on lab or CTF"
+        - "Book"
+        - "Article or guide"
+        - "Tool documentation"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: What will a learner be able to do after it? What does it cover that the track is missing?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is free to use, with no payment needed to get the value described.
+          required: true
+        - label: I am not the author, or I have said so above.
+          required: false

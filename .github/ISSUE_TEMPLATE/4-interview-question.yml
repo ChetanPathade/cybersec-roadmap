@@ -1,0 +1,60 @@
+name: Suggest an interview question or tip
+description: Add a question you were asked, or a tip, to a role on the Interview prep page.
+title: "Interview: "
+labels: ["interview prep"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the kind of question, not confidential details. Do not post questions you agreed
+        to keep private, and do not name the company if that could identify you.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role
+      options:
+        - "SOC Analyst"
+        - "Detection Engineer"
+        - "Penetration Tester"
+        - "Application Security Engineer"
+        - "Cloud Security Engineer"
+        - "GRC Analyst"
+        - "Digital Forensics / DFIR Specialist"
+        - "Threat Intelligence Analyst"
+        - "DevSecOps Engineer"
+        - "Red Team Operator"
+        - "Malware Analyst / Reverse Engineer"
+        - "Security Architect"
+        - "Security Consultant"
+        - "AI / GenAI Security Engineer"
+        - "Identity & Access Management Engineer"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - "Technical question"
+        - "Scenario question"
+        - "Behavioural question"
+        - "Hands-on task"
+        - "Tip"
+        - "Common mistake"
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: Question or tip
+    validations:
+      required: true
+  - type: dropdown
+    id: seniority
+    attributes:
+      label: Seniority it was for
+      options:
+        - "Entry level"
+        - "Mid level"
+        - "Senior"
+        - "Not sure"

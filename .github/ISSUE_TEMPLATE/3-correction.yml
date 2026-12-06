@@ -1,0 +1,32 @@
+name: Report incorrect information
+description: A fact, command, salary, version or description on the site is wrong.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: https://cybersec-roadmap-1sx.pages.dev/...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to official documentation or another reliable source. Corrections without a source take longer to check.
+      placeholder: https://
+    validations:
+      required: true

@@ -6,6 +6,9 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { pageMeta } from "@/lib/site";
 import interviewData from "../../../data/interview.json";
+import authorData from "../../../data/author.json";
+
+const suggestQuestionUrl = `${authorData.githubUrl.replace(/\/$/, "")}/issues/new?template=4-interview-question.yml`;
 
 const title = "Interview prep";
 const description =
@@ -142,16 +145,26 @@ export default function InterviewPage() {
                   </Block>
                 </div>
 
-                <Link
-                  href={`/domains/${role.domainSlug}`}
-                  className="group mt-8 inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
-                >
-                  <span className="link-underline">Learning path</span>
-                  <ArrowRight
-                    className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
+                <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2">
+                  <Link
+                    href={`/domains/${role.domainSlug}`}
+                    className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
+                  >
+                    <span className="link-underline">Learning path</span>
+                    <ArrowRight
+                      className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                  <a
+                    href={`${suggestQuestionUrl}&role=${encodeURIComponent(role.title)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-muted-foreground transition-colors duration-150 hover:text-foreground"
+                  >
+                    Asked something not listed? Add it →
+                  </a>
+                </div>
               </section>
             ))}
           </div>

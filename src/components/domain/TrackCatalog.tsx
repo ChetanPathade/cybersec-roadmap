@@ -151,7 +151,7 @@ function ResourceCard({
           {checked && <span title="Date this link was last checked">Checked {checked}</span>}
           {reportUrl && (
             <a
-              href={`${reportUrl}?title=${encodeURIComponent(`Broken or outdated link: ${resource.title}`)}&body=${encodeURIComponent(`Resource id: ${resource.id}\nURL: ${resource.url}\n\nWhat is wrong:`)}`}
+              href={`${reportUrl}&title=${encodeURIComponent(`Broken link: ${resource.title}`)}&resource-id=${encodeURIComponent(resource.id)}&url=${encodeURIComponent(resource.url)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 hover:text-foreground"

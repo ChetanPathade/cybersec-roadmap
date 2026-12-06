@@ -1,0 +1,39 @@
+name: Report a broken or outdated link
+description: A link is dead, paywalled, moved, or the content is out of date.
+title: "Broken link: "
+labels: ["broken link"]
+body:
+  - type: input
+    id: resource-id
+    attributes:
+      label: Resource id
+      description: Filled in for you when you use the flag icon on the site.
+      placeholder: res-netsec-001
+  - type: input
+    id: url
+    attributes:
+      label: Link that is broken
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        - "Page not found (404) or site down"
+        - "Now behind a paywall or login"
+        - "Moved to a new address"
+        - "Content is outdated"
+        - "Something else"
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement link (if you know one)
+      placeholder: https://
+  - type: textarea
+    id: details
+    attributes:
+      label: Details

@@ -1153,16 +1153,20 @@
       "intro": "By the end you can read basic x86 assembly and navigate a binary in Ghidra.",
       "steps": [
         {
+          "resourceId": "res-re-022",
+          "why": "Spend half an hour watching small C functions turn into assembly before opening any tool."
+        },
+        {
+          "resourceId": "res-re-023",
+          "why": "Learn Ghidra's core views and navigation from the class that ships with it."
+        },
+        {
           "resourceId": "res-re-001",
           "why": "Learn x86 basics and RE tooling in Malware Unicorn's workshop."
         },
         {
-          "resourceId": "res-re-003",
-          "why": "Set up Ghidra and learn its core disassembly views."
-        },
-        {
-          "resourceId": "res-re-002",
-          "why": "Watch LiveOverflow explain binaries and memory from first principles."
+          "resourceId": "res-re-024",
+          "why": "Practise assembly hands-on in the browser, one small challenge at a time."
         },
         {
           "resourceId": "res-re-011",

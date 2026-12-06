@@ -19,7 +19,7 @@
 ┌──(learner㉿cybersec-roadmap)-[~]
 └─$ ./roadmap --from beginner --to advanced
 [+] 21 domains loaded
-[+] 554 free resources indexed        (videos, courses, labs, docs, articles)
+[+] 550+ free resources indexed       (videos, courses, labs, docs, articles)
 [+] 220 tools & repos mapped          (archived / unmaintained repos flagged)
 [+] 81 certifications priced          (8 completely free)
 [+] 107 YouTube channels verified
@@ -41,7 +41,7 @@ genuinely free.
 | | |
 |---|---|
 | **21 learning tracks** | Each split into 3 levels, with a curated "Start here" path (63 in total) |
-| **554 free resources** | Videos, courses, hands-on labs, documentation and articles, filterable by type and topic |
+| **550+ free resources** | Videos, courses, hands-on labs, documentation and articles, filterable by type and topic |
 | **AI / GenAI Security** | The deepest track: 110 resources and 65 tools covering prompt injection, LLM red teaming, guardrails, MCP and agent security |
 | **220 tools & repos** | Grouped by purpose; abandoned or archived projects carry a warning badge |
 | **81 certifications** | Compared by price, format (hands-on vs theory) and difficulty |

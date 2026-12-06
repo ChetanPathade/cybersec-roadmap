@@ -1760,18 +1760,18 @@
 <text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">21<tspan fill="#a7c4b5" font-weight="400"> domains</tspan></text>
 </g>
 <g transform="translate(186,284)">
-<rect width="180" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
-<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">554<tspan fill="#a7c4b5" font-weight="400"> free resources</tspan></text>
+<rect width="190" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
+<text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">550+<tspan fill="#a7c4b5" font-weight="400"> free resources</tspan></text>
 </g>
-<g transform="translate(376,284)">
+<g transform="translate(386,284)">
 <rect width="106" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
 <text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">220<tspan fill="#a7c4b5" font-weight="400"> tools</tspan></text>
 </g>
-<g transform="translate(492,284)">
+<g transform="translate(502,284)">
 <rect width="169" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
 <text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">81<tspan fill="#a7c4b5" font-weight="400"> certifications</tspan></text>
 </g>
-<g transform="translate(671,284)">
+<g transform="translate(681,284)">
 <rect width="110" height="34" rx="17" fill="#0b1a12" stroke="#1f3b2b"/>
 <text class="mono" x="16" y="22" font-size="14" fill="#4ade80" font-weight="700">0<tspan fill="#a7c4b5" font-weight="400"> trackers</tspan></text>
 </g>

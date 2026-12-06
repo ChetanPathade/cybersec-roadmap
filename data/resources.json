@@ -11290,5 +11290,68 @@
     "lastVerified": "2026-12-06",
     "isFlagged": false,
     "topic": "Risk management"
+  },
+  {
+    "id": "res-re-022",
+    "title": "Compiler Explorer (godbolt.org)",
+    "url": "https://godbolt.org/",
+    "type": "lab",
+    "platform": "Compiler Explorer",
+    "subDomain": "reverse-engineering",
+    "skillLevel": "beginner",
+    "description": "Type a few lines of C and see the assembly a real compiler produces, line by line. The quickest way to connect source code to what you will read in a disassembler",
+    "estimatedMinutes": 30,
+    "tags": [
+      "assembly",
+      "x86-64",
+      "compilers",
+      "fundamentals"
+    ],
+    "dateAdded": "2026-12-06",
+    "lastVerified": "2026-12-06",
+    "isFlagged": false,
+    "topic": "Fundamentals & assembly"
+  },
+  {
+    "id": "res-re-023",
+    "title": "Introduction to Ghidra - NSA's official beginner class",
+    "url": "https://github.com/NationalSecurityAgency/ghidra/tree/master/GhidraDocs/GhidraClass/Beginner",
+    "type": "course",
+    "platform": "NSA / Ghidra",
+    "subDomain": "reverse-engineering",
+    "skillLevel": "beginner",
+    "description": "The beginner class that ships with Ghidra: projects, the listing and decompiler views, navigation, renaming and comments, with exercises",
+    "estimatedMinutes": 240,
+    "tags": [
+      "ghidra",
+      "disassembly",
+      "decompiler",
+      "tooling"
+    ],
+    "dateAdded": "2026-12-06",
+    "lastVerified": "2026-12-06",
+    "isFlagged": false,
+    "topic": "Tooling"
+  },
+  {
+    "id": "res-re-024",
+    "title": "Computing 101 - pwn.college",
+    "url": "https://pwn.college/computing-101/",
+    "type": "lab",
+    "platform": "pwn.college (Arizona State University)",
+    "subDomain": "reverse-engineering",
+    "skillLevel": "beginner",
+    "description": "Hands-on, in-browser challenges that start with writing your first assembly program and build up to registers, memory and system calls. Replaces the archived Assembly Crash Course",
+    "estimatedMinutes": 480,
+    "tags": [
+      "assembly",
+      "x86-64",
+      "hands-on",
+      "linux"
+    ],
+    "dateAdded": "2026-12-06",
+    "lastVerified": "2026-12-06",
+    "isFlagged": false,
+    "topic": "Hands-on challenges"
   }
 ]

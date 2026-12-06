@@ -36,7 +36,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Monitor, detect, and respond to security threats in real-time within a Security Operations Center. The front line of defense.",
     domainSlug: "soc",
-    salaryRange: "$75K - $135K",
+    salaryRange: "$80K - $140K",
     salaryUrl: "https://www.glassdoor.com/Salaries/soc-analyst-salary-SRCH_KO0,11.htm",
     roles: [
       { title: "SOC Analyst L1", years: "0-2 years" },
@@ -78,7 +78,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Secure software throughout the development lifecycle. Work with dev teams to find and fix vulnerabilities before deployment.",
     domainSlug: "application-security",
-    salaryRange: "$130K - $195K",
+    salaryRange: "$135K - $200K",
     salaryUrl: "https://www.glassdoor.com/Salaries/application-security-engineer-salary-SRCH_KO0,29.htm",
     roles: [
       { title: "Junior AppSec Engineer", years: "0-2 years" },
@@ -106,7 +106,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Manage governance, risk, and compliance programs. Align security with business objectives and regulatory requirements.",
     domainSlug: "grc",
-    salaryRange: "$90K - $155K",
+    salaryRange: "$90K - $145K",
     salaryUrl: "https://www.glassdoor.com/Salaries/grc-analyst-salary-SRCH_KO0,11.htm",
     roles: [
       { title: "GRC Analyst", years: "0-2 years" },
@@ -134,7 +134,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Collect, analyze, and act on information about cyber threats. Track adversaries and provide actionable intelligence to defenders.",
     domainSlug: "threat-intelligence",
-    salaryRange: "$110K - $190K",
+    salaryRange: "$120K - $190K",
     salaryUrl: "https://www.glassdoor.com/Salaries/threat-intelligence-analyst-salary-SRCH_KO0,27.htm",
     roles: [
       { title: "Junior CTI Analyst", years: "0-2 years" },
@@ -162,8 +162,8 @@ const careerTracks: CareerTrack[] = [
     description:
       "Conduct full-scope adversary simulations. Test detection, response, and resilience of entire organizations against advanced threats. The range shown is Glassdoor's figure for red team leads; the narrower \"red team operator\" title has few reports and skews toward junior and government-contract roles.",
     domainSlug: "red-teaming",
-    salaryRange: "$100K - $195K",
-    salaryUrl: "https://www.glassdoor.com/Salaries/red-team-lead-salary-SRCH_KO0,13.htm",
+    salaryRange: "$130K - $210K",
+    salaryUrl: "https://www.glassdoor.com/Salaries/us-red-team-engineer-salary-SRCH_IL.0,2_IN1_KO3,20.htm",
     roles: [
       { title: "Junior Red Teamer", years: "0-2 years" },
       { title: "Red Team Operator", years: "2-5 years" },
@@ -176,7 +176,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Analyze malicious software to understand behavior, extract IOCs, and develop detections. Deep technical work at the binary level.",
     domainSlug: "malware-analysis",
-    salaryRange: "$95K - $175K",
+    salaryRange: "$90K - $150K",
     salaryUrl: "https://www.glassdoor.com/Salaries/malware-analyst-salary-SRCH_KO0,15.htm",
     roles: [
       { title: "Junior Malware Analyst", years: "0-2 years" },
@@ -190,7 +190,7 @@ const careerTracks: CareerTrack[] = [
     description:
       "Design secure systems and infrastructure from the ground up. Define security strategy, standards, and reference architectures for organizations.",
     domainSlug: "cloud-security",
-    salaryRange: "$170K - $260K",
+    salaryRange: "$185K - $300K",
     salaryUrl: "https://www.glassdoor.com/Salaries/security-architect-salary-SRCH_KO0,18.htm",
     roles: [
       { title: "Security Engineer", years: "0-3 years" },
@@ -240,7 +240,7 @@ export default function CareersPage() {
             <span className="text-gradient">actually leads.</span>
           </>
         }
-        description="Fourteen tracks, each shown as the progression employers tend to hire for. Salary ranges are the US 25th\u201375th percentile total pay on the linked Glassdoor page (self-reported, checked late 2026, rounded) \u2014 they move often, so follow the source link before you treat any figure as a target."
+        description="Fourteen tracks, each shown as the progression employers tend to hire for. Salary ranges are the US 25th\u201375th percentile total pay on the linked Glassdoor page (self-reported, checked Dec 2026, rounded) \u2014 they move often, so follow the source link before you treat any figure as a target."
         meta={[
           { value: String(careerTracks.length), label: "Tracks" },
           { value: "4", label: "Steps each" },

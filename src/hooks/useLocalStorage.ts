@@ -1,70 +1,89 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useCallback, useMemo, useState, useSyncExternalStore } from "react";
 
 /* Fired on the window whenever this hook writes, so every component using the same key stays in step. */
 const SYNC_EVENT = "csr-local-storage";
 
+function subscribe(onChange: () => void) {
+  window.addEventListener("storage", onChange);
+  window.addEventListener(SYNC_EVENT, onChange);
+  return () => {
+    window.removeEventListener("storage", onChange);
+    window.removeEventListener(SYNC_EVENT, onChange);
+  };
+}
+
+function readRaw(key: string): string | null {
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    // Storage can be blocked (private mode, strict cookie settings).
+    return null;
+  }
+}
+
+const noopSubscribe = () => () => {};
+
 export function useLocalStorage<T>(key: string, initialValue: T) {
-  const [storedValue, setStoredValue] = useState<T>(initialValue);
-  const [isHydrated, setIsHydrated] = useState(false);
-  // Keep the initial value stable for removeValue without forcing callers to memoise it.
-  const initialRef = useRef(initialValue);
+  // Keep the initial value stable without forcing callers to memoise it.
+  const [initial] = useState(initialValue);
 
-  useEffect(() => {
-    const read = () => {
-      try {
-        const item = window.localStorage.getItem(key);
-        setStoredValue(item ? (JSON.parse(item) as T) : initialRef.current);
-      } catch (error) {
-        console.warn(`Error reading localStorage key "${key}":`, error);
-      }
-    };
+  // The raw string is the snapshot: strings compare by value, so unchanged storage never re-renders.
+  const raw = useSyncExternalStore(
+    subscribe,
+    () => readRaw(key),
+    () => null
+  );
 
-    read();
-    setIsHydrated(true);
+  // False during the static render and the first client render, true once hydrated.
+  const isHydrated = useSyncExternalStore(
+    noopSubscribe,
+    () => true,
+    () => false
+  );
 
-    const onSync = (event: Event) => {
-      const changedKey =
-        event instanceof StorageEvent ? event.key : (event as CustomEvent<string>).detail;
-      if (changedKey === key || changedKey === null) read();
-    };
-    window.addEventListener("storage", onSync);
-    window.addEventListener(SYNC_EVENT, onSync);
-    return () => {
-      window.removeEventListener("storage", onSync);
-      window.removeEventListener(SYNC_EVENT, onSync);
-    };
-  }, [key]);
+  const value = useMemo<T>(() => {
+    if (raw === null) return initial;
+    try {
+      return JSON.parse(raw) as T;
+    } catch (error) {
+      console.warn(`Error reading localStorage key "${key}":`, error);
+      return initial;
+    }
+  }, [raw, key, initial]);
 
   const setValue = useCallback(
-    (value: T | ((val: T) => T)) => {
-      // Functional updates read the latest state, not a stale closure.
-      setStoredValue((prev) => {
-        const next = value instanceof Function ? value(prev) : value;
+    (next: T | ((current: T) => T)) => {
+      // Functional updates read the latest stored value, not a stale closure.
+      const stored = readRaw(key);
+      let current = initial;
+      if (stored !== null) {
         try {
-          window.localStorage.setItem(key, JSON.stringify(next));
-          queueMicrotask(() =>
-            window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: key }))
-          );
-        } catch (error) {
-          console.warn(`Error setting localStorage key "${key}":`, error);
+          current = JSON.parse(stored) as T;
+        } catch {
+          // Fall back to the initial value.
         }
-        return next;
-      });
+      }
+      const resolved = next instanceof Function ? next(current) : next;
+      try {
+        window.localStorage.setItem(key, JSON.stringify(resolved));
+      } catch (error) {
+        console.warn(`Error setting localStorage key "${key}":`, error);
+      }
+      window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: key }));
     },
-    [key]
+    [key, initial]
   );
 
   const removeValue = useCallback(() => {
     try {
-      setStoredValue(initialRef.current);
       window.localStorage.removeItem(key);
-      window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: key }));
     } catch (error) {
       console.warn(`Error removing localStorage key "${key}":`, error);
     }
+    window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: key }));
   }, [key]);
 
-  return { value: storedValue, setValue, removeValue, isHydrated };
+  return { value, setValue, removeValue, isHydrated };
 }

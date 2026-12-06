@@ -70,6 +70,7 @@ archived, set `"status": "archived"`. If it has had no commits for about 18 mont
 
 ```bash
 npm ci
+npm test              # data integrity: ids, track slugs, URLs, cheat sheet format
 npm run lint
 npx tsc --noEmit
 npm run build

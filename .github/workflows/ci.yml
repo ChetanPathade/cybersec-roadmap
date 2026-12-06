@@ -35,6 +35,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Data integrity tests
+        run: npm test
+
       - name: Build static site (adds per-page CSP)
         run: npm run build
 
@@ -47,10 +50,7 @@ jobs:
           if [ -n "$missing" ]; then echo "Pages without CSP:"; echo "$missing"; exit 1; fi
           test -f out/_headers || { echo "out/_headers missing"; exit 1; }
 
-      # Report-only until the Next.js major upgrade: the open advisories are server-side
-      # and do not apply to a static export. Remove continue-on-error after upgrading.
       - name: Audit production dependencies
-        continue-on-error: true
         run: npm audit --omit=dev --audit-level=high
 
   secrets:

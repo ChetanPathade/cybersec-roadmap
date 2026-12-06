@@ -98,9 +98,8 @@ This is a learning site for security people, so it is held to the same standard 
 No analytics, no cookies, no third-party scripts, no fonts or images loaded from other domains.
 Learning progress is stored in your browser's `localStorage` and never leaves your device.
 
-> **Known and accepted:** the open Dependabot advisories against Next.js 14 affect its *server*
-> runtime, which never runs here because the site ships as plain HTML. The major-version upgrade
-> is tracked and will land with tests.
+Dependencies are audited on every push (`npm audit`, high severity fails the build), and
+Dependabot opens pull requests for updates. Data files are covered by integrity tests (`npm test`).
 
 ---
 
@@ -116,7 +115,7 @@ flowchart LR
     G["Weekly link check"] -. verifies .-> A
 ```
 
-**Stack:** Next.js 14 (App Router, static export) · TypeScript · Tailwind CSS · lucide-react.
+**Stack:** Next.js 16 (App Router, static export) · React 19 · TypeScript · Tailwind CSS · lucide-react.
 Tracks, resources, tools, certifications and channels are all generated from the JSON in [`data/`](data), so adding a resource never requires touching UI code.
 
 ## Run it locally

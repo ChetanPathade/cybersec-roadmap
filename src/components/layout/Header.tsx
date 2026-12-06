@@ -25,17 +25,17 @@ const secondaryItems = [
 
 export function Header() {
   const pathname = usePathname();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  // The menu remembers the page it was opened on, so navigating away closes it without an effect.
+  const [openOn, setOpenOn] = useState<string | null>(null);
+  const isMenuOpen = openOn === pathname;
+  const setIsMenuOpen = (open: boolean) => setOpenOn(open ? pathname : null);
 
-  // Route change and Escape both dismiss the mobile menu.
-  useEffect(() => {
-    setIsMenuOpen(false);
-  }, [pathname]);
+  // Escape also dismisses it.
 
   useEffect(() => {
     if (!isMenuOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setIsMenuOpen(false);
+      if (e.key === "Escape") setOpenOn(null);
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -90,7 +90,7 @@ export function Header() {
 
             <button
               type="button"
-              onClick={() => setIsMenuOpen((open) => !open)}
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label={isMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-nav"

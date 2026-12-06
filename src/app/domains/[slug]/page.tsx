@@ -58,12 +58,13 @@ export function generateStaticParams() {
   return subdomainsData.map((domain) => ({ slug: domain.slug }));
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
-}): Metadata {
-  const domain = subdomainsData.find((d) => d.slug === params.slug);
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const domain = subdomainsData.find((d) => d.slug === slug);
   if (!domain) return { title: "Domain not found" };
   const title = `${domain.name} learning path`;
   return {
@@ -104,16 +105,17 @@ function ToolCard({ tool }: { tool: Tool }) {
   );
 }
 
-export default function DomainDetailPage({
+export default async function DomainDetailPage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const domain = subdomainsData.find((d) => d.slug === params.slug);
+  const { slug } = await params;
+  const domain = subdomainsData.find((d) => d.slug === slug);
   if (!domain) return notFound();
 
   const domainResources: CatalogResource[] = resourcesData
-    .filter((r) => r.subDomain === params.slug)
+    .filter((r) => r.subDomain === slug)
     .map((r) => ({
       id: r.id,
       title: r.title,
@@ -128,21 +130,21 @@ export default function DomainDetailPage({
     }));
   const byId = new Map(domainResources.map((r) => [r.id, r]));
   const startHere: Partial<Record<SkillLevel, StartHereLevel>> = {};
-  for (const [level, path] of Object.entries((learningPathsData as PathFile)[params.slug] ?? {})) {
+  for (const [level, path] of Object.entries((learningPathsData as PathFile)[slug] ?? {})) {
     if (!path) continue;
     const steps = path.steps
       .map((s) => ({ resource: byId.get(s.resourceId), why: s.why }))
       .filter((s): s is { resource: CatalogResource; why: string } => Boolean(s.resource));
     if (steps.length) startHere[level as SkillLevel] = { intro: path.intro, steps };
   }
-  const domainTools: Tool[] = toolsData.filter((t) => t.subDomains.includes(params.slug));
+  const domainTools: Tool[] = toolsData.filter((t) => t.subDomains.includes(slug));
   const toolSections = groupInOrder(
     domainTools,
     (t) => t.group ?? toolCategoryLabel[t.category] ?? t.category,
     [...TOOL_GROUP_ORDER, ...Object.values(toolCategoryLabel)]
   );
   const domainCerts = certificationsData
-    .filter((c) => c.subDomains.includes(params.slug))
+    .filter((c) => c.subDomains.includes(slug))
     // Hands-on credentials first: they evidence skill rather than recall.
     .sort((a, b) => {
       if (a.examFormat === b.examFormat) return a.costUSD - b.costUSD;

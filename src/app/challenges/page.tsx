@@ -30,7 +30,7 @@ const featured = {
     },
     {
       day: 2,
-      task: "Scan your own home or lab network with Nmap (never a network you do not own or have written permission to test). Document every live host and open port, and identify at least three running services.",
+      task: "Scan your own lab network with Nmap, or devices you own on your home network (never ISP-managed equipment, other people's devices, or any network you lack written permission to test). Document every live host and open port, and identify at least three running services.",
     },
     {
       day: 3,
@@ -50,7 +50,7 @@ const featured = {
     },
     {
       day: 7,
-      task: "Capture an hour of your own lab or home DNS traffic and analyse it with tshark or Zeek. List the ten most-queried domains, flag any you cannot explain, and record which device made each unexplained query.",
+      task: "Capture an hour of DNS traffic from your lab (or from your home network, only with the consent of everyone on it) and analyse it with tshark or Zeek. List the ten most-queried domains, flag any you cannot explain, and record which device made each unexplained query.",
     },
     {
       day: 8,
@@ -86,7 +86,7 @@ const featured = {
     },
     {
       day: 16,
-      task: "Analyse flow data from your lab. Export NetFlow or IPFIX from OPNsense, or use Zeek conn.log as flow records, and find the top talkers, the longest connections, and any flow that does not match your day 13 baseline. Record each finding.",
+      task: "Analyse flow data from your lab. Export NetFlow v9 from OPNsense (Reporting > NetFlow), or use Zeek conn.log as flow records, and find the top talkers, the longest connections, and any flow that does not match your day 13 baseline. Record each finding.",
     },
     {
       day: 17,

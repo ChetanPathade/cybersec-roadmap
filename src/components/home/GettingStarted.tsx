@@ -8,15 +8,12 @@ import certifications from "../../../data/certifications.json";
 import resources from "../../../data/resources.json";
 import subdomains from "../../../data/subdomains.json";
 import channels from "../../../data/channels.json";
+import cheatsheets from "../../../data/cheatsheets.json";
 import tools from "../../../data/tools.json";
 
 /* ---------------------------------------------------------------- visuals */
 
-/**
- * The grading ladder. The three levels happen to hold an identical number of
- * resources, so this shows the balance as the point rather than drawing three
- * equal bars and implying a comparison that isn't there.
- */
+/** The grading ladder: how many resources sit at each level, across every domain. */
 function LadderVisual() {
   const levels = [
     { name: "Beginner", key: "beginner", dot: "bg-level-beginner", tint: "bg-level-beginner-bg", text: "text-level-beginner", note: "Vocabulary, concepts, first hands-on steps" },
@@ -57,7 +54,7 @@ function LadderVisual() {
       </ol>
 
       <p className="border-t border-border bg-subtle/50 px-5 py-3 text-xs text-muted-foreground">
-        Evenly weighted — {counts[0]} resources at each of the three levels.
+        Every domain runs beginner → intermediate → advanced, with prerequisites stated at each step.
       </p>
     </div>
   );
@@ -252,7 +249,7 @@ export function GettingStarted() {
               body="Nothing here is a link dump. Each domain is split into three levels with the prerequisites stated up front, so you never open a resource that assumes knowledge nobody gave you."
               points={[
                 "Beginner, intermediate and advanced in sequence",
-                "At least three vetted resources at every level",
+                "Vetted, free resources at every level",
                 "Prerequisites named before you start",
               ]}
               href="/domains"
@@ -318,11 +315,11 @@ export function GettingStarted() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
               { href: "/tools", title: "Tools", body: `${tools.length} security tools grouped by what you would reach for them to do.`, meta: `${tools.filter((t) => t.isOpenSource).length} open source` },
-              { href: "/labs", title: "Labs and CTFs", body: "Sandboxed ranges where you attack, defend and investigate for real.", meta: "18 platforms" },
-              { href: "/careers", title: "Career paths", body: "Role progressions from entry level onward, with indicative salary bands.", meta: "13 tracks" },
+              { href: "/labs", title: "Labs and CTFs", body: "Sandboxed ranges where you attack, defend and investigate for real.", meta: "31 platforms" },
+              { href: "/careers", title: "Career paths", body: "Role progressions from entry level onward, with indicative salary bands.", meta: "14 tracks" },
               { href: "/channels", title: "YouTube channels", body: `${channels.length} channels worth your time, sorted by the domain they cover best.`, meta: `${channels.length} channels` },
-              { href: "/cheatsheets", title: "Cheat sheets", body: "Command references, parsed for reading or printed flat for the desk.", meta: "Printable" },
-              { href: "/interview", title: "Interview prep", body: "The questions that actually come up, organised by role.", meta: "4 roles" },
+              { href: "/cheatsheets", title: "Cheat sheets", body: "Command references, parsed for reading or printed flat for the desk.", meta: `${cheatsheets.length} printable sheets` },
+              { href: "/interview", title: "Interview prep", body: "The questions that actually come up, organised by role.", meta: "6 roles" },
             ].map((item) => (
               <Link
                 key={item.href}

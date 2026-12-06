@@ -26,6 +26,7 @@ any React code for those.
 | `data/channels.json` | YouTube channels |
 | `data/certifications.json` | Certifications and their prices |
 | `data/learningPaths.json` | The "Start here" steps for each track and level |
+| `data/cheatsheets.json` | Command cheat sheets. Each records the tool version it was checked against, a `lastChecked` date and links to the official docs |
 | `data/subdomains.json` | The tracks themselves |
 
 Field types are defined in `src/types/index.ts`, and the build fails on a type mismatch.

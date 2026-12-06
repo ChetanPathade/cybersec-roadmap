@@ -101,7 +101,7 @@ function CheatsheetContent({ content }: { content: string }) {
           return (
             <p
               key={index}
-              className="rounded bg-subtle px-3 py-1.5 font-mono text-xs leading-relaxed text-foreground"
+              className="break-words rounded bg-subtle px-3 py-1.5 font-mono text-xs leading-relaxed text-foreground [overflow-wrap:anywhere]"
             >
               {line.text}
             </p>
@@ -110,7 +110,7 @@ function CheatsheetContent({ content }: { content: string }) {
 
         if (line.type === "description") {
           return (
-            <p key={index} className="px-3 pb-1 text-xs leading-relaxed text-muted-foreground">
+            <p key={index} className="px-3 pb-1 text-xs leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
               {line.text}
             </p>
           );

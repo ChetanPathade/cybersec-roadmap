@@ -3,6 +3,7 @@
   "title": "Security Engineer @ AWS",
   "bio": "Building free cybersecurity learning resources for the community. AWS Security Engineer by day, educator by passion.",
   "extendedBio": "I am a Security Engineer at AWS with a passion for making cybersecurity education accessible to everyone. This website is my contribution to the community — a comprehensive, free roadmap that covers every sub-domain of cybersecurity, from complete beginner to advanced professional. I believe that financial barriers should never prevent someone from learning to protect the digital world.",
+  "disclaimer": "Personal project. Not affiliated with or endorsed by Amazon Web Services. Views are my own.",
   "photoUrl": "/images/author/profile.jpg",
   "instagramHandle": "_chetanpathade",
   "instagramUrl": "https://www.instagram.com/_chetanpathade",
@@ -10,7 +11,6 @@
   "twitterUrl": "",
   "githubUrl": "https://github.com/ChetanPathade/cybersec-roadmap",
   "credentials": [
-    "AWS Security Engineer",
     "AWS Certified Security - Specialty"
   ],
   "supportLinks": {

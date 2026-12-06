@@ -180,6 +180,7 @@ export interface AuthorProfile {
   twitterUrl: string;
   githubUrl: string;
   credentials: string[];
+  disclaimer?: string;
   supportLinks: {
     kofi?: string;
     buyMeACoffee?: string;

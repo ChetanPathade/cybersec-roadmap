@@ -364,8 +364,12 @@ function CheatsheetCard({ sheet }: { sheet: CheatsheetData }) {
   const print = useCallback(() => {
     const printWindow = window.open("", "_blank");
     if (!printWindow) return;
+    // Sheets contain placeholders such as <file> and <pid>. Escape them, or the browser parses
+    // them as tags and silently drops them from the printout.
+    const escape = (text: string) =>
+      text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     printWindow.document.write(
-      `<!DOCTYPE html><html><head><title>${sheet.title}</title><style>body{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;padding:24px;line-height:1.55;color:#111}h1{font-size:16px;margin:0 0 4px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.02em}p{font-size:11px;margin:0 0 18px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;color:#555}pre{white-space:pre-wrap;word-wrap:break-word;margin:0}@media print{body{padding:12px}}</style></head><body><h1>${sheet.title}</h1><p>${sheet.description}</p><pre>${sheet.content}</pre></body></html>`
+      `<!DOCTYPE html><html><head><title>${escape(sheet.title)}</title><style>body{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;padding:24px;line-height:1.55;color:#111}h1{font-size:16px;margin:0 0 4px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.02em}p{font-size:11px;margin:0 0 18px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;color:#555}pre{white-space:pre-wrap;word-wrap:break-word;margin:0}@media print{body{padding:12px}}</style></head><body><h1>${escape(sheet.title)}</h1><p>${escape(sheet.description)}</p><pre>${escape(sheet.content)}</pre></body></html>`
     );
     printWindow.document.close();
     printWindow.focus();

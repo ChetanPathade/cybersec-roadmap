@@ -5,6 +5,10 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { pageMeta } from "@/lib/site";
+import interviewData from "../../../data/interview.json";
+
+// Interview prep lives in data/interview.json; Careers shows a teaser and links to the full section.
+const interviewByTitle = new Map(interviewData.map((role) => [role.title, role]));
 
 const title = "Career paths";
 const description =
@@ -240,7 +244,7 @@ export default function CareersPage() {
             <span className="text-gradient">actually leads.</span>
           </>
         }
-        description="Fourteen tracks, each shown as the progression employers tend to hire for. Salary ranges are the US 25th\u201375th percentile total pay on the linked Glassdoor page (self-reported, checked Dec 2026, rounded) \u2014 they move often, so follow the source link before you treat any figure as a target."
+        description="Fourteen tracks, each shown as the progression employers tend to hire for. Salary ranges are the US 25th–75th percentile total pay on the linked Glassdoor page (self-reported, checked Dec 2026, rounded). They move often, so follow the source link before you treat any figure as a target."
         meta={[
           { value: String(careerTracks.length), label: "Tracks" },
           { value: "4", label: "Steps each" },
@@ -295,16 +299,47 @@ export default function CareersPage() {
                   ))}
                 </ol>
 
-                <Link
-                  href={`/domains/${track.domainSlug}`}
-                  className="group mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
-                >
-                  <span className="link-underline">Learning path</span>
-                  <ArrowRight
-                    className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
+                {interviewByTitle.has(track.name) && (
+                  <div className="mt-6">
+                    <p className="eyebrow">In the interview, expect questions like</p>
+                    <ul className="mt-3 space-y-2">
+                      {[
+                        interviewByTitle.get(track.name)!.questions.technical[0],
+                        interviewByTitle.get(track.name)!.questions.scenario[0],
+                      ].map((question) => (
+                        <li key={question} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
+                          <span className="mt-2 h-px w-3 shrink-0 bg-border-strong" aria-hidden="true" />
+                          <span>{question}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+                  <Link
+                    href={`/domains/${track.domainSlug}`}
+                    className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
+                  >
+                    <span className="link-underline">Learning path</span>
+                    <ArrowRight
+                      className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                  {interviewByTitle.has(track.name) && (
+                    <Link
+                      href={`/interview/#${interviewByTitle.get(track.name)!.id}`}
+                      className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
+                    >
+                      <span className="link-underline">Interview prep</span>
+                      <ArrowRight
+                        className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  )}
+                </div>
               </section>
             ))}
           </div>

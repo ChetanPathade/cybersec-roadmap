@@ -5,10 +5,11 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { pageMeta } from "@/lib/site";
+import interviewData from "../../../data/interview.json";
 
 const title = "Interview prep";
 const description =
-  "What cybersecurity interviews actually ask, organised by role, with the learning path behind each topic.";
+  "What cybersecurity interviews actually ask, by role: the interview format, sample technical, scenario and behavioural questions, hands-on tasks and tips.";
 
 export const metadata: Metadata = {
   title,
@@ -16,78 +17,47 @@ export const metadata: Metadata = {
   ...pageMeta("/interview/", title, description),
 };
 
-type InterviewRole = {
+interface InterviewRole {
+  id: string;
   title: string;
   domainSlug: string;
+  format: string[];
   topics: string[];
-};
+  questions: { technical: string[]; scenario: string[]; behavioural: string[] };
+  handsOn: string[];
+  tips: string[];
+  mistakes: string[];
+}
 
-const interviewRoles: InterviewRole[] = [
-  {
-    title: "SOC Analyst",
-    domainSlug: "soc",
-    topics: [
-      "SIEM tooling and log analysis — Splunk SPL, Microsoft Sentinel KQL, Elastic",
-      "Incident triage and when to escalate",
-      "Common attack patterns, indicators of compromise and MITRE ATT&CK mapping",
-      "Network protocols and packet analysis fundamentals",
-      "Detection basics — reading and tuning Sigma rules, EDR alerts and false positives",
-    ],
-  },
-  {
-    title: "Penetration Tester",
-    domainSlug: "penetration-testing",
-    topics: [
-      "Methodology frameworks — OWASP WSTG, PTES, OSSTMM",
-      "Exploitation and post-exploitation technique",
-      "Active Directory attack paths — Kerberoasting, AS-REP roasting, AD CS abuse, BloodHound",
-      "Report writing and communicating findings to non-specialists",
-      "Tooling depth — Burp Suite, Nmap, NetExec, Impacket, Metasploit, your own scripts",
-    ],
-  },
-  {
-    title: "Application Security Engineer",
-    domainSlug: "application-security",
-    topics: [
-      "Threat modelling and secure SDLC integration",
-      "OWASP Top 10 and ASVS, and the remediation behind each entry",
-      "Code review technique, static and dynamic analysis",
-      "Software supply chain — dependency scanning, SBOMs, secrets in repos, CI/CD hardening",
-      "Authentication, authorisation and applied cryptography",
-    ],
-  },
-  {
-    title: "Cloud Security Engineer",
-    domainSlug: "cloud-security",
-    topics: [
-      "The shared responsibility model across AWS, Azure and GCP",
-      "IAM policy design and least privilege in practice",
-      "Cloud identity — federation, workload identity and replacing long-lived access keys",
-      "Infrastructure as code security and misconfiguration detection",
-      "Container, Kubernetes and serverless security considerations",
-    ],
-  },
-  {
-    title: "Identity & Access Management Engineer",
-    domainSlug: "iam",
-    topics: [
-      "Protocols and where they break — OAuth 2.0, OpenID Connect, SAML, Kerberos",
-      "Phishing-resistant MFA, passkeys (FIDO2/WebAuthn) and conditional access",
-      "Entra ID and Active Directory attacks — token theft, consent phishing, privilege escalation",
-      "Zero trust, joiner-mover-leaver lifecycle and privileged access management",
-    ],
-  },
-  {
-    title: "AI Security Engineer",
-    domainSlug: "ai-security",
-    topics: [
-      "OWASP Top 10 for LLM Applications — direct and indirect prompt injection, data leakage, excessive agency",
-      "Threat modelling RAG pipelines and AI agents — tool permissions, MCP servers, data and model poisoning",
-      "Red teaming models and apps with garak, PyRIT and promptfoo, mapped to MITRE ATLAS",
-      "AI governance basics — NIST AI RMF, ISO/IEC 42001 and the EU AI Act",
-    ],
-  },
-];
+const interviewRoles = interviewData as InterviewRole[];
+
+const questionGroups = [
+  { key: "technical", label: "Technical" },
+  { key: "scenario", label: "Scenario" },
+  { key: "behavioural", label: "Behavioural" },
+] as const;
+
+function Dashes({ items }: { items: string[] }) {
+  return (
+    <ul className="space-y-2.5">
+      {items.map((item) => (
+        <li key={item} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
+          <span className="mt-2 h-px w-3 shrink-0 bg-border-strong" aria-hidden="true" />
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Block({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <h3 className="eyebrow mb-3">{label}</h3>
+      {children}
+    </div>
+  );
+}
 
 const generalAdvice = [
   "Practise explaining technical concepts in plain language. Most interviews assess communication alongside knowledge, and the two are scored together.",
@@ -102,36 +72,79 @@ export default function InterviewPage() {
       <PageHeader
         eyebrow="Interview prep"
         title={<>What they actually ask, <span className="text-gradient">by role.</span></>}
-        description="Six common entry points into the field, each with the topics that reliably come up and a link to the learning path that covers them."
+        description={`${interviewRoles.length} roles, each with how the interview usually runs, the topics that come up, sample questions, hands-on tasks and the mistakes that cost offers. Questions are representative, not leaked: use them to practise explaining your reasoning.`}
       />
 
       <Container>
         <div className="py-12 sm:py-16">
-          <div className="grid gap-4 md:grid-cols-2">
+          <nav aria-label="Roles" className="flex flex-wrap gap-2">
             {interviewRoles.map((role) => (
-              <section key={role.title} className="surface flex flex-col p-6">
-                <h2 className="text-lg font-semibold tracking-tight">
-                  {role.title}
-                </h2>
+              <a
+                key={role.id}
+                href={`#${role.id}`}
+                className="rounded-md border border-border px-2.5 py-1 text-xs text-muted-foreground transition-colors duration-150 hover:border-border-strong hover:text-foreground"
+              >
+                {role.title}
+              </a>
+            ))}
+          </nav>
 
-                <ul className="mt-5 flex-1 space-y-3">
-                  {role.topics.map((topic) => (
-                    <li
-                      key={topic}
-                      className="flex gap-3 text-sm leading-relaxed text-muted-foreground"
-                    >
-                      <span
-                        className="mt-2 h-px w-3 shrink-0 bg-border-strong"
-                        aria-hidden="true"
-                      />
-                      <span>{topic}</span>
-                    </li>
-                  ))}
-                </ul>
+          <div className="mt-10 space-y-4">
+            {interviewRoles.map((role) => (
+              <section key={role.id} id={role.id} className="surface scroll-mt-24 p-6 sm:p-8">
+                <h2 className="text-lg font-semibold tracking-tight">{role.title}</h2>
+
+                <div className="mt-6 grid gap-8 lg:grid-cols-2">
+                  <Block label="How the interview usually runs">
+                    <ol className="space-y-2.5">
+                      {role.format.map((step, index) => (
+                        <li key={step} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
+                          <span className="tabular w-4 shrink-0 text-xs leading-6 text-faint-foreground">
+                            {index + 1}
+                          </span>
+                          <span>{step}</span>
+                        </li>
+                      ))}
+                    </ol>
+                  </Block>
+                  <Block label="Topics that come up">
+                    <Dashes items={role.topics} />
+                  </Block>
+                </div>
+
+                <div className="mt-8">
+                  <h3 className="eyebrow mb-3">Sample questions</h3>
+                  <div className="grid gap-px overflow-hidden rounded-md border border-border bg-border lg:grid-cols-3">
+                    {questionGroups.map((group) => (
+                      <div key={group.key} className="bg-background p-4">
+                        <p className="text-xs font-medium text-foreground">{group.label}</p>
+                        <ul className="mt-3 space-y-2.5">
+                          {role.questions[group.key].map((question) => (
+                            <li key={question} className="text-sm leading-relaxed text-muted-foreground">
+                              {question}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="mt-8 grid gap-8 md:grid-cols-3">
+                  <Block label="Hands-on tasks">
+                    <Dashes items={role.handsOn} />
+                  </Block>
+                  <Block label="Tips">
+                    <Dashes items={role.tips} />
+                  </Block>
+                  <Block label="Common mistakes">
+                    <Dashes items={role.mistakes} />
+                  </Block>
+                </div>
 
                 <Link
                   href={`/domains/${role.domainSlug}`}
-                  className="group mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
+                  className="group mt-8 inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
                 >
                   <span className="link-underline">Learning path</span>
                   <ArrowRight
@@ -144,7 +157,7 @@ export default function InterviewPage() {
           </div>
 
           <section className="mt-16 border-t border-border pt-10">
-            <h2 className="text-title">Four things that apply to all of them</h2>
+            <h2 className="text-title">Four things that apply to every role</h2>
             <ol className="mt-8 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2">
               {generalAdvice.map((advice, index) => (
                 <li key={advice} className="bg-background p-6">

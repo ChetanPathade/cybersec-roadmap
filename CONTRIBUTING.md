@@ -27,6 +27,7 @@ any React code for those.
 | `data/certifications.json` | Certifications and their prices |
 | `data/learningPaths.json` | The "Start here" steps for each track and level |
 | `data/cheatsheets.json` | Command cheat sheets. Each records the tool version it was checked against, a `lastChecked` date and links to the official docs |
+| `data/interview.json` | Interview prep per role: format, topics, sample technical/scenario/behavioural questions, hands-on tasks, tips and common mistakes. The `title` must match a career track name for the Careers page to link to it |
 | `data/subdomains.json` | The tracks themselves |
 
 Field types are defined in `src/types/index.ts`, and the build fails on a type mismatch.

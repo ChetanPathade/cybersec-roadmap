@@ -9,6 +9,7 @@ import resources from "../../../data/resources.json";
 import subdomains from "../../../data/subdomains.json";
 import channels from "../../../data/channels.json";
 import cheatsheets from "../../../data/cheatsheets.json";
+import interviewRoles from "../../../data/interview.json";
 import tools from "../../../data/tools.json";
 
 /* ---------------------------------------------------------------- visuals */
@@ -319,7 +320,7 @@ export function GettingStarted() {
               { href: "/careers", title: "Career paths", body: "Role progressions from entry level onward, with indicative salary bands.", meta: "14 tracks" },
               { href: "/channels", title: "YouTube channels", body: `${channels.length} channels worth your time, sorted by the domain they cover best.`, meta: `${channels.length} channels` },
               { href: "/cheatsheets", title: "Cheat sheets", body: "Command references, parsed for reading or printed flat for the desk.", meta: `${cheatsheets.length} printable sheets` },
-              { href: "/interview", title: "Interview prep", body: "The questions that actually come up, organised by role.", meta: "6 roles" },
+              { href: "/interview", title: "Interview prep", body: "Interview format, sample questions, hands-on tasks and tips for each role.", meta: `${interviewRoles.length} roles` },
             ].map((item) => (
               <Link
                 key={item.href}

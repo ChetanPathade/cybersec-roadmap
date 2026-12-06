@@ -1,0 +1,721 @@
+[
+  {
+    "id": "soc-analyst",
+    "title": "SOC Analyst",
+    "domainSlug": "soc",
+    "format": [
+      "Recruiter or HR screen: motivation, shift patterns, certifications",
+      "Technical interview: networking, Windows and Linux logs, common attacks",
+      "Scenario round: triage an alert or a short log sample live",
+      "Team fit with the SOC lead: escalation, handovers, working under pressure"
+    ],
+    "topics": [
+      "SIEM tooling and log analysis: Splunk SPL, Microsoft Sentinel KQL, Elastic",
+      "Incident triage, severity and when to escalate",
+      "Common attack patterns, indicators of compromise and MITRE ATT&CK mapping",
+      "Network protocols and packet analysis fundamentals",
+      "Detection basics: reading and tuning Sigma rules, EDR alerts and false positives"
+    ],
+    "questions": {
+      "technical": [
+        "What is the difference between Windows event IDs 4624, 4625 and 4672?",
+        "Walk me through the TCP three-way handshake. What would a SYN scan look like in logs?",
+        "How do you tell a true positive from a false positive on an EDR alert?",
+        "What is the difference between an IOC and a TTP, and why does it matter for detection?"
+      ],
+      "scenario": [
+        "A user reports a suspicious email and says they clicked the link. What do you do in the first 15 minutes?",
+        "You see 500 failed logons followed by one success for the same account. Walk me through your investigation.",
+        "An alert fires for PowerShell with an encoded command on a finance laptop. How do you triage it?"
+      ],
+      "behavioural": [
+        "Tell me about a time you had to escalate something and were not sure you were right.",
+        "How do you keep up with new threats?"
+      ]
+    },
+    "handsOn": [
+      "Review a short log extract or PCAP and write up what happened",
+      "Write a simple SIEM query to find a given behaviour"
+    ],
+    "tips": [
+      "Narrate your triage steps out loud: scope, evidence, containment, escalation",
+      "Know a handful of Windows event IDs and Sysmon event types by heart",
+      "Bring one home-lab investigation you can walk through end to end"
+    ],
+    "mistakes": [
+      "Jumping to a conclusion without saying what evidence would confirm it",
+      "Listing tools without explaining what you would look for in them"
+    ]
+  },
+  {
+    "id": "detection-engineer",
+    "title": "Detection Engineer",
+    "domainSlug": "blue-teaming",
+    "format": [
+      "Screen with the hiring manager: detection philosophy and past work",
+      "Technical deep-dive: log sources, query languages, ATT&CK coverage",
+      "Practical: write or fix a detection rule against sample data",
+      "Design round: build a detection pipeline or a detection-as-code workflow"
+    ],
+    "topics": [
+      "Log sources and telemetry: Sysmon, EDR, cloud audit logs, identity logs",
+      "Writing detections in SPL, KQL and Sigma, and converting between them",
+      "Detection-as-code: version control, testing, CI for rules",
+      "Measuring coverage against MITRE ATT&CK and tuning for precision",
+      "Validating detections with Atomic Red Team or other emulation"
+    ],
+    "questions": {
+      "technical": [
+        "How would you detect Kerberoasting? Which logs and fields do you need?",
+        "What makes a detection brittle, and how do you make it resilient to small changes in attacker behaviour?",
+        "How do you test a new rule before it goes to production?",
+        "Explain the Pyramid of Pain and where your detections usually sit on it."
+      ],
+      "scenario": [
+        "A rule fires 2,000 times a day and the SOC ignores it. What do you do?",
+        "Leadership asks for our ATT&CK coverage. How do you measure and present it honestly?",
+        "A new technique is published today. Walk me through going from write-up to deployed detection."
+      ],
+      "behavioural": [
+        "Tell me about a detection you wrote that caught something real.",
+        "How do you handle pushback from the SOC on a noisy rule you own?"
+      ]
+    },
+    "handsOn": [
+      "Write a Sigma rule from a described behaviour and convert it to SPL or KQL",
+      "Tune a supplied rule to cut false positives without losing true positives"
+    ],
+    "tips": [
+      "Show your rule lifecycle: hypothesis, data check, rule, test, deploy, tune",
+      "Have a public Sigma rule or detection write-up you can point to",
+      "Talk about false-positive rate and analyst cost, not only coverage"
+    ],
+    "mistakes": [
+      "Writing rules that match exact tool names or hashes only",
+      "Claiming coverage without describing how it was tested"
+    ]
+  },
+  {
+    "id": "penetration-tester",
+    "title": "Penetration Tester",
+    "domainSlug": "penetration-testing",
+    "format": [
+      "Screen: certifications, lab experience, report samples",
+      "Technical interview: web, network and Active Directory attacks",
+      "Practical: a timed lab, a take-home box or a live walkthrough",
+      "Report review: explain findings to a non-technical stakeholder"
+    ],
+    "topics": [
+      "Methodology frameworks: OWASP WSTG, PTES, OSSTMM",
+      "Exploitation and post-exploitation technique",
+      "Active Directory attack paths: Kerberoasting, AS-REP roasting, AD CS abuse, BloodHound",
+      "Report writing and communicating findings to non-specialists",
+      "Tooling depth: Burp Suite, Nmap, NetExec, Impacket, Metasploit, your own scripts"
+    ],
+    "questions": {
+      "technical": [
+        "Explain SQL injection, how you would confirm it, and how you would fix it.",
+        "What is the difference between reflected, stored and DOM-based XSS?",
+        "You have a low-privilege domain user. What are your first steps towards domain admin?",
+        "How does SSRF work, and why is it so dangerous in cloud environments?"
+      ],
+      "scenario": [
+        "You find a critical vulnerability on day one of a two-week test. What do you do?",
+        "The client's scope document is ambiguous about a subdomain. How do you handle it?",
+        "Your exploit crashes a production service. Walk me through your next hour."
+      ],
+      "behavioural": [
+        "Tell me about a finding you had to explain to someone non-technical.",
+        "How do you decide when to stop chasing one attack path?"
+      ]
+    },
+    "handsOn": [
+      "Compromise a lab machine and explain each step",
+      "Write a short finding with impact, evidence and remediation"
+    ],
+    "tips": [
+      "Bring a sanitised sample report: it often matters as much as the hacking",
+      "Always mention scope and rules of engagement before exploitation",
+      "Explain why an attack works, not only which tool runs it"
+    ],
+    "mistakes": [
+      "Treating every finding as critical with no business context",
+      "Relying on automated scanners and not showing manual verification"
+    ]
+  },
+  {
+    "id": "appsec-engineer",
+    "title": "Application Security Engineer",
+    "domainSlug": "application-security",
+    "format": [
+      "Screen: development background and security experience",
+      "Technical interview: vulnerability classes and secure design",
+      "Code review exercise: find and fix bugs in a code sample",
+      "Threat modelling round: whiteboard a feature or system"
+    ],
+    "topics": [
+      "Threat modelling and secure SDLC integration",
+      "OWASP Top 10 and ASVS, and the remediation behind each entry",
+      "Code review technique, static and dynamic analysis",
+      "Software supply chain: dependency scanning, SBOMs, secrets in repos, CI/CD hardening",
+      "Authentication, authorisation and applied cryptography"
+    ],
+    "questions": {
+      "technical": [
+        "How do you prevent IDOR / broken object-level authorisation in an API?",
+        "What is the difference between authentication and authorisation bugs? Give an example of each.",
+        "How should passwords be stored today?",
+        "How would you roll out SAST without overwhelming developers with false positives?"
+      ],
+      "scenario": [
+        "Threat model a password-reset flow for us.",
+        "A critical CVE drops in a library used by 40 services. How do you respond?",
+        "A team wants to ship on Friday with an unfixed medium finding. What do you do?"
+      ],
+      "behavioural": [
+        "Tell me about a time you changed how a development team worked.",
+        "How do you build trust with engineers who see security as a blocker?"
+      ]
+    },
+    "handsOn": [
+      "Review a pull request or code snippet and report the vulnerabilities",
+      "Sketch a threat model with STRIDE or a data-flow diagram"
+    ],
+    "tips": [
+      "Read code in at least one mainstream language comfortably",
+      "Always pair a vulnerability with a concrete, developer-friendly fix",
+      "Show you think about scale: guardrails and paved roads beat one-off reviews"
+    ],
+    "mistakes": [
+      "Reciting the OWASP Top 10 without explaining root causes",
+      "Proposing controls that ignore developer experience"
+    ]
+  },
+  {
+    "id": "cloud-security-engineer",
+    "title": "Cloud Security Engineer",
+    "domainSlug": "cloud-security",
+    "format": [
+      "Screen: which clouds, which services, scale of environments",
+      "Technical interview: IAM, networking, logging and Kubernetes",
+      "Practical: review an IAM policy, Terraform plan or misconfigured account",
+      "Architecture round: design a secure landing zone or multi-account setup"
+    ],
+    "topics": [
+      "The shared responsibility model across AWS, Azure and GCP",
+      "IAM policy design and least privilege in practice",
+      "Cloud identity: federation, workload identity and replacing long-lived access keys",
+      "Infrastructure as code security and misconfiguration detection",
+      "Container, Kubernetes and serverless security considerations"
+    ],
+    "questions": {
+      "technical": [
+        "Explain how an IAM policy evaluation works when allow and deny conflict.",
+        "How would you find and remove long-lived access keys across an organisation?",
+        "What is IMDSv2 and which attack does it mitigate?",
+        "How do you secure secrets for workloads running in Kubernetes?"
+      ],
+      "scenario": [
+        "An S3 bucket with customer data was public for three days. Walk me through the response.",
+        "GuardDuty or Defender flags API calls from an unusual country with valid keys. What next?",
+        "Design guardrails so developers can self-serve accounts without creating risk."
+      ],
+      "behavioural": [
+        "Tell me about a security control you automated.",
+        "How do you prioritise hundreds of posture-management findings?"
+      ]
+    },
+    "handsOn": [
+      "Spot the over-permissive statements in an IAM policy",
+      "Review a Terraform file for misconfigurations"
+    ],
+    "tips": [
+      "Go deep on one cloud and know the equivalents in the others",
+      "Talk in terms of preventive guardrails (SCPs, policies) plus detective controls",
+      "Mention logging: CloudTrail, Activity Log and audit logs come up constantly"
+    ],
+    "mistakes": [
+      "Answering every question with a vendor product name",
+      "Ignoring identity: most cloud breaches start with credentials"
+    ]
+  },
+  {
+    "id": "grc-analyst",
+    "title": "GRC Analyst",
+    "domainSlug": "grc",
+    "format": [
+      "Screen: frameworks and audits you have worked with",
+      "Knowledge interview: frameworks, risk methods, control testing",
+      "Case exercise: assess a risk or map controls to a framework",
+      "Stakeholder round: presenting to managers or auditors"
+    ],
+    "topics": [
+      "Frameworks: ISO/IEC 27001:2022, NIST CSF 2.0, SOC 2, PCI DSS v4.0.1",
+      "Risk assessment: likelihood, impact, risk appetite and treatment",
+      "Control design, testing and evidence collection",
+      "Privacy regulation basics: GDPR, breach notification timelines",
+      "Third-party and vendor risk management"
+    ],
+    "questions": {
+      "technical": [
+        "What is the difference between a policy, a standard and a procedure?",
+        "How would you prepare an organisation for its first SOC 2 Type 2 audit?",
+        "What are the six functions in NIST CSF 2.0?",
+        "How do you score and prioritise risks in a risk register?"
+      ],
+      "scenario": [
+        "An auditor finds that access reviews were skipped for two quarters. What do you do?",
+        "A business unit wants to use a new SaaS tool next week. How do you assess the vendor?",
+        "Leadership wants to accept a high risk. How do you document and escalate it?"
+      ],
+      "behavioural": [
+        "Tell me about a time you persuaded a team to adopt a control they resisted.",
+        "How do you explain risk to a non-technical executive?"
+      ]
+    },
+    "handsOn": [
+      "Map a set of controls to ISO 27001 Annex A or NIST CSF",
+      "Write a short risk assessment for a described scenario"
+    ],
+    "tips": [
+      "Show you understand the technical reality behind the controls you audit",
+      "Use business language: cost, likelihood, impact, appetite",
+      "Have one example of a process you made lighter, not just stricter"
+    ],
+    "mistakes": [
+      "Treating compliance as the same thing as security",
+      "Quoting framework clauses without explaining their intent"
+    ]
+  },
+  {
+    "id": "dfir-specialist",
+    "title": "Digital Forensics / DFIR Specialist",
+    "domainSlug": "digital-forensics",
+    "format": [
+      "Screen: case experience, tooling and on-call expectations",
+      "Technical interview: Windows and Linux artefacts, memory, timelines",
+      "Practical: analyse a disk image, memory dump or triage package",
+      "Scenario round: lead an incident from detection to lessons learned"
+    ],
+    "topics": [
+      "Windows artefacts: event logs, registry, prefetch, amcache, SRUM, LNK files",
+      "Memory forensics with Volatility 3",
+      "Timeline building and evidence handling (chain of custody)",
+      "Incident response lifecycle: NIST SP 800-61 and containment decisions",
+      "Cloud and SaaS investigations: audit logs and identity logs"
+    ],
+    "questions": {
+      "technical": [
+        "Which artefacts prove a program was executed on a Windows host?",
+        "What is the order of volatility, and why does it matter?",
+        "How would you find a malicious process in a memory image?",
+        "How do you preserve evidence so it can be used later?"
+      ],
+      "scenario": [
+        "Ransomware is spreading right now. What are your first three actions?",
+        "A former employee may have taken data on their last day. How do you investigate?",
+        "You find attacker activity going back six months. How do you scope it?"
+      ],
+      "behavioural": [
+        "Describe a case where your first theory was wrong.",
+        "How do you write findings that will be read by lawyers or executives?"
+      ]
+    },
+    "handsOn": [
+      "Build a timeline from a supplied triage collection",
+      "Answer questions from a memory image or disk image"
+    ],
+    "tips": [
+      "Practise on public challenge images and talk through your process",
+      "Separate facts from interpretation clearly when you explain findings",
+      "Know when to contain versus keep watching an attacker"
+    ],
+    "mistakes": [
+      "Forgetting evidence integrity: hashes, write blockers, documentation",
+      "Naming a root cause before the evidence supports it"
+    ]
+  },
+  {
+    "id": "threat-intel-analyst",
+    "title": "Threat Intelligence Analyst",
+    "domainSlug": "threat-intelligence",
+    "format": [
+      "Screen: intelligence background, writing samples, languages",
+      "Technical interview: intelligence lifecycle, ATT&CK, analysis of indicators",
+      "Writing exercise: produce a short intelligence brief",
+      "Stakeholder round: tailoring intelligence to SOC, executives and IR"
+    ],
+    "topics": [
+      "The intelligence lifecycle and intelligence requirements",
+      "Strategic, operational and tactical intelligence",
+      "Threat actor tracking with MITRE ATT&CK and the Diamond Model",
+      "OSINT, infrastructure pivoting and indicator enrichment",
+      "Platforms and sharing: MISP, STIX/TAXII, confidence and TLP"
+    ],
+    "questions": {
+      "technical": [
+        "What is the difference between data, information and intelligence?",
+        "How do you pivot from one malicious domain to related infrastructure?",
+        "How do you express confidence in an assessment?",
+        "What does TLP:AMBER mean, and how do you handle it?"
+      ],
+      "scenario": [
+        "A news story says a group is targeting our sector. What do you deliver, and to whom?",
+        "The SOC wants more IOCs. How do you make intelligence actionable for them?",
+        "Two sources contradict each other on attribution. How do you report it?"
+      ],
+      "behavioural": [
+        "Tell me about intelligence you produced that changed a decision.",
+        "How do you avoid confirmation bias in your analysis?"
+      ]
+    },
+    "handsOn": [
+      "Write a one-page brief from a set of reports",
+      "Enrich and pivot on a list of indicators"
+    ],
+    "tips": [
+      "Bring a writing sample: clear writing is the job",
+      "Always start from the stakeholder's requirement, not the feed",
+      "Use estimative language and state your confidence"
+    ],
+    "mistakes": [
+      "Equating threat intel with a list of IOCs",
+      "Over-attributing without enough evidence"
+    ]
+  },
+  {
+    "id": "devsecops-engineer",
+    "title": "DevSecOps Engineer",
+    "domainSlug": "devsecops",
+    "format": [
+      "Screen: CI/CD platforms, languages and cloud experience",
+      "Technical interview: pipeline security, containers, IaC",
+      "Practical: harden a pipeline or a Dockerfile",
+      "System design: secure build-and-deploy for many teams"
+    ],
+    "topics": [
+      "Pipeline security: secrets handling, OIDC to cloud, pinned actions, least-privilege runners",
+      "Scanning in CI: SAST, SCA, secrets, IaC and container image scanning",
+      "Supply chain integrity: SBOMs, signing, provenance and SLSA levels",
+      "Container and Kubernetes hardening",
+      "Developer experience: fast feedback and paved roads"
+    ],
+    "questions": {
+      "technical": [
+        "Why pin GitHub Actions to a commit SHA rather than a tag?",
+        "How do you give a pipeline cloud access without storing long-lived keys?",
+        "What does an SBOM give you, and what does it not?",
+        "How would you stop secrets from being committed in the first place?"
+      ],
+      "scenario": [
+        "A popular CI action you use is reported compromised. What do you do today?",
+        "Scans add 15 minutes to every build and developers are bypassing them. Fix it.",
+        "Design a secure release process for 50 microservices."
+      ],
+      "behavioural": [
+        "Tell me about a security improvement developers actually liked.",
+        "How do you decide which findings break the build?"
+      ]
+    },
+    "handsOn": [
+      "Review a CI workflow file for security issues",
+      "Harden a Dockerfile and explain each change"
+    ],
+    "tips": [
+      "Show you can code and automate, not only configure tools",
+      "Bring a public repo with a hardened pipeline you built",
+      "Balance security gates against delivery speed explicitly"
+    ],
+    "mistakes": [
+      "Turning on every scanner with blocking rules on day one",
+      "Ignoring the security of the build system itself"
+    ]
+  },
+  {
+    "id": "red-team-operator",
+    "title": "Red Team Operator",
+    "domainSlug": "red-teaming",
+    "format": [
+      "Screen: offensive background, certifications, clearance if relevant",
+      "Technical interview: AD, initial access, C2 concepts, OPSEC",
+      "Practical: lab exercise or a walkthrough of a past operation",
+      "Scenario round: plan an objective-based engagement"
+    ],
+    "topics": [
+      "Objective-based operations and threat emulation planning",
+      "Active Directory and Entra ID attack paths",
+      "Command-and-control concepts and operational security",
+      "Rules of engagement, deconfliction and safety",
+      "Reporting and purple-team collaboration with defenders"
+    ],
+    "questions": {
+      "technical": [
+        "How is a red team engagement different from a penetration test?",
+        "Explain AD CS abuse at a high level and how defenders detect it.",
+        "What does OPSEC mean during an engagement, in practice?",
+        "How would you move from a compromised workstation to a cloud tenant?"
+      ],
+      "scenario": [
+        "Plan an engagement to emulate a named ransomware group against a mid-size company.",
+        "The blue team catches you on day two. What happens next?",
+        "You find real attacker activity during your operation. What do you do?"
+      ],
+      "behavioural": [
+        "Tell me about an engagement that changed how the client defended themselves.",
+        "How do you work with a blue team after the engagement?"
+      ]
+    },
+    "handsOn": [
+      "Walk through an attack path in a lab domain",
+      "Write an engagement plan with objectives and rules of engagement"
+    ],
+    "tips": [
+      "Show you understand detection: good operators know what defenders see",
+      "Emphasise safety, scoping and deconfliction",
+      "Frame results in terms of business impact and defensive improvements"
+    ],
+    "mistakes": [
+      "Focusing on tools over tradecraft and planning",
+      "Treating the blue team as an opponent rather than the customer"
+    ]
+  },
+  {
+    "id": "malware-analyst",
+    "title": "Malware Analyst / Reverse Engineer",
+    "domainSlug": "malware-analysis",
+    "format": [
+      "Screen: languages, tooling, published research",
+      "Technical interview: assembly, PE/ELF internals, analysis workflow",
+      "Practical: analyse a sample (often take-home) and write it up",
+      "Research discussion: walk through a past analysis in depth"
+    ],
+    "topics": [
+      "Static and dynamic analysis workflow in an isolated lab",
+      "x86/x64 assembly, calling conventions and the PE format",
+      "Disassemblers and debuggers: Ghidra, IDA, x64dbg",
+      "Unpacking, obfuscation and anti-analysis techniques",
+      "Writing YARA rules and extracting configuration and IOCs"
+    ],
+    "questions": {
+      "technical": [
+        "How do you set up a safe analysis environment?",
+        "What does the import table tell you about a sample?",
+        "How would you recognise and deal with a packed binary?",
+        "Write a YARA rule for a sample you described. What makes it robust?"
+      ],
+      "scenario": [
+        "You receive a sample from an active incident with two hours to deliver. What do you prioritise?",
+        "The sample detects your VM and exits. What next?",
+        "How would you extract the C2 configuration from a family you have not seen before?"
+      ],
+      "behavioural": [
+        "Tell me about the most difficult sample you have analysed.",
+        "How do you present technical findings to incident responders?"
+      ]
+    },
+    "handsOn": [
+      "Analyse a provided sample and report its capabilities and IOCs",
+      "Explain a function's behaviour from disassembly"
+    ],
+    "tips": [
+      "Publish write-ups: they are the strongest portfolio for this role",
+      "Show a repeatable workflow, from triage to deep reversing",
+      "Tie findings to detection: YARA, Sigma and IOCs others can use"
+    ],
+    "mistakes": [
+      "Running samples outside an isolated lab",
+      "Reporting everything the sample could do without prioritising what matters"
+    ]
+  },
+  {
+    "id": "security-architect",
+    "title": "Security Architect",
+    "domainSlug": "cloud-security",
+    "format": [
+      "Screen with leadership: scope of past architecture work",
+      "Architecture deep-dive: past designs and trade-offs",
+      "Design exercise: whiteboard a secure system live",
+      "Panel with engineering and business stakeholders"
+    ],
+    "topics": [
+      "Zero trust architecture and identity-centric design",
+      "Network segmentation, cloud landing zones and secure connectivity",
+      "Threat modelling at system level",
+      "Security patterns: secrets, encryption, key management, logging",
+      "Trade-offs between risk, cost, usability and delivery speed"
+    ],
+    "questions": {
+      "technical": [
+        "What does zero trust mean to you in practice, beyond the buzzword?",
+        "How would you design key management for a multi-tenant SaaS product?",
+        "When would you choose network segmentation versus identity-based access?",
+        "How do you make a design resilient to a stolen admin credential?"
+      ],
+      "scenario": [
+        "Design secure remote access for 5,000 staff replacing a legacy VPN.",
+        "The business wants to adopt an AI assistant with access to internal documents. Design the guardrails.",
+        "Two teams propose conflicting architectures. How do you decide?"
+      ],
+      "behavioural": [
+        "Tell me about an architecture decision you got wrong and what you changed.",
+        "How do you influence teams you have no authority over?"
+      ]
+    },
+    "handsOn": [
+      "Whiteboard a system and identify trust boundaries and controls",
+      "Review an existing design and list the top risks"
+    ],
+    "tips": [
+      "Always state assumptions and trade-offs aloud",
+      "Use reference frameworks (NIST SP 800-207, cloud well-architected) without hiding behind them",
+      "Show that you can communicate to both engineers and executives"
+    ],
+    "mistakes": [
+      "Designing the ideal system and ignoring cost and migration",
+      "Adding controls without saying which threat each one addresses"
+    ]
+  },
+  {
+    "id": "security-consultant",
+    "title": "Security Consultant",
+    "domainSlug": "grc",
+    "format": [
+      "Screen: practice area and client-facing experience",
+      "Technical interview across your specialism",
+      "Case study: assess a fictional client and present recommendations",
+      "Partner or manager round: commercial awareness and travel"
+    ],
+    "topics": [
+      "Breadth across domains: risk, architecture, cloud, incident response",
+      "Running assessments and gap analyses against frameworks",
+      "Writing reports and executive summaries",
+      "Stakeholder management and scoping engagements",
+      "Commercial awareness: utilisation, scoping and deliverables"
+    ],
+    "questions": {
+      "technical": [
+        "How would you run a security maturity assessment for a new client?",
+        "Which framework would you use for a mid-size fintech, and why?",
+        "What are the first five controls you would recommend for a small business?",
+        "How do you measure whether a security programme is improving?"
+      ],
+      "scenario": [
+        "The client disagrees with a critical finding in your report. How do you handle it?",
+        "Halfway through, the client asks for work outside the agreed scope.",
+        "Present your top three recommendations to the CEO in five minutes."
+      ],
+      "behavioural": [
+        "Tell me about a difficult client and how you handled them.",
+        "How do you balance several engagements at once?"
+      ]
+    },
+    "handsOn": [
+      "Analyse a case pack and present findings",
+      "Write an executive summary from technical findings"
+    ],
+    "tips": [
+      "Structure answers clearly: situation, findings, recommendation, impact",
+      "Show you can say \"I don't know, but here is how I'd find out\"",
+      "Practise presenting to non-technical audiences under time pressure"
+    ],
+    "mistakes": [
+      "Over-promising to please a client",
+      "Recommendations with no prioritisation or cost estimate"
+    ]
+  },
+  {
+    "id": "ai-security-engineer",
+    "title": "AI / GenAI Security Engineer",
+    "domainSlug": "ai-security",
+    "format": [
+      "Screen: security background plus hands-on LLM experience",
+      "Technical interview: LLM threats, RAG and agent security",
+      "Practical: red-team or threat-model an LLM application",
+      "Design round: guardrails for an AI agent with tool access"
+    ],
+    "topics": [
+      "OWASP Top 10 for LLM Applications: direct and indirect prompt injection, data leakage, excessive agency",
+      "Threat modelling RAG pipelines and AI agents: tool permissions, MCP servers, data and model poisoning",
+      "Red teaming models and apps with garak, PyRIT and promptfoo, mapped to MITRE ATLAS",
+      "AI governance basics: NIST AI RMF, ISO/IEC 42001 and the EU AI Act",
+      "Classic AppSec still applies: authorisation, secrets, logging around the model"
+    ],
+    "questions": {
+      "technical": [
+        "What is indirect prompt injection, and why can't input filtering alone fix it?",
+        "How would you limit the damage an agent can do if it is successfully injected?",
+        "What are the risks of letting an LLM call internal APIs through tools?",
+        "How do you test an LLM feature for sensitive data leakage?"
+      ],
+      "scenario": [
+        "Threat model a customer-support chatbot with RAG over internal documents.",
+        "An agent emailed internal data to an outside address after reading a web page. Investigate.",
+        "Product wants to connect a third-party MCP server. What do you check?"
+      ],
+      "behavioural": [
+        "How do you keep up with such a fast-moving field?",
+        "Tell me about a time you balanced innovation speed with safety."
+      ]
+    },
+    "handsOn": [
+      "Red-team a demo LLM app and report findings",
+      "Design permission boundaries for an agent's tools"
+    ],
+    "tips": [
+      "Treat the model as an untrusted component and design around it",
+      "Show hands-on work: a garak or promptfoo run, a CTF like Gandalf or Prompt Airlines",
+      "Connect AI risks back to familiar AppSec and identity controls"
+    ],
+    "mistakes": [
+      "Promising that prompt engineering alone will stop injection",
+      "Ignoring the data and permissions the model can reach"
+    ]
+  },
+  {
+    "id": "iam-engineer",
+    "title": "Identity & Access Management Engineer",
+    "domainSlug": "iam",
+    "format": [
+      "Screen: identity platforms used (Entra ID, Okta, AD)",
+      "Technical interview: protocols, MFA, lifecycle and privileged access",
+      "Practical: debug a federation flow or review conditional access policies",
+      "Design round: identity architecture for a merger or a zero trust rollout"
+    ],
+    "topics": [
+      "Protocols and where they break: OAuth 2.0, OpenID Connect, SAML, Kerberos",
+      "Phishing-resistant MFA, passkeys (FIDO2/WebAuthn) and conditional access",
+      "Entra ID and Active Directory attacks: token theft, consent phishing, privilege escalation",
+      "Zero trust, joiner-mover-leaver lifecycle and privileged access management"
+    ],
+    "questions": {
+      "technical": [
+        "What is the difference between OAuth 2.0 and OpenID Connect?",
+        "Why is authorization code flow with PKCE preferred over implicit flow?",
+        "Why are passkeys phishing-resistant when SMS codes are not?",
+        "How does a token-theft attack bypass MFA, and how do you mitigate it?"
+      ],
+      "scenario": [
+        "A user approved a malicious OAuth app with mail access. Respond.",
+        "Design access for contractors who need production access for one week.",
+        "Leadership wants to remove passwords. Plan the rollout."
+      ],
+      "behavioural": [
+        "Tell me about an access-control change that caused disruption and how you handled it.",
+        "How do you get buy-in for stricter MFA?"
+      ]
+    },
+    "handsOn": [
+      "Read a SAML response or JWT and explain what it asserts",
+      "Review a set of conditional access policies for gaps"
+    ],
+    "tips": [
+      "Draw protocol flows from memory: it is a common whiteboard ask",
+      "Connect identity controls to real attacks like token theft and consent phishing",
+      "Talk about lifecycle and access reviews, not just login"
+    ],
+    "mistakes": [
+      "Confusing authentication with authorisation",
+      "Treating any MFA as equal regardless of phishing resistance"
+    ]
+  }
+]

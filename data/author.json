@@ -7,15 +7,15 @@
   "instagramHandle": "_chetanpathade",
   "instagramUrl": "https://www.instagram.com/_chetanpathade",
   "linkedinUrl": "https://www.linkedin.com/in/chetan-pathade/",
-  "twitterUrl": "https://twitter.com/your_handle",
+  "twitterUrl": "",
   "githubUrl": "https://github.com/ChetanPathade/cybersec-roadmap",
   "credentials": [
     "AWS Security Engineer",
     "AWS Certified Security - Specialty"
   ],
   "supportLinks": {
-    "kofi": "https://ko-fi.com/your_handle",
-    "buyMeACoffee": "https://buymeacoffee.com/your_handle",
-    "githubSponsors": "https://github.com/sponsors/your-username"
+    "kofi": "",
+    "buyMeACoffee": "",
+    "githubSponsors": ""
   }
 }

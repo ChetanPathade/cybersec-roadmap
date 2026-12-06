@@ -4,11 +4,16 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { ChannelsExplorer } from "./ChannelsExplorer";
 import channels from "../../../data/channels.json";
+import { pageMeta } from "@/lib/site";
+
+const title = "YouTube channels";
+const description =
+  "Cybersecurity YouTube channels worth your time, organised by the domain each one covers best.";
 
 export const metadata: Metadata = {
-  title: "YouTube channels",
-  description:
-    "Cybersecurity YouTube channels worth your time, organised by the domain each one covers best.",
+  title,
+  description,
+  ...pageMeta("/channels/", title, description),
 };
 
 const domainsCovered = new Set(channels.map((c) => c.subDomain)).size;

@@ -5,11 +5,16 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
+import { pageMeta } from "@/lib/site";
+
+const title = "Challenges";
+const description =
+  "Time-boxed learning challenges with a concrete task for every day, built to turn study into a habit.";
 
 export const metadata: Metadata = {
-  title: "Challenges",
-  description:
-    "Time-boxed learning challenges with a concrete task for every day, built to turn study into a habit.",
+  title,
+  description,
+  ...pageMeta("/challenges/", title, description),
 };
 
 const featured = {

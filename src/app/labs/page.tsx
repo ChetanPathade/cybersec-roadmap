@@ -4,11 +4,16 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
+import { pageMeta } from "@/lib/site";
+
+const title = "Labs and CTFs";
+const description =
+  "Hands-on ranges, wargames and CTF platforms where you can practise offensive and defensive security safely.";
 
 export const metadata: Metadata = {
-  title: "Labs and CTFs",
-  description:
-    "Hands-on ranges, wargames and CTF platforms where you can practise offensive and defensive security safely.",
+  title,
+  description,
+  ...pageMeta("/labs/", title, description),
 };
 
 type Platform = {

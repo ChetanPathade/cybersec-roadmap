@@ -3,11 +3,16 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { CheatsheetLibrary } from "./CheatsheetLibrary";
+import { pageMeta } from "@/lib/site";
+
+const title = "Cheat sheets";
+const description =
+  "Command references for the tools security work actually runs on \u2014 readable on screen, printable for the desk.";
 
 export const metadata: Metadata = {
-  title: "Cheat sheets",
-  description:
-    "Command references for the tools security work actually runs on \u2014 readable on screen, printable for the desk.",
+  title,
+  description,
+  ...pageMeta("/cheatsheets/", title, description),
 };
 
 export default function CheatsheetsPage() {

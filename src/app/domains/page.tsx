@@ -4,11 +4,16 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { SubDomainGrid } from "@/components/home/SubDomainGrid";
 import subdomains from "../../../data/subdomains.json";
 import resources from "../../../data/resources.json";
+import { pageMeta } from "@/lib/site";
+
+const title = "Domains";
+const description =
+  "All 21 cybersecurity domains, each with a beginner-to-advanced learning path built from free resources.";
 
 export const metadata: Metadata = {
-  title: "Domains",
-  description:
-    "All 21 cybersecurity domains, each with a beginner-to-advanced learning path built from free resources.",
+  title,
+  description,
+  ...pageMeta("/domains/", title, description),
 };
 
 export default function DomainsPage() {

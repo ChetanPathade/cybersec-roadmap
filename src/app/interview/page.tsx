@@ -4,11 +4,16 @@ import { ArrowRight } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
+import { pageMeta } from "@/lib/site";
+
+const title = "Interview prep";
+const description =
+  "What cybersecurity interviews actually ask, organised by role, with the learning path behind each topic.";
 
 export const metadata: Metadata = {
-  title: "Interview prep",
-  description:
-    "What cybersecurity interviews actually ask, organised by role, with the learning path behind each topic.",
+  title,
+  description,
+  ...pageMeta("/interview/", title, description),
 };
 
 type InterviewRole = {

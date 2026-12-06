@@ -3,11 +3,16 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { QuizFlow } from "./QuizFlow";
+import { pageMeta } from "@/lib/site";
+
+const title = "Find your path";
+const description =
+  "Twelve questions that narrow twenty-one cybersecurity domains down to the few that fit how you like to work.";
 
 export const metadata: Metadata = {
-  title: "Find your path",
-  description:
-    "Twelve questions that narrow twenty-one cybersecurity domains down to the few that fit how you like to work.",
+  title,
+  description,
+  ...pageMeta("/quiz/", title, description),
 };
 
 export default function QuizPage() {

@@ -3,11 +3,16 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { SearchExplorer } from "./SearchExplorer";
+import { pageMeta } from "@/lib/site";
+
+const title = "Search";
+const description =
+  "Search every domain, resource, certification, tool and channel on CyberSec Roadmap.";
 
 export const metadata: Metadata = {
-  title: "Search",
-  description:
-    "Search every domain, resource, certification, tool and channel on CyberSec Roadmap.",
+  title,
+  description,
+  ...pageMeta("/search/", title, description),
 };
 
 export default function SearchPage() {

@@ -25,6 +25,7 @@ import {
   type StartHereLevel,
 } from "@/components/domain/TrackCatalog";
 import type { SkillLevel } from "@/types";
+import { pageMeta } from "@/lib/site";
 
 type PathFile = Record<
   string,
@@ -64,7 +65,12 @@ export function generateMetadata({
 }): Metadata {
   const domain = subdomainsData.find((d) => d.slug === params.slug);
   if (!domain) return { title: "Domain not found" };
-  return { title: domain.name, description: domain.description };
+  const title = `${domain.name} learning path`;
+  return {
+    title,
+    description: domain.description,
+    ...pageMeta(`/domains/${domain.slug}/`, title, domain.description),
+  };
 }
 
 function ToolCard({ tool }: { tool: Tool }) {

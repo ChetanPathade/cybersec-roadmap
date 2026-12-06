@@ -4,11 +4,16 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
 import { CertificationsExplorer } from "./CertificationsExplorer";
 import certifications from "../../../data/certifications.json";
+import { pageMeta } from "@/lib/site";
+
+const title = "Certifications";
+const description =
+  "Compare cybersecurity certifications by cost, exam format and difficulty, including the ones that cost nothing.";
 
 export const metadata: Metadata = {
-  title: "Certifications",
-  description:
-    "Compare cybersecurity certifications by cost, exam format and difficulty, including the ones that cost nothing.",
+  title,
+  description,
+  ...pageMeta("/certifications/", title, description),
 };
 
 const freeCount = certifications.filter((c) => c.isFree).length;

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
+import { pageMeta } from "@/lib/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
@@ -12,10 +13,14 @@ import {
   type ToolStatus,
 } from "@/lib/catalog";
 
+const title = "Tools";
+const description =
+  "Security tools grouped by function, with open-source status and free alternatives noted for each.";
+
 export const metadata: Metadata = {
-  title: "Tools",
-  description:
-    "Security tools grouped by function, with open-source status and free alternatives noted for each.",
+  title,
+  description,
+  ...pageMeta("/tools/", title, description),
 };
 
 type Tool = (typeof toolsData)[number] & { group?: string; status?: string };

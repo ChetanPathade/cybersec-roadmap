@@ -4,11 +4,16 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Container } from "@/components/ui/Container";
+import { pageMeta } from "@/lib/site";
+
+const title = "Career paths";
+const description =
+  "How cybersecurity roles progress, from entry level to lead, with indicative salary ranges and the learning path behind each track.";
 
 export const metadata: Metadata = {
-  title: "Career paths",
-  description:
-    "How cybersecurity roles progress, from entry level to lead, with indicative salary ranges and the learning path behind each track.",
+  title,
+  description,
+  ...pageMeta("/careers/", title, description),
 };
 
 interface CareerRole {

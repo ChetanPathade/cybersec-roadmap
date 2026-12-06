@@ -5,11 +5,16 @@ import { ArrowUpRight, BadgeCheck, GitPullRequest, Heart, Link2 } from "lucide-r
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Container } from "@/components/ui/Container";
 import authorData from "../../../data/author.json";
+import { pageMeta } from "@/lib/site";
+
+const title = "About";
+const description =
+  "Who maintains CyberSec Roadmap, why it exists, and how to get in touch.";
 
 export const metadata: Metadata = {
-  title: "About",
-  description:
-    "Who maintains CyberSec Roadmap, why it exists, and how to get in touch.",
+  title,
+  description,
+  ...pageMeta("/about/", title, description),
 };
 
 /*

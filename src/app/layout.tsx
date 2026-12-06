@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 import resourcesData from "../../data/resources.json";
 import subdomainsData from "../../data/subdomains.json";
 
@@ -23,6 +24,7 @@ const mono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "CyberSec Roadmap — Free cybersecurity learning paths",
     template: "%s · CyberSec Roadmap",
@@ -45,13 +47,16 @@ export const metadata: Metadata = {
     title: "CyberSec Roadmap — Free cybersecurity learning paths",
     description:
       `Structured learning paths across ${domainCount} cybersecurity domains. ${resourceCount} free resources, certification comparisons, labs, and career guidance.`,
-    siteName: "CyberSec Roadmap",
+    siteName: SITE_NAME,
+    locale: "en_US",
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "CyberSec Roadmap — Free cybersecurity learning paths",
     description:
       `Structured learning paths across ${domainCount} cybersecurity domains. ${resourceCount} free resources, no paywalls.`,
+    images: [OG_IMAGE.url],
   },
   robots: { index: true, follow: true },
 };

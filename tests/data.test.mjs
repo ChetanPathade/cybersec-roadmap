@@ -58,7 +58,7 @@ test("every track has resources at every level", () => {
   for (const slug of slugs) {
     for (const level of LEVELS) {
       const count = resources.filter((r) => r.subDomain === slug && r.skillLevel === level).length;
-      assert.ok(count >= 2, `${slug}/${level}: only ${count} resource(s)`);
+      assert.ok(count >= 3, `${slug}/${level}: only ${count} resource(s)`);
     }
   }
 });

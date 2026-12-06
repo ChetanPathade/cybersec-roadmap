@@ -250,7 +250,7 @@ export function GettingStarted() {
               body="Nothing here is a link dump. Each domain is split into three levels with the prerequisites stated up front, so you never open a resource that assumes knowledge nobody gave you."
               points={[
                 "Beginner, intermediate and advanced in sequence",
-                "Vetted, free resources at every level",
+                "At least three vetted resources at every level",
                 "Prerequisites named before you start",
               ]}
               href="/domains"

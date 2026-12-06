@@ -11268,5 +11268,27 @@
     "dateAdded": "2026-12-05",
     "lastVerified": "2026-12-05",
     "isFlagged": false
+  },
+  {
+    "id": "res-grc-022",
+    "title": "NIST IR 8286 Rev. 1 - Integrating Cybersecurity and Enterprise Risk Management",
+    "url": "https://csrc.nist.gov/pubs/ir/8286/r1/final",
+    "type": "documentation",
+    "platform": "NIST",
+    "subDomain": "grc",
+    "skillLevel": "advanced",
+    "description": "How to roll cybersecurity risk registers up into enterprise risk management, set risk appetite and tolerance, and report cyber risk to executives and boards",
+    "estimatedMinutes": 180,
+    "tags": [
+      "erm",
+      "risk-management",
+      "nist",
+      "risk-register",
+      "board-reporting"
+    ],
+    "dateAdded": "2026-12-06",
+    "lastVerified": "2026-12-06",
+    "isFlagged": false,
+    "topic": "Risk management"
   }
 ]
